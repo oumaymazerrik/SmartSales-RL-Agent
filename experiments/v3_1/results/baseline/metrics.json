@@ -1,0 +1,15 @@
+{
+    "Agent": "Rule-Based",
+    "Episodes": 1000,
+    "Average Reward": 18.312810957717897,
+    "Reward Std": 34.15022241436907,
+    "Maximum Reward": 65.050422112147,
+    "Minimum Reward": -46.800000000000004,
+    "Conversion Rate": 47.5,
+    "Eligible Conversion Rate": 67.56756756756756,
+    "Churn Rate": 0.0,
+    "Timeout Rate": 22.8,
+    "Qualified Disqualification": 29.7,
+    "Unjustified Disqualification": 0.0,
+    "Average Steps": 9.63
+}

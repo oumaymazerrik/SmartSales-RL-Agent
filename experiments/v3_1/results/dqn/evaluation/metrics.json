@@ -1,0 +1,15 @@
+{
+    "Agent": "DQN",
+    "Episodes": 1000,
+    "Average Reward": 30.356104648248355,
+    "Reward Std": 29.331105229369175,
+    "Maximum Reward": 64.43165845870972,
+    "Minimum Reward": -49.5,
+    "Conversion Rate": 62.0,
+    "Eligible Conversion Rate": 88.19345661450924,
+    "Churn Rate": 0.2,
+    "Timeout Rate": 8.7,
+    "Qualified Disqualification": 28.4,
+    "Unjustified Disqualification": 0.7000000000000001,
+    "Average Steps": 9.66
+}

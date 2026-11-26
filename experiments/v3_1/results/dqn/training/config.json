@@ -1,0 +1,15 @@
+{
+    "algorithm": "DQN",
+    "environment": "SalesEnv V3.1",
+    "seed": 42,
+    "episodes": 10000,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.01,
+    "epsilon_decay": 0.9995,
+    "buffer_capacity": 50000,
+    "target_update": 10,
+    "state_dim": 6,
+    "action_dim": 

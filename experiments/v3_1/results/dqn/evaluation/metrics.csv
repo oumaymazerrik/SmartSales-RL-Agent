@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps
+DQN,1000,30.356104648248355,29.331105229369175,64.43165845870972,-49.5,62.0,88.19345661450924,0.2,8.7,28.4,0.7000000000000001,9.66

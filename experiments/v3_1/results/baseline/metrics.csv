@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps
+Rule-Based,1000,18.312810957717897,34.15022241436907,65.050422112147,-46.800000000000004,47.5,67.56756756756756,0.0,22.8,29.7,0.0,9.63
