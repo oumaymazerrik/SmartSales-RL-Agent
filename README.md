@@ -276,6 +276,48 @@ python train_dqn.py
 python evaluate_dqn.py
 ```
 
+## V3.1 multi-agent experiments
+
+Train the reconstructed Double DQN, Vanilla Policy Gradient (with a learned
+value baseline), and PPO implementations from the repository root:
+
+```bash
+python -m experiments.v3_1.train_agents ddqn
+python -m experiments.v3_1.train_agents vpg
+python -m experiments.v3_1.train_agents ppo
+python -m experiments.v3_1.benchmark_agents
+```
+
+Each training command defaults to 10,000 episodes and writes a checkpoint and
+training history to `experiments/v3_1/results/<algorithm>/training/`. The
+benchmark uses the committed DQN checkpoint and compares seven policies on
+the same 1,000 prospect profiles starting at seed 10000. It exports episode
+and trajectory CSVs, action counts, aggregate metrics, and paired episode
+results to `experiments/v3_1/results/benchmark/`. Use `--help` on either
+command for seed, episode count, and output options. To evaluate the policies
+whose checkpoints are already available in the repository:
+
+```bash
+python -m experiments.v3_1.benchmark_agents --agents rule_based dqn
+```
+
+The historical experiment log recorded 56.93% conversion during PPO
+training. Its independent evaluation on 1,000 episodes recorded:
+
+| Policy | Mean reward | Conversion |
+| --- | ---: | ---: |
+| Rule-Based | 18.31 | 47.50% |
+| DQN | 30.36 | 62.00% |
+| DDQN | 26.05 | 55.60% |
+| VPG Stochastic | 22.28 | 54.10% |
+| VPG Greedy | 22.44 | 54.30% |
+| PPO Stochastic | 33.08 | 67.10% |
+| PPO Greedy | 34.21 | 68.50% |
+
+The original DDQN, VPG, and PPO checkpoints and source files were unavailable.
+The table reports historical runs. The reconstructed scripts produce new
+checkpoints and metrics when run.
+
 ## Project Roadmap
 
 - [x] Project initialization
@@ -286,11 +328,11 @@ python evaluate_dqn.py
 - [x] Reward Hacking identification
 - [x] Reward Engineering
 - [x] DQN V2 training and evaluation
-- [ ] Sales Environment V3
-- [ ] Double DQN
-- [ ] Vanilla Policy Gradient
-- [ ] PPO
-- [ ] Multi-algorithm benchmarking
+- [x] Sales Environment V3
+- [x] Double DQN
+- [x] Vanilla Policy Gradient
+- [x] PPO
+- [x] Multi-algorithm benchmarking
 - [ ] Salesforce REST API integration
 - [ ] Intelligent sales recommendation dashboard
 
