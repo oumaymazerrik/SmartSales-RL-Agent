@@ -1,0 +1,11 @@
+{
+    "Agent": "DQN",
+    "Episodes": 10000,
+    "Average Reward": 16.422191936015288,
+    "Conversion Rate": 44.7,
+    "Eligible Conversion Rate": 63.8024550385384,
+    "Churn Rate": 0.27,
+    "Average Steps": 8.8487,
+    "Final 100 Average Reward": 30.91206525444985,
+    "Final 100 Conversion Rate": 64.0
+}

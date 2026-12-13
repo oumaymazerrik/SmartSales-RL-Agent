@@ -1,0 +1,20 @@
+{
+  "Agent": "PPO Stochastic",
+  "Training Seed": 123,
+  "Episodes": 1000,
+  "Average Reward": 33.6902561485211,
+  "Reward Std": 26.51947823472512,
+  "Conversion Rate": 68.5,
+  "Eligible Conversion Rate": 96.20786516853933,
+  "Churn Rate": 0.0,
+  "Average Steps": 5.821,
+  "Timeout Rate": 2.1999999999999997,
+  "Qualified Disqualification": 28.499999999999996,
+  "Unjustified Disqualification": 0.8,
+  "Action Email (%)": 1.7350970623604194,
+  "Action Call (%)": 1.3571551279848824,
+  "Action Demo (%)": 58.76997079539598,
+  "Action Wait (%)": 33.10427761552997,
+  "Action Disqualify (%)": 5.033499398728741,
+  "Average Entropy": 0.6353949939691617
+}

@@ -1,0 +1,23 @@
+{
+    "algorithm": "VPG",
+    "variant": "REINFORCE",
+    "environment": "SalesEnv V3.1",
+    "seed": 42,
+    "episodes": 10000,
+    "gamma": 0.99,
+    "learning_rate": 0.001,
+    "max_gradient_norm": 10.0,
+    "architecture": [
+        6,
+        64,
+        64,
+        5
+    ],
+    "state_dim": 6,
+    "action_dim": 5,
+    "training_seed_start": 100042,
+    "optimizer": "Adam",
+    "critic": false,
+    "entropy_regularization": false,
+    "return_normalization": false
+}

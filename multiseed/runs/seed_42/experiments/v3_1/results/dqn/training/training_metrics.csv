@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps,Final 100 Average Reward,Final 100 Conversion Rate,Final 1000 Average Reward,Final 1000 Conversion Rate,Final Epsilon
+DQN,10000,18.16735776236455,33.711128574047876,65.95366882483165,-51.83016351064046,46.800000000000004,67.0487106017192,0.2,9.51,26.939999999999998,16.55,8.8815,25.455028983434044,53.0,28.70008659066359,59.0,0.01

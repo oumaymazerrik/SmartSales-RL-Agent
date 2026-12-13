@@ -1,0 +1,20 @@
+{
+  "Agent": "VPG Stochastic",
+  "Training Seed": 42,
+  "Episodes": 1000,
+  "Average Reward": 20.505637706955277,
+  "Reward Std": 35.32598598863629,
+  "Conversion Rate": 52.6,
+  "Eligible Conversion Rate": 73.87640449438202,
+  "Churn Rate": 15.299999999999999,
+  "Average Steps": 3.461,
+  "Timeout Rate": 0.0,
+  "Qualified Disqualification": 28.799999999999997,
+  "Unjustified Disqualification": 3.3000000000000003,
+  "Action Email (%)": 0.057786766830395846,
+  "Action Call (%)": 0.11557353366079169,
+  "Action Demo (%)": 90.49407685639989,
+  "Action Wait (%)": 0.057786766830395846,
+  "Action Disqualify (%)": 9.274776076278531,
+  "Average Entropy": 0.068983335165766
+}

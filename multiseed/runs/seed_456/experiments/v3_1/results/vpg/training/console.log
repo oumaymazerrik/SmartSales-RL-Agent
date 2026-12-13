@@ -1,0 +1,142 @@
+Starting VPG V3.1 Training...
+Episode 100/10000 | Reward: -2.61 | Conversion: 22.00% | Churn: 9.00% | Entropy: 1.5707
+Episode 200/10000 | Reward: 5.10 | Conversion: 37.00% | Churn: 17.00% | Entropy: 1.4500
+Episode 300/10000 | Reward: 14.47 | Conversion: 51.00% | Churn: 18.00% | Entropy: 1.2156
+Episode 400/10000 | Reward: 16.10 | Conversion: 60.00% | Churn: 38.00% | Entropy: 0.1989
+Episode 500/10000 | Reward: 13.96 | Conversion: 58.00% | Churn: 41.00% | Entropy: 0.0584
+Episode 600/10000 | Reward: 9.74 | Conversion: 50.00% | Churn: 41.00% | Entropy: 0.2354
+Episode 700/10000 | Reward: 12.52 | Conversion: 54.00% | Churn: 40.00% | Entropy: 0.1502
+Episode 800/10000 | Reward: 16.29 | Conversion: 51.00% | Churn: 24.00% | Entropy: 0.3623
+Episode 900/10000 | Reward: 17.63 | Conversion: 55.00% | Churn: 29.00% | Entropy: 0.1834
+Episode 1000/10000 | Reward: 19.18 | Conversion: 50.00% | Churn: 14.00% | Entropy: 0.3023
+Episode 1100/10000 | Reward: 22.27 | Conversion: 58.00% | Churn: 16.00% | Entropy: 0.2041
+Episode 1200/10000 | Reward: 20.56 | Conversion: 53.00% | Churn: 14.00% | Entropy: 0.2448
+Episode 1300/10000 | Reward: 20.38 | Conversion: 52.00% | Churn: 15.00% | Entropy: 0.2127
+Episode 1400/10000 | Reward: 22.10 | Conversion: 56.00% | Churn: 17.00% | Entropy: 0.1566
+Episode 1500/10000 | Reward: 21.68 | Conversion: 50.00% | Churn: 9.00% | Entropy: 0.2292
+Episode 1600/10000 | Reward: 22.83 | Conversion: 57.00% | Churn: 13.00% | Entropy: 0.1432
+Episode 1700/10000 | Reward: 17.67 | Conversion: 53.00% | Churn: 20.00% | Entropy: 0.1576
+Episode 1800/10000 | Reward: 21.63 | Conversion: 53.00% | Churn: 12.00% | Entropy: 0.2267
+Episode 1900/10000 | Reward: 24.75 | Conversion: 58.00% | Churn: 12.00% | Entropy: 0.1708
+Episode 2000/10000 | Reward: 20.49 | Conversion: 55.00% | Churn: 17.00% | Entropy: 0.1955
+Episode 2100/10000 | Reward: 20.21 | Conversion: 53.00% | Churn: 16.00% | Entropy: 0.1453
+Episode 2200/10000 | Reward: 21.20 | Conversion: 52.00% | Churn: 13.00% | Entropy: 0.1967
+Episode 2300/10000 | Reward: 24.59 | Conversion: 57.00% | Churn: 7.00% | Entropy: 0.2370
+Episode 2400/10000 | Reward: 16.87 | Conversion: 49.00% | Churn: 10.00% | Entropy: 0.2408
+Episode 2500/10000 | Reward: 23.83 | Conversion: 57.00% | Churn: 12.00% | Entropy: 0.2266
+Episode 2600/10000 | Reward: 22.03 | Conversion: 56.00% | Churn: 18.00% | Entropy: 0.1804
+Episode 2700/10000 | Reward: 18.06 | Conversion: 50.00% | Churn: 14.00% | Entropy: 0.2623
+Episode 2800/10000 | Reward: 26.29 | Conversion: 59.00% | Churn: 11.00% | Entropy: 0.1981
+Episode 2900/10000 | Reward: 19.08 | Conversion: 53.00% | Churn: 20.00% | Entropy: 0.1434
+Episode 3000/10000 | Reward: 23.40 | Conversion: 61.00% | Churn: 17.00% | Entropy: 0.1280
+Episode 3100/10000 | Reward: 27.21 | Conversion: 59.00% | Churn: 9.00% | Entropy: 0.1866
+Episode 3200/10000 | Reward: 18.97 | Conversion: 53.00% | Churn: 14.00% | Entropy: 0.1868
+Episode 3300/10000 | Reward: 20.45 | Conversion: 53.00% | Churn: 17.00% | Entropy: 0.1946
+Episode 3400/10000 | Reward: 21.53 | Conversion: 54.00% | Churn: 13.00% | Entropy: 0.1765
+Episode 3500/10000 | Reward: 19.22 | Conversion: 47.00% | Churn: 12.00% | Entropy: 0.2758
+Episode 3600/10000 | Reward: 21.66 | Conversion: 55.00% | Churn: 16.00% | Entropy: 0.2006
+Episode 3700/10000 | Reward: 21.69 | Conversion: 55.00% | Churn: 13.00% | Entropy: 0.2166
+Episode 3800/10000 | Reward: 27.79 | Conversion: 64.00% | Churn: 10.00% | Entropy: 0.1486
+Episode 3900/10000 | Reward: 18.15 | Conversion: 51.00% | Churn: 18.00% | Entropy: 0.2149
+Episode 4000/10000 | Reward: 25.02 | Conversion: 58.00% | Churn: 14.00% | Entropy: 0.2029
+Episode 4100/10000 | Reward: 25.38 | Conversion: 59.00% | Churn: 12.00% | Entropy: 0.1957
+Episode 4200/10000 | Reward: 22.96 | Conversion: 58.00% | Churn: 15.00% | Entropy: 0.1548
+Episode 4300/10000 | Reward: 23.25 | Conversion: 56.00% | Churn: 13.00% | Entropy: 0.1954
+Episode 4400/10000 | Reward: 11.55 | Conversion: 41.00% | Churn: 18.00% | Entropy: 0.1992
+Episode 4500/10000 | Reward: 19.34 | Conversion: 47.00% | Churn: 9.00% | Entropy: 0.2960
+Episode 4600/10000 | Reward: 19.53 | Conversion: 51.00% | Churn: 14.00% | Entropy: 0.2441
+Episode 4700/10000 | Reward: 15.12 | Conversion: 43.00% | Churn: 14.00% | Entropy: 0.2651
+Episode 4800/10000 | Reward: 19.58 | Conversion: 50.00% | Churn: 14.00% | Entropy: 0.1946
+Episode 4900/10000 | Reward: 22.04 | Conversion: 55.00% | Churn: 12.00% | Entropy: 0.1415
+Episode 5000/10000 | Reward: 24.95 | Conversion: 57.00% | Churn: 11.00% | Entropy: 0.1553
+Episode 5100/10000 | Reward: 26.24 | Conversion: 60.00% | Churn: 11.00% | Entropy: 0.1265
+Episode 5200/10000 | Reward: 25.17 | Conversion: 60.00% | Churn: 11.00% | Entropy: 0.1257
+Episode 5300/10000 | Reward: 20.32 | Conversion: 53.00% | Churn: 17.00% | Entropy: 0.1512
+Episode 5400/10000 | Reward: 12.38 | Conversion: 42.00% | Churn: 19.00% | Entropy: 0.2360
+Episode 5500/10000 | Reward: 21.57 | Conversion: 50.00% | Churn: 8.00% | Entropy: 0.3049
+Episode 5600/10000 | Reward: 17.51 | Conversion: 48.00% | Churn: 15.00% | Entropy: 0.2266
+Episode 5700/10000 | Reward: 18.16 | Conversion: 52.00% | Churn: 18.00% | Entropy: 0.1911
+Episode 5800/10000 | Reward: 24.79 | Conversion: 56.00% | Churn: 9.00% | Entropy: 0.1938
+Episode 5900/10000 | Reward: 23.67 | Conversion: 56.00% | Churn: 12.00% | Entropy: 0.1738
+Episode 6000/10000 | Reward: 19.44 | Conversion: 52.00% | Churn: 18.00% | Entropy: 0.1675
+Episode 6100/10000 | Reward: 26.50 | Conversion: 59.00% | Churn: 10.00% | Entropy: 0.1996
+Episode 6200/10000 | Reward: 30.08 | Conversion: 65.00% | Churn: 9.00% | Entropy: 0.1662
+Episode 6300/10000 | Reward: 20.95 | Conversion: 51.00% | Churn: 13.00% | Entropy: 0.2529
+Episode 6400/10000 | Reward: 17.84 | Conversion: 49.00% | Churn: 18.00% | Entropy: 0.2426
+Episode 6500/10000 | Reward: 24.47 | Conversion: 57.00% | Churn: 12.00% | Entropy: 0.1832
+Episode 6600/10000 | Reward: 12.18 | Conversion: 38.00% | Churn: 14.00% | Entropy: 0.4072
+Episode 6700/10000 | Reward: 17.60 | Conversion: 46.00% | Churn: 14.00% | Entropy: 0.3717
+Episode 6800/10000 | Reward: 16.17 | Conversion: 47.00% | Churn: 17.00% | Entropy: 0.3372
+Episode 6900/10000 | Reward: 20.08 | Conversion: 53.00% | Churn: 16.00% | Entropy: 0.2296
+Episode 7000/10000 | Reward: 20.48 | Conversion: 50.00% | Churn: 14.00% | Entropy: 0.2670
+Episode 7100/10000 | Reward: 24.91 | Conversion: 55.00% | Churn: 9.00% | Entropy: 0.2600
+Episode 7200/10000 | Reward: 26.70 | Conversion: 59.00% | Churn: 6.00% | Entropy: 0.3114
+Episode 7300/10000 | Reward: 25.73 | Conversion: 61.00% | Churn: 14.00% | Entropy: 0.2077
+Episode 7400/10000 | Reward: 15.09 | Conversion: 47.00% | Churn: 20.00% | Entropy: 0.2849
+Episode 7500/10000 | Reward: 21.79 | Conversion: 54.00% | Churn: 15.00% | Entropy: 0.2656
+Episode 7600/10000 | Reward: 29.58 | Conversion: 65.00% | Churn: 11.00% | Entropy: 0.1804
+Episode 7700/10000 | Reward: 27.78 | Conversion: 63.00% | Churn: 10.00% | Entropy: 0.1606
+Episode 7800/10000 | Reward: 25.07 | Conversion: 57.00% | Churn: 9.00% | Entropy: 0.2077
+Episode 7900/10000 | Reward: 18.27 | Conversion: 48.00% | Churn: 12.00% | Entropy: 0.1769
+Episode 8000/10000 | Reward: 21.73 | Conversion: 53.00% | Churn: 12.00% | Entropy: 0.1211
+Episode 8100/10000 | Reward: 22.38 | Conversion: 58.00% | Churn: 17.00% | Entropy: 0.0648
+Episode 8200/10000 | Reward: 18.13 | Conversion: 46.00% | Churn: 12.00% | Entropy: 0.1765
+Episode 8300/10000 | Reward: 17.10 | Conversion: 46.00% | Churn: 13.00% | Entropy: 0.1466
+Episode 8400/10000 | Reward: 27.35 | Conversion: 61.00% | Churn: 10.00% | Entropy: 0.1189
+Episode 8500/10000 | Reward: 16.33 | Conversion: 46.00% | Churn: 21.00% | Entropy: 0.1688
+Episode 8600/10000 | Reward: 23.58 | Conversion: 56.00% | Churn: 13.00% | Entropy: 0.1144
+Episode 8700/10000 | Reward: 17.62 | Conversion: 48.00% | Churn: 16.00% | Entropy: 0.1067
+Episode 8800/10000 | Reward: 27.35 | Conversion: 63.00% | Churn: 15.00% | Entropy: 0.0880
+Episode 8900/10000 | Reward: 23.14 | Conversion: 55.00% | Churn: 10.00% | Entropy: 0.1968
+Episode 9000/10000 | Reward: 18.68 | Conversion: 51.00% | Churn: 18.00% | Entropy: 0.1918
+Episode 9100/10000 | Reward: 26.48 | Conversion: 60.00% | Churn: 13.00% | Entropy: 0.1351
+Episode 9200/10000 | Reward: 20.97 | Conversion: 53.00% | Churn: 15.00% | Entropy: 0.1764
+Episode 9300/10000 | Reward: 23.76 | Conversion: 56.00% | Churn: 12.00% | Entropy: 0.1438
+Episode 9400/10000 | Reward: 21.46 | Conversion: 54.00% | Churn: 13.00% | Entropy: 0.1212
+Episode 9500/10000 | Reward: 21.45 | Conversion: 53.00% | Churn: 13.00% | Entropy: 0.1320
+Episode 9600/10000 | Reward: 16.12 | Conversion: 49.00% | Churn: 22.00% | Entropy: 0.1357
+Episode 9700/10000 | Reward: 24.57 | Conversion: 61.00% | Churn: 15.00% | Entropy: 0.1000
+Episode 9800/10000 | Reward: 27.22 | Conversion: 60.00% | Churn: 11.00% | Entropy: 0.1045
+Episode 9900/10000 | Reward: 28.10 | Conversion: 63.00% | Churn: 7.00% | Entropy: 0.1519
+Episode 10000/10000 | Reward: 23.75 | Conversion: 56.00% | Churn: 11.00% | Entropy: 0.1282
+
+===== VPG V3.1 TRAINING SUMMARY =====
+Agent: VPG
+Episodes: 10000
+Collected Transitions: 38618
+Average Reward: 20.7547
+Reward Std: 35.8057
+Maximum Reward: 61.0655
+Minimum Reward: -76.5000
+Conversion Rate: 53.4700
+Eligible Conversion Rate: 76.3203
+Churn Rate: 14.9200
+Timeout Rate: 0.1700
+Qualified Disqualification: 27.5500
+Unjustified Disqualification: 3.8900
+Average Steps: 3.8618
+Average Discounted Return: 20.4991
+Average Policy Loss: -4.5825
+Average Gradient Norm: 41.8467
+Average Entropy: 0.2412
+Final 100 Average Reward: 23.7460
+Final 100 Conversion Rate: 56.0000
+Final 1000 Average Reward: 23.3867
+Final 1000 Conversion Rate: 56.5000
+
+===== OUTCOME DISTRIBUTION =====
+conversion: 5347 (53.47%)
+unjustified_disqualification: 389 (3.89%)
+churn: 1492 (14.92%)
+qualified_disqualification: 2755 (27.55%)
+timeout: 17 (0.17%)
+
+===== ACTION DISTRIBUTION =====
+Email: 848 (2.20%)
+Call: 543 (1.41%)
+Demo: 33476 (86.68%)
+Wait: 607 (1.57%)
+Disqualify: 3144 (8.14%)
+
+VPG training completed successfully!
+Results saved in: C:\Users\HP\Desktop\mes_cours\SmartSales-RL-Agent\multiseed\runs\seed_456\experiments\v3_1\results\vpg\training

@@ -1,0 +1,21 @@
+{
+    "Agent": "DDQN",
+    "Episodes": 10000,
+    "Collected Transitions": 84673,
+    "Reward Std": 34.07752297344765,
+    "Maximum Reward": 64.75204214255015,
+    "Minimum Reward": -50.400000000000006,
+    "Timeout Rate": 9.47,
+    "Qualified Disqualification": 26.900000000000002,
+    "Unjustified Disqualification": 18.240000000000002,
+    "Final 1000 Average Reward": 23.343947203111647,
+    "Final 1000 Conversion Rate": 53.7,
+    "Final Epsilon": 0.01,
+    "Average Reward": 16.492933257948557,
+    "Conversion Rate": 45.18,
+    "Eligible Conversion Rate": 64.5336380517069,
+    "Churn Rate": 0.21,
+    "Average Steps": 8.4673,
+    "Final 100 Average Reward": 21.212948318163555,
+    "Final 100 Conversion Rate": 49.0
+}

@@ -1,0 +1,20 @@
+{
+  "Agent": "VPG Greedy",
+  "Training Seed": 456,
+  "Episodes": 1000,
+  "Average Reward": 20.464786237041157,
+  "Reward Std": 35.74552370535218,
+  "Conversion Rate": 53.300000000000004,
+  "Eligible Conversion Rate": 74.85955056179775,
+  "Churn Rate": 17.4,
+  "Average Steps": 3.777,
+  "Timeout Rate": 0.0,
+  "Qualified Disqualification": 28.1,
+  "Unjustified Disqualification": 1.2,
+  "Action Email (%)": 0.0,
+  "Action Call (%)": 0.0,
+  "Action Demo (%)": 92.24252051893038,
+  "Action Wait (%)": 0.0,
+  "Action Disqualify (%)": 7.757479481069632,
+  "Average Entropy": 0.10617237198777921
+}

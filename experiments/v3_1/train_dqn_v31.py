@@ -72,8 +72,8 @@ env = SalesEnvV31()
 
 env.action_space.seed(SEED)
 
-state_dim = env.observation_space.shape[0]
-action_dim = env.action_space.n
+state_dim = int(env.observation_space.shape[0])
+action_dim = int(env.action_space.n)
 
 policy_net = DQN(state_dim, action_dim)
 target_net = DQN(state_dim, action_dim)
@@ -670,3 +670,4 @@ env.close()
 
 print("\nTraining completed successfully!")
 print(f"All results saved in: {RESULTS_DIR}")
+

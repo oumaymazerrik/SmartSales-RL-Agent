@@ -1,0 +1,21 @@
+{
+    "Agent": "DQN",
+    "Seed": 123,
+    "Episodes": 10000,
+    "Collected Transitions": 88105,
+    "Average Reward": 16.121746028760274,
+    "Reward Std": 34.09096779766289,
+    "Maximum Reward": 67.2,
+    "Minimum Reward": -55.1,
+    "Conversion Rate": 45.01,
+    "Eligible Conversion Rate": 64.29081559777174,
+    "Churn Rate": 0.19,
+    "Timeout Rate": 11.26,
+    "Qualified Disqualification": 25.979999999999997,
+    "Unjustified Disqualification": 17.560000000000002,
+    "Average Steps": 8.8105,
+    "Final 100 Average Reward": 15.655260668913524,
+    "Final 100 Conversion Rate": 42.0,
+    "Final 1000 Average Reward": 22.748619759662944,
+    "Final 1000 Conversion Rate": 52.7
+}

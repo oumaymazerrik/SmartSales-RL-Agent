@@ -4,3 +4,8 @@ __pycache__/
 .env
 .vscode/
 .idea/
+# Large multi-seed artifacts
+multiseed/runs/**/trajectories.csv
+multiseed/evaluation/**/trajectories.csv
+__pycache__/
+*.json.bak

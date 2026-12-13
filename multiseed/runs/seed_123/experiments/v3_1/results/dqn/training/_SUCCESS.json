@@ -1,0 +1,9 @@
+{
+    "agent": "dqn",
+    "seed": 123,
+    "episodes": 10000,
+    "status": "completed",
+    "recovered": true,
+    "model": "dqn_v31_model.pth",
+    "reason": "JSON serialization error repaired"
+}

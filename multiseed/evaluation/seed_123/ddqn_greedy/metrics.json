@@ -1,0 +1,19 @@
+{
+  "Agent": "DDQN",
+  "Training Seed": 123,
+  "Episodes": 1000,
+  "Average Reward": 23.781908438309035,
+  "Reward Std": 31.906301742183285,
+  "Conversion Rate": 53.300000000000004,
+  "Eligible Conversion Rate": 74.85955056179775,
+  "Churn Rate": 0.0,
+  "Average Steps": 9.814,
+  "Timeout Rate": 12.9,
+  "Qualified Disqualification": 28.799999999999997,
+  "Unjustified Disqualification": 5.0,
+  "Action Email (%)": 39.70857958019156,
+  "Action Call (%)": 15.559404931730182,
+  "Action Demo (%)": 20.56246178928062,
+  "Action Wait (%)": 20.725494191970654,
+  "Action Disqualify (%)": 3.444059506826982
+}

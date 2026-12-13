@@ -1,0 +1,19 @@
+{
+  "Agent": "Rule-Based",
+  "Training Seed": null,
+  "Episodes": 1000,
+  "Average Reward": 17.341811219668386,
+  "Reward Std": 34.022950722119035,
+  "Conversion Rate": 46.800000000000004,
+  "Eligible Conversion Rate": 65.73033707865169,
+  "Churn Rate": 0.0,
+  "Average Steps": 9.793,
+  "Timeout Rate": 24.4,
+  "Qualified Disqualification": 28.799999999999997,
+  "Unjustified Disqualification": 0.0,
+  "Action Email (%)": 26.539364852445622,
+  "Action Call (%)": 29.531297865822527,
+  "Action Demo (%)": 17.890329827427752,
+  "Action Wait (%)": 23.098131318288573,
+  "Action Disqualify (%)": 2.9408761360155213
+}

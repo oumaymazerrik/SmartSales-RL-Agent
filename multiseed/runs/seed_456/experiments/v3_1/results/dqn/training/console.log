@@ -1,0 +1,130 @@
+Starting DQN V3.1 Training...
+
+Episode 100/10000 | Reward: -12.36 | Conversion: 8.00% | Churn: 1.00% | Epsilon: 0.951
+Episode 200/10000 | Reward: -8.61 | Conversion: 13.00% | Churn: 2.00% | Epsilon: 0.905
+Episode 300/10000 | Reward: -6.89 | Conversion: 14.00% | Churn: 2.00% | Epsilon: 0.861
+Episode 400/10000 | Reward: -5.23 | Conversion: 17.00% | Churn: 0.00% | Epsilon: 0.819
+Episode 500/10000 | Reward: -11.79 | Conversion: 8.00% | Churn: 1.00% | Epsilon: 0.779
+Episode 600/10000 | Reward: -9.93 | Conversion: 11.00% | Churn: 0.00% | Epsilon: 0.741
+Episode 700/10000 | Reward: -11.47 | Conversion: 8.00% | Churn: 0.00% | Epsilon: 0.705
+Episode 800/10000 | Reward: -7.80 | Conversion: 13.00% | Churn: 1.00% | Epsilon: 0.670
+Episode 900/10000 | Reward: -13.43 | Conversion: 6.00% | Churn: 0.00% | Epsilon: 0.638
+Episode 1000/10000 | Reward: -9.06 | Conversion: 11.00% | Churn: 1.00% | Epsilon: 0.606
+Episode 1100/10000 | Reward: -12.15 | Conversion: 9.00% | Churn: 0.00% | Epsilon: 0.577
+Episode 1200/10000 | Reward: -5.59 | Conversion: 14.00% | Churn: 0.00% | Epsilon: 0.549
+Episode 1300/10000 | Reward: -5.32 | Conversion: 16.00% | Churn: 0.00% | Epsilon: 0.522
+Episode 1400/10000 | Reward: -2.49 | Conversion: 21.00% | Churn: 0.00% | Epsilon: 0.496
+Episode 1500/10000 | Reward: -0.78 | Conversion: 20.00% | Churn: 0.00% | Epsilon: 0.472
+Episode 1600/10000 | Reward: 0.89 | Conversion: 26.00% | Churn: 0.00% | Epsilon: 0.449
+Episode 1700/10000 | Reward: -2.18 | Conversion: 23.00% | Churn: 0.00% | Epsilon: 0.427
+Episode 1800/10000 | Reward: 9.77 | Conversion: 36.00% | Churn: 1.00% | Epsilon: 0.406
+Episode 1900/10000 | Reward: 11.36 | Conversion: 40.00% | Churn: 0.00% | Epsilon: 0.387
+Episode 2000/10000 | Reward: 9.51 | Conversion: 38.00% | Churn: 0.00% | Epsilon: 0.368
+Episode 2100/10000 | Reward: 13.51 | Conversion: 42.00% | Churn: 0.00% | Epsilon: 0.350
+Episode 2200/10000 | Reward: 3.61 | Conversion: 26.00% | Churn: 0.00% | Epsilon: 0.333
+Episode 2300/10000 | Reward: 4.36 | Conversion: 28.00% | Churn: 0.00% | Epsilon: 0.317
+Episode 2400/10000 | Reward: 10.02 | Conversion: 38.00% | Churn: 2.00% | Epsilon: 0.301
+Episode 2500/10000 | Reward: 6.56 | Conversion: 33.00% | Churn: 0.00% | Epsilon: 0.286
+Episode 2600/10000 | Reward: 15.90 | Conversion: 45.00% | Churn: 0.00% | Epsilon: 0.272
+Episode 2700/10000 | Reward: 12.33 | Conversion: 39.00% | Churn: 0.00% | Epsilon: 0.259
+Episode 2800/10000 | Reward: 18.13 | Conversion: 48.00% | Churn: 0.00% | Epsilon: 0.247
+Episode 2900/10000 | Reward: 11.85 | Conversion: 41.00% | Churn: 0.00% | Epsilon: 0.234
+Episode 3000/10000 | Reward: 19.07 | Conversion: 52.00% | Churn: 0.00% | Epsilon: 0.223
+Episode 3100/10000 | Reward: 17.60 | Conversion: 46.00% | Churn: 0.00% | Epsilon: 0.212
+Episode 3200/10000 | Reward: 11.96 | Conversion: 39.00% | Churn: 0.00% | Epsilon: 0.202
+Episode 3300/10000 | Reward: 20.07 | Conversion: 49.00% | Churn: 0.00% | Epsilon: 0.192
+Episode 3400/10000 | Reward: 13.81 | Conversion: 40.00% | Churn: 0.00% | Epsilon: 0.183
+Episode 3500/10000 | Reward: 16.29 | Conversion: 41.00% | Churn: 0.00% | Epsilon: 0.174
+Episode 3600/10000 | Reward: 19.79 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.165
+Episode 3700/10000 | Reward: 20.77 | Conversion: 51.00% | Churn: 0.00% | Epsilon: 0.157
+Episode 3800/10000 | Reward: 17.51 | Conversion: 48.00% | Churn: 0.00% | Epsilon: 0.149
+Episode 3900/10000 | Reward: 17.36 | Conversion: 47.00% | Churn: 1.00% | Epsilon: 0.142
+Episode 4000/10000 | Reward: 25.91 | Conversion: 57.00% | Churn: 0.00% | Epsilon: 0.135
+Episode 4100/10000 | Reward: 20.72 | Conversion: 51.00% | Churn: 1.00% | Epsilon: 0.129
+Episode 4200/10000 | Reward: 14.95 | Conversion: 45.00% | Churn: 0.00% | Epsilon: 0.122
+Episode 4300/10000 | Reward: 22.46 | Conversion: 52.00% | Churn: 1.00% | Epsilon: 0.116
+Episode 4400/10000 | Reward: 18.62 | Conversion: 47.00% | Churn: 0.00% | Epsilon: 0.111
+Episode 4500/10000 | Reward: 21.99 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.105
+Episode 4600/10000 | Reward: 23.83 | Conversion: 55.00% | Churn: 0.00% | Epsilon: 0.100
+Episode 4700/10000 | Reward: 18.61 | Conversion: 47.00% | Churn: 0.00% | Epsilon: 0.095
+Episode 4800/10000 | Reward: 19.10 | Conversion: 46.00% | Churn: 0.00% | Epsilon: 0.091
+Episode 4900/10000 | Reward: 20.78 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.086
+Episode 5000/10000 | Reward: 20.95 | Conversion: 52.00% | Churn: 0.00% | Epsilon: 0.082
+Episode 5100/10000 | Reward: 19.37 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.078
+Episode 5200/10000 | Reward: 20.53 | Conversion: 53.00% | Churn: 1.00% | Epsilon: 0.074
+Episode 5300/10000 | Reward: 22.80 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.071
+Episode 5400/10000 | Reward: 15.69 | Conversion: 45.00% | Churn: 0.00% | Epsilon: 0.067
+Episode 5500/10000 | Reward: 18.86 | Conversion: 45.00% | Churn: 0.00% | Epsilon: 0.064
+Episode 5600/10000 | Reward: 19.08 | Conversion: 48.00% | Churn: 1.00% | Epsilon: 0.061
+Episode 5700/10000 | Reward: 20.46 | Conversion: 53.00% | Churn: 1.00% | Epsilon: 0.058
+Episode 5800/10000 | Reward: 23.86 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.055
+Episode 5900/10000 | Reward: 20.27 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.052
+Episode 6000/10000 | Reward: 22.38 | Conversion: 54.00% | Churn: 1.00% | Epsilon: 0.050
+Episode 6100/10000 | Reward: 22.35 | Conversion: 53.00% | Churn: 1.00% | Epsilon: 0.047
+Episode 6200/10000 | Reward: 25.19 | Conversion: 58.00% | Churn: 1.00% | Epsilon: 0.045
+Episode 6300/10000 | Reward: 23.03 | Conversion: 51.00% | Churn: 0.00% | Epsilon: 0.043
+Episode 6400/10000 | Reward: 22.28 | Conversion: 52.00% | Churn: 1.00% | Epsilon: 0.041
+Episode 6500/10000 | Reward: 23.16 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.039
+Episode 6600/10000 | Reward: 20.15 | Conversion: 48.00% | Churn: 0.00% | Epsilon: 0.037
+Episode 6700/10000 | Reward: 22.49 | Conversion: 51.00% | Churn: 0.00% | Epsilon: 0.035
+Episode 6800/10000 | Reward: 22.35 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.033
+Episode 6900/10000 | Reward: 26.11 | Conversion: 57.00% | Churn: 1.00% | Epsilon: 0.032
+Episode 7000/10000 | Reward: 23.45 | Conversion: 51.00% | Churn: 0.00% | Epsilon: 0.030
+Episode 7100/10000 | Reward: 23.19 | Conversion: 52.00% | Churn: 0.00% | Epsilon: 0.029
+Episode 7200/10000 | Reward: 27.83 | Conversion: 58.00% | Churn: 0.00% | Epsilon: 0.027
+Episode 7300/10000 | Reward: 32.73 | Conversion: 68.00% | Churn: 0.00% | Epsilon: 0.026
+Episode 7400/10000 | Reward: 23.96 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.025
+Episode 7500/10000 | Reward: 21.03 | Conversion: 51.00% | Churn: 0.00% | Epsilon: 0.023
+Episode 7600/10000 | Reward: 27.09 | Conversion: 59.00% | Churn: 0.00% | Epsilon: 0.022
+Episode 7700/10000 | Reward: 28.34 | Conversion: 60.00% | Churn: 0.00% | Epsilon: 0.021
+Episode 7800/10000 | Reward: 24.98 | Conversion: 53.00% | Churn: 0.00% | Epsilon: 0.020
+Episode 7900/10000 | Reward: 26.84 | Conversion: 56.00% | Churn: 1.00% | Epsilon: 0.019
+Episode 8000/10000 | Reward: 21.01 | Conversion: 49.00% | Churn: 0.00% | Epsilon: 0.018
+Episode 8100/10000 | Reward: 24.13 | Conversion: 56.00% | Churn: 0.00% | Epsilon: 0.017
+Episode 8200/10000 | Reward: 23.69 | Conversion: 50.00% | Churn: 0.00% | Epsilon: 0.017
+Episode 8300/10000 | Reward: 22.23 | Conversion: 51.00% | Churn: 1.00% | Epsilon: 0.016
+Episode 8400/10000 | Reward: 30.77 | Conversion: 65.00% | Churn: 0.00% | Epsilon: 0.015
+Episode 8500/10000 | Reward: 25.42 | Conversion: 55.00% | Churn: 0.00% | Epsilon: 0.014
+Episode 8600/10000 | Reward: 27.08 | Conversion: 59.00% | Churn: 0.00% | Epsilon: 0.014
+Episode 8700/10000 | Reward: 25.08 | Conversion: 54.00% | Churn: 0.00% | Epsilon: 0.013
+Episode 8800/10000 | Reward: 30.31 | Conversion: 64.00% | Churn: 0.00% | Epsilon: 0.012
+Episode 8900/10000 | Reward: 23.12 | Conversion: 52.00% | Churn: 0.00% | Epsilon: 0.012
+Episode 9000/10000 | Reward: 24.34 | Conversion: 54.00% | Churn: 0.00% | Epsilon: 0.011
+Episode 9100/10000 | Reward: 31.48 | Conversion: 65.00% | Churn: 0.00% | Epsilon: 0.011
+Episode 9200/10000 | Reward: 28.34 | Conversion: 60.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 9300/10000 | Reward: 25.81 | Conversion: 55.00% | Churn: 1.00% | Epsilon: 0.010
+Episode 9400/10000 | Reward: 29.58 | Conversion: 62.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 9500/10000 | Reward: 26.67 | Conversion: 56.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 9600/10000 | Reward: 24.64 | Conversion: 56.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 9700/10000 | Reward: 32.54 | Conversion: 68.00% | Churn: 2.00% | Epsilon: 0.010
+Episode 9800/10000 | Reward: 30.06 | Conversion: 62.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 9900/10000 | Reward: 30.30 | Conversion: 65.00% | Churn: 0.00% | Epsilon: 0.010
+Episode 10000/10000 | Reward: 30.91 | Conversion: 64.00% | Churn: 0.00% | Epsilon: 0.010
+
+===== DQN V3.1 TRAINING SUMMARY =====
+Agent: DQN
+Episodes: 10000
+Average Reward: 16.42
+Conversion Rate: 44.70
+Eligible Conversion Rate: 63.80
+Churn Rate: 0.27
+Average Steps: 8.85
+Final 100 Average Reward: 30.91
+Final 100 Conversion Rate: 64.00
+
+===== OUTCOME DISTRIBUTION =====
+conversion: 4470 (44.70%)
+unjustified_disqualification: 1867 (18.67%)
+churn: 27 (0.27%)
+qualified_disqualification: 2727 (27.27%)
+timeout: 909 (9.09%)
+
+===== ACTION DISTRIBUTION =====
+Call: 11343 (12.82%)
+Demo: 19926 (22.52%)
+Email: 29454 (33.29%)
+Disqualify: 4594 (5.19%)
+Wait: 23170 (26.18%)
+
+Training completed successfully!
+All results saved in: C:\Users\HP\Desktop\mes_cours\SmartSales-RL-Agent\multiseed\runs\seed_456\experiments\v3_1\results\dqn\training

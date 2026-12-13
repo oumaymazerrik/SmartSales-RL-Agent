@@ -1,0 +1,20 @@
+{
+  "Agent": "PPO Greedy",
+  "Training Seed": 123,
+  "Episodes": 1000,
+  "Average Reward": 34.27936706272761,
+  "Reward Std": 26.170650077725128,
+  "Conversion Rate": 69.6,
+  "Eligible Conversion Rate": 97.75280898876404,
+  "Churn Rate": 0.0,
+  "Average Steps": 5.852,
+  "Timeout Rate": 2.0,
+  "Qualified Disqualification": 28.4,
+  "Unjustified Disqualification": 0.0,
+  "Action Email (%)": 0.0,
+  "Action Call (%)": 0.0,
+  "Action Demo (%)": 63.44839371155161,
+  "Action Wait (%)": 31.698564593301437,
+  "Action Disqualify (%)": 4.853041695146958,
+  "Average Entropy": 0.7087591389984769
+}
