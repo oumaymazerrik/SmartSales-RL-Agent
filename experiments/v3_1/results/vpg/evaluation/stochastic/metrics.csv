@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps,Average Entropy,Initial State Entropy,Normalized Entropy
+VPG Stochastic,1000,22.647772291485467,34.34048007946436,60.52024825414022,-74.5,54.7,77.80938833570413,12.6,0.0,29.599999999999998,3.1,3.402,0.07177353156958453,0.06849434094911798,0.04459540254090004

@@ -1,0 +1,21 @@
+{
+    "Agent": "PPO Stochastic",
+    "Episodes": 1000,
+    "Average Reward": 33.45360293711026,
+    "Reward Std": 26.981023845222815,
+    "Maximum Reward": 60.5,
+    "Minimum Reward": -52.2,
+    "Conversion Rate": 67.60000000000001,
+    "Eligible Conversion Rate": 96.15931721194879,
+    "Churn Rate": 0.0,
+    "Timeout Rate": 2.1999999999999997,
+    "Qualified Disqualification": 29.4,
+    "Unjustified Disqualification": 0.8,
+    "Average Steps": 5.686,
+    "Average Entropy": 0.585310751128702,
+    "Initial State Entropy": 0.5300232457704842,
+    "Normalized Entropy": 0.3636740172495893,
+    "Critic MAE": 11.783112303387428,
+    "Critic RMSE": 19.17422439058339,
+    "Critic Explained Variance": 0.5124685480009357
+}

@@ -1,0 +1,18 @@
+{
+    "Agent": "VPG Greedy",
+    "Episodes": 1000,
+    "Average Reward": 22.76269451971849,
+    "Reward Std": 34.37380441191681,
+    "Maximum Reward": 60.52024825414022,
+    "Minimum Reward": -74.5,
+    "Conversion Rate": 54.900000000000006,
+    "Eligible Conversion Rate": 78.09388335704125,
+    "Churn Rate": 12.9,
+    "Timeout Rate": 0.0,
+    "Qualified Disqualification": 29.599999999999998,
+    "Unjustified Disqualification": 2.6,
+    "Average Steps": 3.417,
+    "Average Entropy": 0.07739270713695043,
+    "Initial State Entropy": 0.06849434094911798,
+    "Normalized Entropy": 0.0480867926243283
+}

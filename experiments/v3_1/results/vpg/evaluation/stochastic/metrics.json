@@ -1,0 +1,18 @@
+{
+    "Agent": "VPG Stochastic",
+    "Episodes": 1000,
+    "Average Reward": 22.647772291485467,
+    "Reward Std": 34.34048007946436,
+    "Maximum Reward": 60.52024825414022,
+    "Minimum Reward": -74.5,
+    "Conversion Rate": 54.7,
+    "Eligible Conversion Rate": 77.80938833570413,
+    "Churn Rate": 12.6,
+    "Timeout Rate": 0.0,
+    "Qualified Disqualification": 29.599999999999998,
+    "Unjustified Disqualification": 3.1,
+    "Average Steps": 3.402,
+    "Average Entropy": 0.07177353156958453,
+    "Initial State Entropy": 0.06849434094911798,
+    "Normalized Entropy": 0.04459540254090004
+}

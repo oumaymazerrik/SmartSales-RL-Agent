@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps,Average Entropy,Initial State Entropy,Normalized Entropy,Critic MAE,Critic RMSE,Critic Explained Variance
+PPO Greedy,1000,34.28307390349706,26.48919778945364,60.2,-53.0,68.5,97.43954480796586,0.0,2.1,29.299999999999997,0.1,5.626,0.6389717393787495,0.5300232457704842,0.39701546387233666,11.254157784453609,18.090795135759056,0.5632607624358817

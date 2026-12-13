@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps,Average Entropy,Initial State Entropy,Normalized Entropy
+VPG Greedy,1000,22.76269451971849,34.37380441191681,60.52024825414022,-74.5,54.900000000000006,78.09388335704125,12.9,0.0,29.599999999999998,2.6,3.417,0.07739270713695043,0.06849434094911798,0.0480867926243283

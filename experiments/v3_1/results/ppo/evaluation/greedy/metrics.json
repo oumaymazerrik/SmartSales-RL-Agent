@@ -1,0 +1,21 @@
+{
+    "Agent": "PPO Greedy",
+    "Episodes": 1000,
+    "Average Reward": 34.28307390349706,
+    "Reward Std": 26.48919778945364,
+    "Maximum Reward": 60.2,
+    "Minimum Reward": -53.0,
+    "Conversion Rate": 68.5,
+    "Eligible Conversion Rate": 97.43954480796586,
+    "Churn Rate": 0.0,
+    "Timeout Rate": 2.1,
+    "Qualified Disqualification": 29.299999999999997,
+    "Unjustified Disqualification": 0.1,
+    "Average Steps": 5.626,
+    "Average Entropy": 0.6389717393787495,
+    "Initial State Entropy": 0.5300232457704842,
+    "Normalized Entropy": 0.39701546387233666,
+    "Critic MAE": 11.254157784453609,
+    "Critic RMSE": 18.090795135759056,
+    "Critic Explained Variance": 0.5632607624358817
+}

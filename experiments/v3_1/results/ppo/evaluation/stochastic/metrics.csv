@@ -1,0 +1,2 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps,Average Entropy,Initial State Entropy,Normalized Entropy,Critic MAE,Critic RMSE,Critic Explained Variance
+PPO Stochastic,1000,33.45360293711026,26.981023845222815,60.5,-52.2,67.60000000000001,96.15931721194879,0.0,2.1999999999999997,29.4,0.8,5.686,0.585310751128702,0.5300232457704842,0.3636740172495893,11.783112303387428,19.17422439058339,0.5124685480009357
