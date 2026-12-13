@@ -1,0 +1,3 @@
+Agent,Episodes,Average Reward,Reward Std,Maximum Reward,Minimum Reward,Conversion Rate,Eligible Conversion Rate,Churn Rate,Timeout Rate,Qualified Disqualification,Unjustified Disqualification,Average Steps
+Rule-Based,1000,17.303887927087146,34.32310092370462,63.205245550473535,-51.6,46.2,66.37931034482759,0.0,23.400000000000002,30.4,0.0,9.332
+PPO Greedy,1000,33.730745580132805,26.521131070716073,60.347025346755984,-50.0,67.60000000000001,97.12643678160919,0.0,2.3,30.099999999999998,0.0,5.766

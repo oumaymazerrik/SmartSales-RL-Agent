@@ -1,0 +1,67 @@
+{
+    "model_name": "SmartSales PPO V3.1",
+    "algorithm": "PPO-Clip",
+    "inference_mode": "greedy",
+    "training_seed": 42,
+    "model_version": "3.1",
+    "deployment_status": "candidate",
+    "validation_domain": "simulated prospects",
+    "framework": "PyTorch",
+    "torch_version": "2.14.1+cpu",
+    "state_dimension": 6,
+    "action_dimension": 5,
+    "state_features": [
+        "engagement",
+        "interest",
+        "budget",
+        "readiness",
+        "fatigue",
+        "remaining_time"
+    ],
+    "state_range": [
+        0.0,
+        1.0
+    ],
+    "action_mapping": {
+        "0": "Email",
+        "1": "Call",
+        "2": "Demo",
+        "3": "Wait",
+        "4": "Disqualify"
+    },
+    "actor_architecture": [
+        6,
+        64,
+        64,
+        5
+    ],
+    "critic_architecture": [
+        6,
+        64,
+        64,
+        1
+    ],
+    "model_file": "ppo_smartsales_v31.pth",
+    "sha256": "75f561387168d1483abf5e2f12592b89a0ea199ca1095e29e52fe3eb875cbfd5",
+    "exported_at": "2026-12-13T21:03:56.694115+00:00",
+    "validation_metrics": {
+        "Agent": "PPO Greedy",
+        "Episodes": 1000,
+        "Average Reward": 33.730745580132805,
+        "Reward Std": 26.521131070716073,
+        "Maximum Reward": 60.347025346755984,
+        "Minimum Reward": -50.0,
+        "Conversion Rate": 67.60000000000001,
+        "Eligible Conversion Rate": 97.12643678160919,
+        "Churn Rate": 0.0,
+        "Timeout Rate": 2.3,
+        "Qualified Disqualification": 30.099999999999998,
+        "Unjustified Disqualification": 0.0,
+        "Average Steps": 5.766
+    },
+    "limitations": [
+        "Trained using simulated prospects",
+        "Not validated on real Salesforce data",
+        "Recommendations require human supervision"
+    ]
+}

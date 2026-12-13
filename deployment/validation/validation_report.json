@@ -1,0 +1,49 @@
+{
+    "training_seed": 42,
+    "test_seed_start": 30000,
+    "test_seed_end": 30999,
+    "identical_initial_profiles": true,
+    "baseline": {
+        "Agent": "Rule-Based",
+        "Episodes": 1000,
+        "Average Reward": 17.303887927087146,
+        "Reward Std": 34.32310092370462,
+        "Maximum Reward": 63.205245550473535,
+        "Minimum Reward": -51.6,
+        "Conversion Rate": 46.2,
+        "Eligible Conversion Rate": 66.37931034482759,
+        "Churn Rate": 0.0,
+        "Timeout Rate": 23.400000000000002,
+        "Qualified Disqualification": 30.4,
+        "Unjustified Disqualification": 0.0,
+        "Average Steps": 9.332
+    },
+    "ppo": {
+        "Agent": "PPO Greedy",
+        "Episodes": 1000,
+        "Average Reward": 33.730745580132805,
+        "Reward Std": 26.521131070716073,
+        "Maximum Reward": 60.347025346755984,
+        "Minimum Reward": -50.0,
+        "Conversion Rate": 67.60000000000001,
+        "Eligible Conversion Rate": 97.12643678160919,
+        "Churn Rate": 0.0,
+        "Timeout Rate": 2.3,
+        "Qualified Disqualification": 30.099999999999998,
+        "Unjustified Disqualification": 0.0,
+        "Average Steps": 5.766
+    },
+    "paired_comparison": {
+        "Mean Reward Difference": 16.426857653045655,
+        "PPO Wins": 463,
+        "Baseline Wins": 319,
+        "Ties": 218,
+        "Converted Only PPO": 214,
+        "Converted Only Baseline": 0
+    },
+    "critic": {
+        "MAE": 11.473168761539261,
+        "RMSE": 18.01159599002218,
+        "Explained Variance": 0.5620930183173974
+    }
+}

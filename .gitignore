@@ -9,3 +9,13 @@ multiseed/runs/**/trajectories.csv
 multiseed/evaluation/**/trajectories.csv
 __pycache__/
 *.json.bak
+
+# Testing and local environment
+.venv/
+.pytest_cache/
+__pycache__/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
