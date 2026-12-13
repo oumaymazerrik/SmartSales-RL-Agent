@@ -1,0 +1,6 @@
+outcome,Rule-Based,DQN,DDQN
+conversion,47.5,62.0,60.6
+churn,0.0,0.2,0.0
+timeout,22.8,8.7,14.399999999999999
+qualified_disqualification,29.7,28.4,23.200000000000003
+unjustified_disqualification,0.0,0.7000000000000001,1.7999999999999998
