@@ -1,0 +1,91 @@
+[
+  {
+    "step": 1024,
+    "policy_loss": -0.008072824857663363,
+    "value_loss": 745.7100397745768,
+    "entropy": 1.6078049416343372,
+    "kl": 0.0018833605863619596,
+    "mean_reward": -25.26348146236539,
+    "conversion_rate": 2.0,
+    "churn_rate": 4.0,
+    "evaluation": {
+      "conversion_rate": 8.0,
+      "churn_rate": 50.0,
+      "timeout_rate": 42.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -21.779,
+      "std_reward": 17.969774873381137,
+      "mean_cost": 6.179000000000001,
+      "mean_steps": 8.52,
+      "repeated_rate": 57.99999999999999,
+      "dominant_action_pct": 88.49765258215963,
+      "entropy": 1.6042226880604615,
+      "action_counts": {
+        "Email": 0,
+        "Call": 377,
+        "Demo": 0,
+        "Wait": 49,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Call": -2.749602122015915,
+        "Wait": -1.0683673469387756
+      }
+    }
+  },
+  {
+    "step": 2048,
+    "policy_loss": -0.00875889688419799,
+    "value_loss": 524.5231094360352,
+    "entropy": 1.5964655801653862,
+    "kl": 0.0025775381946004927,
+    "mean_reward": -22.964257931089406,
+    "conversion_rate": 5.0,
+    "churn_rate": 7.000000000000001
+  },
+  {
+    "step": 3072,
+    "policy_loss": -0.007448495637315015,
+    "value_loss": 494.45970090230304,
+    "entropy": 1.5724648237228394,
+    "kl": 0.0025211172663451484,
+    "mean_reward": -23.61709150584936,
+    "conversion_rate": 2.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 4096,
+    "policy_loss": -0.012186292248467604,
+    "value_loss": 438.87709554036456,
+    "entropy": 1.5225327933828037,
+    "kl": 0.005131686775712296,
+    "mean_reward": -22.231608589404818,
+    "conversion_rate": 5.0,
+    "churn_rate": 9.0,
+    "evaluation": {
+      "conversion_rate": 0.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 100.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -16.803,
+      "std_reward": 0.7259070188391898,
+      "mean_cost": 1.8029999999999995,
+      "mean_steps": 12.02,
+      "repeated_rate": 92.0,
+      "dominant_action_pct": 100.0,
+      "entropy": 1.516034355610316,
+      "action_counts": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 601,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Wait": -1.3979201331114808
+      }
+    }
+  }
+]

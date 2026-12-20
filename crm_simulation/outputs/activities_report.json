@@ -1,0 +1,17 @@
+{
+  "seed": 43,
+  "reference_date": "2026-12-20",
+  "prospects": 5500,
+  "activities": 33215,
+  "counts_by_type": {
+    "Email": 19843,
+    "Call": 10669,
+    "Demo": 2703
+  },
+  "validated_last_contact_and_last_7_days": true,
+  "limitations": [
+    "Activity type and reaction are heuristic simulations, not customer observations.",
+    "Historical email opens/replies and answered-call counters are not reconstructed from this log.",
+    "Do not use these synthetic reactions as observed labels or empirical RL validation."
+  ]
+}

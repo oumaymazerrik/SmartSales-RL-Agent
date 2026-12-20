@@ -1,0 +1,6 @@
+action,n_profiles,rollouts_per_profile,mean_one_step_reward,mean_one_step_conversion_frequency,mean_policy_probability_all_5500,greedy_recommendations_all_5500
+Email,150,100,-0.90843,0.0,0.002202,0
+Call,150,100,-1.07086,0.0,0.002812,0
+Demo,150,100,5.24454,0.1202,0.457888,2710
+Wait,150,100,-0.44933,0.0,0.503129,2606
+Disqualify,150,100,-21.5,0.0,0.033969,184

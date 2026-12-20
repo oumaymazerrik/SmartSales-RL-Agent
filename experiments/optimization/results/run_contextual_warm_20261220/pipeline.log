@@ -1,0 +1,95 @@
+WARM START context_warm 61 teacher training accuracy 0.9524999856948853
+context_warm 61 1024 35000 conversion 40.0
+context_warm 61 11264 35000 conversion 38.0
+context_warm 61 21504 35000 conversion 42.0
+context_warm 61 31744 35000 conversion 42.0
+context_warm 61 35000 35000 conversion 42.0
+SCREEN context_warm 61 {'Email': 221, 'Call': 970, 'Demo': 1077, 'Wait': 1173, 'Disqualify': 140} conversion 40.400000000000006
+WARM START context_warm 62 teacher training accuracy 0.949833333492279
+context_warm 62 1024 35000 conversion 36.0
+context_warm 62 11264 35000 conversion 38.0
+context_warm 62 21504 35000 conversion 40.0
+context_warm 62 31744 35000 conversion 42.0
+context_warm 62 35000 35000 conversion 42.0
+SCREEN context_warm 62 {'Email': 234, 'Call': 784, 'Demo': 1086, 'Wait': 1171, 'Disqualify': 141} conversion 43.0
+WARM START context_warm_explore 61 teacher training accuracy 0.9524999856948853
+context_warm_explore 61 1024 35000 conversion 40.0
+context_warm_explore 61 11264 35000 conversion 38.0
+context_warm_explore 61 21504 35000 conversion 40.0
+context_warm_explore 61 31744 35000 conversion 44.0
+context_warm_explore 61 35000 35000 conversion 46.0
+SCREEN context_warm_explore 61 {'Email': 262, 'Call': 841, 'Demo': 1081, 'Wait': 1157, 'Disqualify': 141} conversion 41.8
+WARM START context_warm_explore 62 teacher training accuracy 0.949833333492279
+context_warm_explore 62 1024 35000 conversion 36.0
+context_warm_explore 62 11264 35000 conversion 38.0
+context_warm_explore 62 21504 35000 conversion 38.0
+context_warm_explore 62 31744 35000 conversion 44.0
+context_warm_explore 62 35000 35000 conversion 42.0
+SCREEN context_warm_explore 62 {'Email': 361, 'Call': 698, 'Demo': 1157, 'Wait': 1116, 'Disqualify': 141} conversion 41.199999999999996
+SELECTED context_warm
+WARM START context_warm 71 teacher training accuracy 0.9503333568572998
+context_warm 71 1024 100000 conversion 38.0
+context_warm 71 11264 100000 conversion 40.0
+context_warm 71 21504 100000 conversion 42.0
+context_warm 71 31744 100000 conversion 46.0
+context_warm 71 41984 100000 conversion 46.0
+context_warm 71 52224 100000 conversion 44.0
+context_warm 71 62464 100000 conversion 46.0
+context_warm 71 72704 100000 conversion 44.0
+context_warm 71 82944 100000 conversion 46.0
+context_warm 71 93184 100000 conversion 46.0
+context_warm 71 100000 100000 conversion 46.0
+DEEP 71 {'Email': 533, 'Call': 749, 'Demo': 708, 'Wait': 1214, 'Disqualify': 117} conversion 55.60000000000001
+WARM START context_warm 72 teacher training accuracy 0.9488333463668823
+context_warm 72 1024 100000 conversion 38.0
+context_warm 72 11264 100000 conversion 38.0
+context_warm 72 21504 100000 conversion 38.0
+context_warm 72 31744 100000 conversion 44.0
+context_warm 72 41984 100000 conversion 44.0
+context_warm 72 52224 100000 conversion 44.0
+context_warm 72 62464 100000 conversion 46.0
+context_warm 72 72704 100000 conversion 44.0
+context_warm 72 82944 100000 conversion 44.0
+context_warm 72 93184 100000 conversion 46.0
+context_warm 72 100000 100000 conversion 46.0
+DEEP 72 {'Email': 463, 'Call': 886, 'Demo': 677, 'Wait': 1189, 'Disqualify': 120} conversion 56.00000000000001
+WARM START context_warm 73 teacher training accuracy 0.950166642665863
+context_warm 73 1024 100000 conversion 36.0
+context_warm 73 11264 100000 conversion 38.0
+context_warm 73 21504 100000 conversion 40.0
+context_warm 73 31744 100000 conversion 44.0
+context_warm 73 41984 100000 conversion 44.0
+context_warm 73 52224 100000 conversion 44.0
+context_warm 73 62464 100000 conversion 46.0
+context_warm 73 72704 100000 conversion 46.0
+context_warm 73 82944 100000 conversion 44.0
+context_warm 73 93184 100000 conversion 44.0
+context_warm 73 100000 100000 conversion 44.0
+DEEP 73 {'Email': 312, 'Call': 813, 'Demo': 901, 'Wait': 1182, 'Disqualify': 120} conversion 53.0
+WARM START context_warm 74 teacher training accuracy 0.9471666812896729
+context_warm 74 1024 100000 conversion 38.0
+context_warm 74 11264 100000 conversion 40.0
+context_warm 74 21504 100000 conversion 44.0
+context_warm 74 31744 100000 conversion 46.0
+context_warm 74 41984 100000 conversion 46.0
+context_warm 74 52224 100000 conversion 46.0
+context_warm 74 62464 100000 conversion 44.0
+context_warm 74 72704 100000 conversion 44.0
+context_warm 74 82944 100000 conversion 46.0
+context_warm 74 93184 100000 conversion 46.0
+context_warm 74 100000 100000 conversion 46.0
+DEEP 74 {'Email': 496, 'Call': 773, 'Demo': 738, 'Wait': 1188, 'Disqualify': 117} conversion 55.800000000000004
+WARM START context_warm 75 teacher training accuracy 0.95333331823349
+context_warm 75 1024 100000 conversion 40.0
+context_warm 75 11264 100000 conversion 40.0
+context_warm 75 21504 100000 conversion 42.0
+context_warm 75 31744 100000 conversion 46.0
+context_warm 75 41984 100000 conversion 44.0
+context_warm 75 52224 100000 conversion 44.0
+context_warm 75 62464 100000 conversion 44.0
+context_warm 75 72704 100000 conversion 44.0
+context_warm 75 82944 100000 conversion 44.0
+context_warm 75 93184 100000 conversion 44.0
+context_warm 75 100000 100000 conversion 46.0
+DEEP 75 {'Email': 372, 'Call': 851, 'Demo': 708, 'Wait': 1188, 'Disqualify': 121} conversion 56.39999999999999
+FINAL validated True

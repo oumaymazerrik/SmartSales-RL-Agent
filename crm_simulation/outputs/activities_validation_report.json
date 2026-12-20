@@ -1,0 +1,15 @@
+{
+  "prospects": 5500,
+  "activities": 33215,
+  "unique_activity_ids": 33215,
+  "activity_types": {
+    "Email": 19843,
+    "Call": 10669,
+    "Demo": 2703
+  },
+  "structural_errors": 0,
+  "recent_contact_mismatches": 0,
+  "last_contact_mismatches": 0,
+  "error_examples": [],
+  "note": "Illustrative histories may not reconcile with CRM snapshot counters."
+}

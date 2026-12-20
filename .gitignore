@@ -19,3 +19,8 @@ htmlcov/
 .env
 .env.*
 !.env.example
+
+# Archived multi-seed trajectories and local test artifacts
+experiments/legacy/multiseed/runs/**/trajectories.csv
+experiments/legacy/multiseed/evaluation/**/trajectories.csv
+tests/.artifacts/

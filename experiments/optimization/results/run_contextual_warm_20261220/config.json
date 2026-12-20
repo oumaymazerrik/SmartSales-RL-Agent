@@ -1,0 +1,41 @@
+{
+  "configs": [
+    {
+      "name": "context_warm",
+      "environment": "contextual",
+      "shaping": 8,
+      "lr": 0.00012,
+      "entropy": 0.008,
+      "warm_start": true
+    },
+    {
+      "name": "context_warm_explore",
+      "environment": "contextual",
+      "shaping": 8,
+      "lr": 0.00012,
+      "entropy": 0.025,
+      "warm_start": true
+    }
+  ],
+  "budget": 650000,
+  "screen_seeds": [
+    61,
+    62
+  ],
+  "deep_seeds": [
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "screen_steps": 35000,
+  "deep_steps": 100000,
+  "thresholds": {
+    "conversion_rate": 25,
+    "churn_rate": 15,
+    "timeout_rate": 45,
+    "unjustified_disqualification_rate": 5
+  },
+  "coverage": "each action selected by each greedy policy in 500 common held-out episodes; not a training bonus"
+}

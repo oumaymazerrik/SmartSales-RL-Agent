@@ -1,0 +1,47 @@
+RUN experiments\optimization\results\run_20261220_ppo device cpu
+BASELINE rules/mixed 21.666666666666668 ready 90.0
+sparse 42 1024 4096 conversion 10.0
+sparse 42 4096 4096 conversion 10.0
+sparse 42 1024 20000 conversion 10.0
+sparse 42 11264 20000 conversion 30.0
+sparse 42 20000 20000 conversion 34.0
+sparse 43 1024 20000 conversion 6.0
+sparse 43 11264 20000 conversion 0.0
+sparse 43 20000 20000 conversion 2.0
+potential 42 1024 4096 conversion 10.0
+potential 42 4096 4096 conversion 0.0
+potential 42 1024 20000 conversion 10.0
+potential 42 11264 20000 conversion 6.0
+potential 42 20000 20000 conversion 32.0
+potential 43 1024 20000 conversion 6.0
+potential 43 11264 20000 conversion 0.0
+potential 43 20000 20000 conversion 28.000000000000004
+potential_explore 42 1024 4096 conversion 8.0
+potential_explore 42 4096 4096 conversion 0.0
+potential_explore 42 1024 20000 conversion 8.0
+potential_explore 42 11264 20000 conversion 0.0
+potential_explore 42 20000 20000 conversion 30.0
+potential_explore 43 1024 20000 conversion 6.0
+potential_explore 43 11264 20000 conversion 0.0
+potential_explore 43 20000 20000 conversion 4.0
+potential 51 1024 100000 conversion 0.0
+potential 51 11264 100000 conversion 0.0
+potential 51 21504 100000 conversion 32.0
+potential 51 31744 100000 conversion 36.0
+potential 51 41984 100000 conversion 32.0
+potential 51 52224 100000 conversion 32.0
+potential 51 62464 100000 conversion 34.0
+potential 51 72704 100000 conversion 32.0
+potential 51 82944 100000 conversion 32.0
+potential 51 93184 100000 conversion 36.0
+potential 51 100000 100000 conversion 32.0
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\HP\Desktop\mes_cours\SmartSales-RL-Agent\experiments\optimization\run_experiments.py", line 130, in <module>
+    if __name__=="__main__": main()
+                             ^^^^^^
+  File "C:\Users\HP\Desktop\mes_cours\SmartSales-RL-Agent\experiments\optimization\run_experiments.py", line 118, in main
+    robustness.append(dict(seed=seed,mode=mode,profile=profile,sensitivity=s,dataset="synthetic",**res))
+                                                                           ^
+NameError: name 's' is not defined. Did you mean: 'st'?

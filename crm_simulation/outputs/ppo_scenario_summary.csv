@@ -1,0 +1,12 @@
+scenario_type,n,alerted_records,Email,Call,Demo,Wait,Disqualify
+contradictory_signals,50,5,0,0,30,17,3
+hesitant_prospect,50,0,0,0,35,14,1
+highly_interested,50,0,0,0,35,15,0
+insufficient_budget,50,50,0,0,0,0,50
+low_potential,50,0,0,0,0,8,42
+over_contacted,50,0,0,0,0,50,0
+promising_but_fatigued,50,0,0,0,0,50,0
+ready_to_buy,50,4,0,0,36,14,0
+silent_prospect,50,1,0,0,49,0,1
+standard,5000,137,0,0,2502,2412,86
+urgent_deadline,50,3,0,0,23,26,1

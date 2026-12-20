@@ -1,0 +1,92 @@
+[
+  {
+    "step": 1024,
+    "policy_loss": -0.00816966051934287,
+    "value_loss": 626.4568379720052,
+    "entropy": 1.607736532886823,
+    "kl": 0.001950974886616071,
+    "mean_reward": -23.030500000000004,
+    "conversion_rate": 2.0,
+    "churn_rate": 4.0,
+    "evaluation": {
+      "conversion_rate": 10.0,
+      "churn_rate": 68.0,
+      "timeout_rate": 22.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -22.346999999999998,
+      "std_reward": 20.049305249808533,
+      "mean_cost": 6.047000000000001,
+      "mean_steps": 7.64,
+      "repeated_rate": 72.0,
+      "dominant_action_pct": 98.69109947643979,
+      "entropy": 1.6040026451132001,
+      "action_counts": {
+        "Email": 0,
+        "Call": 377,
+        "Demo": 0,
+        "Wait": 5,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Call": -2.961803713527851,
+        "Wait": -0.15
+      }
+    }
+  },
+  {
+    "step": 2048,
+    "policy_loss": -0.009419338661246002,
+    "value_loss": 451.2070229848226,
+    "entropy": 1.5953283657630284,
+    "kl": 0.0030077105232824883,
+    "mean_reward": -20.9275,
+    "conversion_rate": 5.0,
+    "churn_rate": 7.000000000000001
+  },
+  {
+    "step": 3072,
+    "policy_loss": -0.008928749981957177,
+    "value_loss": 447.497620900472,
+    "entropy": 1.5665479451417923,
+    "kl": 0.003614687613056352,
+    "mean_reward": -20.500500000000002,
+    "conversion_rate": 5.0,
+    "churn_rate": 10.0
+  },
+  {
+    "step": 4096,
+    "policy_loss": -0.009745486779138446,
+    "value_loss": 368.3491490681966,
+    "entropy": 1.5309985106190045,
+    "kl": 0.0036198024463374168,
+    "mean_reward": -20.788500000000003,
+    "conversion_rate": 6.0,
+    "churn_rate": 6.0,
+    "evaluation": {
+      "conversion_rate": 10.0,
+      "churn_rate": 64.0,
+      "timeout_rate": 26.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -21.993000000000002,
+      "std_reward": 19.964731428196075,
+      "mean_cost": 6.093,
+      "mean_steps": 7.86,
+      "repeated_rate": 76.0,
+      "dominant_action_pct": 96.18320610687023,
+      "entropy": 1.5080375203760243,
+      "action_counts": {
+        "Email": 0,
+        "Call": 378,
+        "Demo": 0,
+        "Wait": 15,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Call": -2.9031746031746026,
+        "Wait": -0.14999999999999997
+      }
+    }
+  }
+]

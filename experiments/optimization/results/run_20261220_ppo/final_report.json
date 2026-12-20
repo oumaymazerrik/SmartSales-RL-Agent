@@ -1,0 +1,109 @@
+{
+  "validated": true,
+  "candidate": "potential",
+  "greedy": {
+    "conversion_rate": {
+      "mean": 34.3,
+      "std": 1.3509256086106296
+    },
+    "churn_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "timeout_rate": {
+      "mean": 39.4,
+      "std": 1.4317821063276353
+    },
+    "unjustified_disqualification_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "mean_cost": {
+      "mean": 3.6946,
+      "std": 0.1248815188488675
+    },
+    "mean_steps": {
+      "mean": 7.3870000000000005,
+      "std": 0.0716414684383284
+    },
+    "repeated_rate": {
+      "mean": 1.6,
+      "std": 1.08397416943394
+    },
+    "mean_reward": {
+      "mean": 4.115400000000001,
+      "std": 0.48397548362494575
+    }
+  },
+  "stochastic": {
+    "conversion_rate": {
+      "mean": 29.4,
+      "std": 1.8841443681416774
+    },
+    "churn_rate": {
+      "mean": 0.3,
+      "std": 0.2738612787525831
+    },
+    "timeout_rate": {
+      "mean": 39.6,
+      "std": 0.8215838362577491
+    },
+    "unjustified_disqualification_rate": {
+      "mean": 1.5,
+      "std": 0.8660254037844386
+    },
+    "mean_cost": {
+      "mean": 3.6317999999999997,
+      "std": 0.13152784876215368
+    },
+    "mean_steps": {
+      "mean": 7.32,
+      "std": 0.06910137480542625
+    },
+    "repeated_rate": {
+      "mean": 0.5,
+      "std": 0.3535533905932738
+    },
+    "mean_reward": {
+      "mean": 1.5882000000000005,
+      "std": 1.1105582267490528
+    }
+  },
+  "rule_reference": {
+    "conversion_rate": 26.5,
+    "churn_rate": 0.5,
+    "timeout_rate": 38.0,
+    "qualified_disqualification_rate": 35.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.80325,
+    "std_reward": 21.93764747956125,
+    "mean_cost": 3.97175,
+    "mean_steps": 6.5,
+    "repeated_rate": 1.0,
+    "dominant_action_pct": 46.15384615384615,
+    "entropy": null,
+    "action_counts": {
+      "Email": 96,
+      "Call": 600,
+      "Demo": 145,
+      "Wait": 389,
+      "Disqualify": 70
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.7333333333333332,
+      "Demo": 4.710344827586206,
+      "Wait": -0.15,
+      "Disqualify": 0.0
+    }
+  },
+  "criteria": {
+    "conversion_rate": 25,
+    "churn_rate": 15,
+    "timeout_rate": 45,
+    "unjustified_disqualification_rate": 5
+  },
+  "spent": 632288,
+  "failures": [],
+  "reason": "All aggregate gates passed"
+}

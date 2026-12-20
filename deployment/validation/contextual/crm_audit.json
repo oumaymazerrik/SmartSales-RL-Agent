@@ -1,0 +1,19 @@
+{
+  "selected_seed": 73,
+  "records": 5500,
+  "active": 5414,
+  "expired": 86,
+  "ready": 105,
+  "ready_review": 23,
+  "ready_review_pct": 21.904761904761905,
+  "active_action_counts": {
+    "Disqualify": 3018,
+    "Wait": 1131,
+    "Email": 585,
+    "Call": 550,
+    "Demo": 130
+  },
+  "active_unaffordable": 4077,
+  "active_unaffordable_disqualified": 3018,
+  "synthetic_only": true
+}

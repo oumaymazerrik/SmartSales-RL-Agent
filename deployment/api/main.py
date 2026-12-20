@@ -298,3 +298,7 @@ def build_crm_state(prospect: CRMProspect):
         "state_builder_version": STATE_BUILDER_VERSION,
         "normalized_state": StateBuilder.build(prospect)
     }
+
+# Versioned contextual model; the original v3.1 routes remain unchanged.
+from deployment.api.contextual import router as contextual_router
+app.include_router(contextual_router)

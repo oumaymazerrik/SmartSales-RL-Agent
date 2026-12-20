@@ -1,0 +1,22 @@
+START original 5500 5414
+original rollouts 4000
+original rollouts 8000
+  cohort     policy  episodes  eligible_episodes  conversion_rate  churn_rate  timeout_rate  qualified_disqualification_rate  unjustified_disqualification_rate  eligible_conversion_rate  mean_reward  mean_cost  mean_steps  count_Email  count_Call  count_Demo  count_Wait  count_Disqualify
+original        PPO      5414               1337        13.335796    0.018471     22.183229                        64.462505                                0.0                 54.001496    -0.063040   2.065257    3.550240         1461        3458        4433        6379              3490
+original Rule-Based      5414               1337        11.544145    0.868120     12.282970                        75.304765                                0.0                 46.746447     1.059235   1.498947    2.566864          744        2647        3343        3086              4077
+START diverse_v2 5500 5450
+diverse_v2 rollouts 4000
+diverse_v2 rollouts 8000
+    cohort     policy  episodes  eligible_episodes  conversion_rate  churn_rate  timeout_rate  qualified_disqualification_rate  unjustified_disqualification_rate  eligible_conversion_rate  mean_reward  mean_cost  mean_steps  count_Email  count_Call  count_Demo  count_Wait  count_Disqualify
+diverse_v2        PPO      5450               3595        40.385321    0.036697     31.798165                        27.779817                                0.0                 61.223922     7.469248   3.905982    5.416514         2792        6392        8726       10096              1514
+diverse_v2 Rule-Based      5450               3595        34.825688    2.165138     28.972477                        34.036697                                0.0                 52.795549     4.909550   4.133569    4.985138         1873        5739       10216        7486              1855
+START diverse_v3 11000 10900
+diverse_v3 rollouts 4000
+diverse_v3 rollouts 8000
+diverse_v3 rollouts 12000
+diverse_v3 rollouts 16000
+diverse_v3 rollouts 20000
+    cohort     policy  episodes  eligible_episodes  conversion_rate  churn_rate  timeout_rate  qualified_disqualification_rate  unjustified_disqualification_rate  eligible_conversion_rate  mean_reward  mean_cost  mean_steps  count_Email  count_Call  count_Demo  count_Wait  count_Disqualify
+diverse_v3        PPO     10900               7305        40.100917    0.045872     32.862385                        26.990826                                0.0                 59.835729     7.136849   3.962693    5.513211         5854       12866       17705       20727              2942
+diverse_v3 Rule-Based     10900               7305        34.697248    2.155963     30.165138                        32.981651                                0.0                 51.772758     4.625927   4.189211    5.074220         3888       11862       20556       15408              3595
+COMPLETE 43528 episodes

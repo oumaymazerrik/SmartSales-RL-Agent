@@ -1,0 +1,204 @@
+{
+  "timestamp_utc": "2026-12-20T21:47:47.943565+00:00",
+  "environment": "SalesEnvV32",
+  "algorithm": "PPO-Clip standalone",
+  "steps_per_seed": 100000,
+  "evaluation_episodes_per_seed": 300,
+  "note": "Synthetic environment only; not direct evidence of commercial effectiveness.",
+  "results": [
+    {
+      "seed": 43,
+      "steps": 100000,
+      "train_episodes": 9555,
+      "eval_greedy": {
+        "mean_reward": -13.447935143346731,
+        "std_reward": 31.410145376954627,
+        "conversion_rate": 21.666666666666668,
+        "churn_rate": 77.0,
+        "timeout_rate": 1.3333333333333333,
+        "qualified_disqualification_rate": 0.0,
+        "unjustified_disqualification_rate": 0.0,
+        "mean_steps": 9.076666666666666,
+        "action_counts": {
+          "Call": 2571,
+          "Demo": 152
+        },
+        "outcome_counts": {
+          "churn": 231,
+          "timeout": 4,
+          "conversion": 65
+        }
+      },
+      "eval_stochastic": {
+        "mean_reward": -0.5669222456005627,
+        "std_reward": 31.44874148860871,
+        "conversion_rate": 31.333333333333332,
+        "churn_rate": 5.333333333333333,
+        "timeout_rate": 16.333333333333332,
+        "qualified_disqualification_rate": 15.666666666666666,
+        "unjustified_disqualification_rate": 31.333333333333332,
+        "mean_steps": 11.206666666666667,
+        "action_counts": {
+          "Wait": 950,
+          "Call": 1676,
+          "Email": 296,
+          "Disqualify": 141,
+          "Demo": 299
+        },
+        "outcome_counts": {
+          "conversion": 94,
+          "qualified_disqualification": 47,
+          "churn": 16,
+          "unjustified_disqualification": 94,
+          "timeout": 49
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "steps": 100000,
+      "train_episodes": 10345,
+      "eval_greedy": {
+        "mean_reward": -13.533754524985351,
+        "std_reward": 31.666290091737366,
+        "conversion_rate": 22.333333333333332,
+        "churn_rate": 76.33333333333333,
+        "timeout_rate": 1.3333333333333333,
+        "qualified_disqualification_rate": 0.0,
+        "unjustified_disqualification_rate": 0.0,
+        "mean_steps": 8.853333333333333,
+        "action_counts": {
+          "Call": 2430,
+          "Demo": 226
+        },
+        "outcome_counts": {
+          "churn": 229,
+          "timeout": 4,
+          "conversion": 67
+        }
+      },
+      "eval_stochastic": {
+        "mean_reward": -5.442803679226502,
+        "std_reward": 29.029653364521995,
+        "conversion_rate": 23.0,
+        "churn_rate": 11.0,
+        "timeout_rate": 18.333333333333332,
+        "qualified_disqualification_rate": 17.666666666666668,
+        "unjustified_disqualification_rate": 30.0,
+        "mean_steps": 10.993333333333334,
+        "action_counts": {
+          "Call": 1572,
+          "Disqualify": 143,
+          "Email": 526,
+          "Demo": 275,
+          "Wait": 782
+        },
+        "outcome_counts": {
+          "qualified_disqualification": 53,
+          "churn": 33,
+          "unjustified_disqualification": 90,
+          "timeout": 55,
+          "conversion": 69
+        }
+      }
+    },
+    {
+      "seed": 45,
+      "steps": 100000,
+      "train_episodes": 10030,
+      "eval_greedy": {
+        "mean_reward": -15.193108765932084,
+        "std_reward": 33.0491313562124,
+        "conversion_rate": 22.666666666666668,
+        "churn_rate": 53.0,
+        "timeout_rate": 24.333333333333332,
+        "qualified_disqualification_rate": 0.0,
+        "unjustified_disqualification_rate": 0.0,
+        "mean_steps": 11.11,
+        "action_counts": {
+          "Call": 1779,
+          "Wait": 1378,
+          "Demo": 167,
+          "Email": 9
+        },
+        "outcome_counts": {
+          "churn": 159,
+          "timeout": 73,
+          "conversion": 68
+        }
+      },
+      "eval_stochastic": {
+        "mean_reward": -5.438277753864084,
+        "std_reward": 28.29237213454602,
+        "conversion_rate": 23.0,
+        "churn_rate": 5.333333333333333,
+        "timeout_rate": 19.0,
+        "qualified_disqualification_rate": 21.0,
+        "unjustified_disqualification_rate": 31.666666666666668,
+        "mean_steps": 10.023333333333333,
+        "action_counts": {
+          "Call": 1200,
+          "Email": 461,
+          "Wait": 893,
+          "Demo": 295,
+          "Disqualify": 158
+        },
+        "outcome_counts": {
+          "conversion": 69,
+          "qualified_disqualification": 63,
+          "unjustified_disqualification": 95,
+          "timeout": 57,
+          "churn": 16
+        }
+      }
+    },
+    {
+      "seed": 46,
+      "steps": 100000,
+      "train_episodes": 8047,
+      "eval_greedy": {
+        "mean_reward": -4.817756298450473,
+        "std_reward": 34.08859433901685,
+        "conversion_rate": 29.333333333333332,
+        "churn_rate": 42.333333333333336,
+        "timeout_rate": 28.333333333333332,
+        "qualified_disqualification_rate": 0.0,
+        "unjustified_disqualification_rate": 0.0,
+        "mean_steps": 11.77,
+        "action_counts": {
+          "Call": 2801,
+          "Wait": 730
+        },
+        "outcome_counts": {
+          "timeout": 85,
+          "churn": 127,
+          "conversion": 88
+        }
+      },
+      "eval_stochastic": {
+        "mean_reward": -1.5303766461687132,
+        "std_reward": 33.522537854067735,
+        "conversion_rate": 32.0,
+        "churn_rate": 10.666666666666666,
+        "timeout_rate": 42.0,
+        "qualified_disqualification_rate": 3.6666666666666665,
+        "unjustified_disqualification_rate": 11.666666666666666,
+        "mean_steps": 13.636666666666667,
+        "action_counts": {
+          "Wait": 1335,
+          "Call": 2324,
+          "Email": 229,
+          "Disqualify": 46,
+          "Demo": 157
+        },
+        "outcome_counts": {
+          "timeout": 126,
+          "unjustified_disqualification": 35,
+          "churn": 32,
+          "conversion": 96,
+          "qualified_disqualification": 11
+        }
+      }
+    }
+  ]
+}

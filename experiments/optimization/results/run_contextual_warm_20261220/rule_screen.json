@@ -1,0 +1,28 @@
+{
+  "conversion_rate": 40.0,
+  "churn_rate": 2.6,
+  "timeout_rate": 28.199999999999996,
+  "qualified_disqualification_rate": 29.2,
+  "unjustified_disqualification_rate": 0.0,
+  "mean_reward": 5.464499999999998,
+  "std_reward": 24.316775788537424,
+  "mean_cost": 5.6555,
+  "mean_steps": 7.052,
+  "repeated_rate": 0.4,
+  "dominant_action_pct": 34.5150311968236,
+  "entropy": null,
+  "action_counts": {
+    "Email": 231,
+    "Call": 820,
+    "Demo": 1217,
+    "Wait": 1112,
+    "Disqualify": 146
+  },
+  "reward_by_action": {
+    "Email": -0.25,
+    "Call": -1.0926829268292684,
+    "Demo": 3.1658175842235003,
+    "Wait": -0.15000000000000002,
+    "Disqualify": 0.0
+  }
+}

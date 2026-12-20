@@ -1,0 +1,5 @@
+,,conversion_rate,conversion_rate,churn_rate,churn_rate,timeout_rate,timeout_rate,mean_cost,mean_cost,mean_reward,mean_reward
+,,mean,std,mean,std,mean,std,mean,std,mean,std
+candidate,mode,,,,,,,,,,
+context_potential_screen,greedy,21.5,,0.0,,78.5,,5.1884999999999994,,-8.363500000000002,
+context_potential_screen,stochastic,35.0,,0.5,,57.99999999999999,,6.959250000000001,,-2.8342500000000013,

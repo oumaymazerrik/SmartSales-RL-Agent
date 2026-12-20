@@ -1,0 +1,53 @@
+{
+  "standard_prospects": 5000,
+  "special_scenarios": 500,
+  "state_records": 5500,
+  "valid_records": 5500,
+  "error_count": 0,
+  "scenario_coverage": {
+    "highly_interested": 50,
+    "insufficient_budget": 50,
+    "over_contacted": 50,
+    "silent_prospect": 50,
+    "urgent_deadline": 50,
+    "contradictory_signals": 50,
+    "ready_to_buy": 50,
+    "low_potential": 50,
+    "hesitant_prospect": 50,
+    "promising_but_fatigued": 50
+  },
+  "standard_state_statistics": {
+    "engagement": {
+      "mean": 0.5738,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "interest": {
+      "mean": 0.4967,
+      "min": 0.0186,
+      "max": 0.987
+    },
+    "budget": {
+      "mean": 0.7084,
+      "min": 0.0305,
+      "max": 1.0
+    },
+    "readiness": {
+      "mean": 0.3619,
+      "min": 0.0019,
+      "max": 0.8648
+    },
+    "fatigue": {
+      "mean": 0.2862,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "remaining_time": {
+      "mean": 0.5029,
+      "min": 0.0,
+      "max": 1.0
+    }
+  },
+  "errors": [],
+  "scope": "Structure and StateBuilder consistency only, not customer realism"
+}

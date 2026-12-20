@@ -1,4 +1,4 @@
-﻿import random
+import random
 import numpy as np
 import torch
 import torch.nn as nn
@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 from experiments.v2.sales_env import SalesEnv
 from experiments.v2.dqn import DQN
-from common.replay_buffer import ReplayBuffer
+from experiments.common.replay_buffer import ReplayBuffer
 
 
 # Hyperparameters

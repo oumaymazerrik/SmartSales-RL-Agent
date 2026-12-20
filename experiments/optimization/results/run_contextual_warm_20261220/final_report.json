@@ -1,0 +1,141 @@
+{
+  "validated": true,
+  "performance_gates": true,
+  "all_actions_each_seed": true,
+  "candidate": "context_warm",
+  "greedy": {
+    "conversion_rate": {
+      "mean": 55.36,
+      "std": 1.3520355024924455
+    },
+    "churn_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "timeout_rate": {
+      "mean": 20.84,
+      "std": 1.3667479650615906
+    },
+    "unjustified_disqualification_rate": {
+      "mean": 0.0,
+      "std": 0.0
+    },
+    "mean_cost": {
+      "mean": 4.266779999999999,
+      "std": 0.24244806041707134
+    },
+    "mean_steps": {
+      "mean": 6.614400000000001,
+      "std": 0.07703765313143934
+    },
+    "repeated_rate": {
+      "mean": 1.2000000000000002,
+      "std": 0.24494897427831785
+    },
+    "mean_reward": {
+      "mean": 14.751219999999998,
+      "std": 0.9688548198775715
+    }
+  },
+  "stochastic": {
+    "conversion_rate": {
+      "mean": 54.120000000000005,
+      "std": 1.0917875251164952
+    },
+    "churn_rate": {
+      "mean": 0.04,
+      "std": 0.08944271909999159
+    },
+    "timeout_rate": {
+      "mean": 21.4,
+      "std": 0.8485281374238571
+    },
+    "unjustified_disqualification_rate": {
+      "mean": 0.27999999999999997,
+      "std": 0.22803508501982758
+    },
+    "mean_cost": {
+      "mean": 4.31414,
+      "std": 0.16568747086005034
+    },
+    "mean_steps": {
+      "mean": 6.808,
+      "std": 0.06889121859859937
+    },
+    "repeated_rate": {
+      "mean": 1.16,
+      "std": 0.3577708763999664
+    },
+    "mean_reward": {
+      "mean": 14.015859999999998,
+      "std": 0.7596560655981098
+    }
+  },
+  "action_counts": [
+    {
+      "Email": 533,
+      "Call": 749,
+      "Demo": 708,
+      "Wait": 1214,
+      "Disqualify": 117
+    },
+    {
+      "Email": 463,
+      "Call": 886,
+      "Demo": 677,
+      "Wait": 1189,
+      "Disqualify": 120
+    },
+    {
+      "Email": 312,
+      "Call": 813,
+      "Demo": 901,
+      "Wait": 1182,
+      "Disqualify": 120
+    },
+    {
+      "Email": 496,
+      "Call": 773,
+      "Demo": 738,
+      "Wait": 1188,
+      "Disqualify": 117
+    },
+    {
+      "Email": 372,
+      "Call": 851,
+      "Demo": 708,
+      "Wait": 1188,
+      "Disqualify": 121
+    }
+  ],
+  "rule_reference": {
+    "conversion_rate": 45.800000000000004,
+    "churn_rate": 2.6,
+    "timeout_rate": 26.8,
+    "qualified_disqualification_rate": 24.8,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 7.937999999999998,
+    "std_reward": 24.99031904558243,
+    "mean_cost": 5.712,
+    "mean_steps": 7.084,
+    "repeated_rate": 0.8,
+    "dominant_action_pct": 34.21795595708639,
+    "entropy": null,
+    "action_counts": {
+      "Email": 243,
+      "Call": 864,
+      "Demo": 1212,
+      "Wait": 1099,
+      "Disqualify": 124
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.3381944444444445,
+      "Demo": 4.414851485148514,
+      "Wait": -0.15,
+      "Disqualify": 0.0
+    }
+  },
+  "spent": 640000,
+  "note": "Synthetic simulator only; action coverage is necessary, not sufficient for contextual utility."
+}

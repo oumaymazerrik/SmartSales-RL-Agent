@@ -1,0 +1,236 @@
+[
+  {
+    "name": "sparse",
+    "config": {
+      "name": "sparse",
+      "shaping": 0,
+      "lr": 0.0003,
+      "entropy": 0.01
+    },
+    "greedy": {
+      "conversion_rate": {
+        "mean": 14.500000000000002,
+        "std": 18.38477631085024
+      },
+      "churn_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 83.25,
+        "std": 15.90990257669732
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 3.0460000000000003,
+        "std": 1.435780319199285
+      },
+      "mean_steps": {
+        "mean": 10.98,
+        "std": 0.39597979746446693
+      },
+      "repeated_rate": {
+        "mean": 60.5,
+        "std": 31.11269837220809
+      },
+      "mean_reward": {
+        "mean": -9.7335,
+        "std": 8.304615591645407
+      }
+    },
+    "stochastic": {
+      "conversion_rate": {
+        "mean": 20.5,
+        "std": 1.4142135623730951
+      },
+      "churn_rate": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 54.25,
+        "std": 1.0606601717798263
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 5.5,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 4.0235,
+        "std": 0.016263455967290372
+      },
+      "mean_steps": {
+        "mean": 8.705,
+        "std": 0.10606601717798111
+      },
+      "repeated_rate": {
+        "mean": 8.25,
+        "std": 2.4748737341529163
+      },
+      "mean_reward": {
+        "mean": -6.135999999999999,
+        "std": 0.7085209947489204
+      }
+    },
+    "score": -28.3434
+  },
+  {
+    "name": "potential",
+    "config": {
+      "name": "potential",
+      "shaping": 8,
+      "lr": 0.0003,
+      "entropy": 0.01
+    },
+    "greedy": {
+      "conversion_rate": {
+        "mean": 27.25,
+        "std": 4.596194077712559
+      },
+      "churn_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 70.75,
+        "std": 6.7175144212722016
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 4.182125,
+        "std": 0.10306081335793903
+      },
+      "mean_steps": {
+        "mean": 10.34,
+        "std": 0.6858935777509503
+      },
+      "repeated_rate": {
+        "mean": 32.75,
+        "std": 18.738329701443508
+      },
+      "mean_reward": {
+        "mean": -3.8946249999999996,
+        "std": 2.7430439809179146
+      }
+    },
+    "stochastic": {
+      "conversion_rate": {
+        "mean": 21.25,
+        "std": 1.0606601717798212
+      },
+      "churn_rate": {
+        "mean": 2.25,
+        "std": 0.3535533905932738
+      },
+      "timeout_rate": {
+        "mean": 54.25,
+        "std": 1.7677669529663738
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 4.5,
+        "std": 0.7071067811865476
+      },
+      "mean_cost": {
+        "mean": 4.2056249999999995,
+        "std": 0.03553211575462473
+      },
+      "mean_steps": {
+        "mean": 8.9725,
+        "std": 0.21566756826189679
+      },
+      "repeated_rate": {
+        "mean": 6.5,
+        "std": 0.7071067811865481
+      },
+      "mean_reward": {
+        "mean": -5.980625,
+        "std": 0.4594426310759587
+      }
+    },
+    "score": -9.79785
+  },
+  {
+    "name": "potential_explore",
+    "config": {
+      "name": "potential_explore",
+      "shaping": 8,
+      "lr": 0.0003,
+      "entropy": 0.035
+    },
+    "greedy": {
+      "conversion_rate": {
+        "mean": 17.25,
+        "std": 13.08147545195113
+      },
+      "churn_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 79.5,
+        "std": 11.313708498984761
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 3.5410000000000004,
+        "std": 0.9793428919433684
+      },
+      "mean_steps": {
+        "mean": 10.780000000000001,
+        "std": 0.45961940777125615
+      },
+      "repeated_rate": {
+        "mean": 50.5,
+        "std": 28.284271247461902
+      },
+      "mean_reward": {
+        "mean": -8.565999999999999,
+        "std": 5.9503035636847965
+      }
+    },
+    "stochastic": {
+      "conversion_rate": {
+        "mean": 21.75,
+        "std": 0.3535533905932738
+      },
+      "churn_rate": {
+        "mean": 2.0,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 54.75,
+        "std": 1.0606601717798263
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 3.75,
+        "std": 1.0606601717798212
+      },
+      "mean_cost": {
+        "mean": 4.4136250000000015,
+        "std": 0.12780955069946892
+      },
+      "mean_steps": {
+        "mean": 8.9025,
+        "std": 0.10960155108391567
+      },
+      "repeated_rate": {
+        "mean": 6.0,
+        "std": 0.0
+      },
+      "mean_reward": {
+        "mean": -5.738625000000001,
+        "std": 0.4813629412927414
+      }
+    },
+    "score": -23.916400000000003
+  }
+]

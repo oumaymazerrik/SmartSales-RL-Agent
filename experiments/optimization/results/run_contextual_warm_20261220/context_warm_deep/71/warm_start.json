@@ -1,0 +1,6 @@
+{
+  "examples": 6000,
+  "epochs": 18,
+  "training_accuracy": 0.9503333568572998,
+  "teacher": "synthetic contextual rule; not used during PPO"
+}

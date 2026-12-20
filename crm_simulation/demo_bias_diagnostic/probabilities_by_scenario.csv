@@ -1,0 +1,12 @@
+scenario_type,n,mean_probability_email,greedy_count_email,mean_probability_call,greedy_count_call,mean_probability_demo,greedy_count_demo,mean_probability_wait,greedy_count_wait,mean_probability_disqualify,greedy_count_disqualify
+contradictory_signals,50,0.001724,0,0.002171,0,0.522327,30,0.427989,17,0.045789,3
+hesitant_prospect,50,0.002751,0,0.003417,0,0.517735,35,0.456474,14,0.019623,1
+highly_interested,50,0.000285,0,0.000191,0,0.670109,35,0.329414,15,0.0,0
+insufficient_budget,50,0.00099,0,0.003233,0,0.028544,0,0.029115,0,0.938118,50
+low_potential,50,0.006179,0,0.013621,0,0.027021,0,0.266332,8,0.686847,42
+over_contacted,50,8e-06,0,3.3e-05,0,0.000461,0,0.995579,50,0.00392,0
+promising_but_fatigued,50,3e-06,0,5e-06,0,0.001515,0,0.998477,50,0.0,0
+ready_to_buy,50,0.000229,0,0.00015,0,0.665185,36,0.334436,14,0.0,0
+silent_prospect,50,0.006483,0,0.006046,0,0.816861,49,0.1596,0,0.011011,1
+standard,5000,0.002191,0,0.002737,0,0.466792,2502,0.508283,2412,0.019997,86
+urgent_deadline,50,0.00456,0,0.006725,0,0.438658,23,0.518505,26,0.031551,1

@@ -1,0 +1,69 @@
+{
+  "seed": 20261222,
+  "model_version": "4.0-contextual",
+  "model_seed": 73,
+  "standard": 10000,
+  "special": 1000,
+  "records": 11000,
+  "active": 10900,
+  "expired": 100,
+  "activities": 54116,
+  "budget_mix_standard_assumption": {
+    "insufficient": 0.2,
+    "near_short": 0.15,
+    "sufficient": 0.4,
+    "surplus": 0.25
+  },
+  "standard_segments": {
+    "cold": 1800,
+    "engaged_unqualified": 1800,
+    "interested": 1700,
+    "ready_to_buy": 1300,
+    "hesitant": 1300,
+    "fatigued": 1100,
+    "dormant": 1000
+  },
+  "special_counts": {
+    "insufficient_budget": 100,
+    "budget_threshold": 100,
+    "urgent_deadline": 100,
+    "expired_cycle": 100,
+    "ready_to_buy": 100,
+    "highly_interested": 100,
+    "over_contacted": 100,
+    "promising_but_fatigued": 100,
+    "silent_prospect": 100,
+    "contradictory_signals": 100
+  },
+  "affordable": 7305,
+  "unaffordable": 3595,
+  "actions_all": {
+    "Email": 2844,
+    "Call": 1834,
+    "Demo": 1517,
+    "Wait": 2175,
+    "Disqualify": 2630
+  },
+  "actions_active": {
+    "Email": 2844,
+    "Call": 1834,
+    "Demo": 1424,
+    "Wait": 2168,
+    "Disqualify": 2630
+  },
+  "active_over_contact": 0,
+  "active_affordable_disqualification": 0,
+  "ready_count": 1171,
+  "ready_review": 101,
+  "review_only": 201,
+  "previous_active": 5414,
+  "previous_unaffordable": 4077,
+  "previous_actions_active": {
+    "Disqualify": 3018,
+    "Wait": 1131,
+    "Email": 585,
+    "Call": 550,
+    "Demo": 130
+  },
+  "limitation": "Synthetic stress cohort; illustrative segment and budget shares, not calibrated real prevalence. One-step action recommendations, not conversion outcomes. No training or model modification."
+}

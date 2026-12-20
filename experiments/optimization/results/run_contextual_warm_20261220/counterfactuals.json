@@ -1,0 +1,2303 @@
+[
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "cold",
+    "first_action": "Email",
+    "conversion_rate": 38.333333333333336,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 58.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -4.877916666666668,
+    "std_reward": 28.488756404817945,
+    "mean_cost": 10.627916666666666,
+    "mean_steps": 17.608333333333334,
+    "repeated_rate": 45.0,
+    "dominant_action_pct": 30.951254141031708,
+    "entropy": null,
+    "action_counts": {
+      "Email": 654,
+      "Call": 486,
+      "Demo": 398,
+      "Wait": 575,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.2882262996941896,
+      "Call": -0.9234567901234569,
+      "Demo": 0.347236180904522,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "cold",
+    "first_action": "Call",
+    "conversion_rate": 37.5,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 56.666666666666664,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -5.246666666666669,
+    "std_reward": 28.607608787795524,
+    "mean_cost": 10.288333333333332,
+    "mean_steps": 17.591666666666665,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 30.885836096636666,
+    "entropy": null,
+    "action_counts": {
+      "Email": 652,
+      "Call": 549,
+      "Demo": 342,
+      "Wait": 568,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.8637522768670308,
+      "Demo": 0.2713450292397658,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "cold",
+    "first_action": "Demo",
+    "conversion_rate": 25.833333333333336,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 68.33333333333333,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -12.625416666666668,
+    "std_reward": 25.525691302941347,
+    "mean_cost": 11.250416666666668,
+    "mean_steps": 18.475,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 31.709517365809653,
+    "entropy": null,
+    "action_counts": {
+      "Email": 703,
+      "Call": 469,
+      "Demo": 443,
+      "Wait": 602,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.322388059701492,
+      "Demo": -1.4194130925507908,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "cold",
+    "first_action": "Wait",
+    "conversion_rate": 35.833333333333336,
+    "churn_rate": 8.333333333333332,
+    "timeout_rate": 55.833333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -6.435416666666668,
+    "std_reward": 28.41661588155286,
+    "mean_cost": 10.310416666666667,
+    "mean_steps": 17.525,
+    "repeated_rate": 40.833333333333336,
+    "dominant_action_pct": 29.339039467427483,
+    "entropy": null,
+    "action_counts": {
+      "Email": 617,
+      "Call": 509,
+      "Demo": 365,
+      "Wait": 612,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.29051863857374394,
+      "Call": -0.8982318271119841,
+      "Demo": -0.12054794520548023,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "cold",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "interested",
+    "first_action": "Email",
+    "conversion_rate": 76.66666666666667,
+    "churn_rate": 5.0,
+    "timeout_rate": 18.333333333333332,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 16.396666666666665,
+    "std_reward": 27.985111914889472,
+    "mean_cost": 10.270000000000001,
+    "mean_steps": 11.608333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 42.9289303661163,
+    "entropy": null,
+    "action_counts": {
+      "Email": 127,
+      "Call": 221,
+      "Demo": 598,
+      "Wait": 447,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 1.485067873303168,
+      "Demo": 2.9066889632107022,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "interested",
+    "first_action": "Call",
+    "conversion_rate": 77.5,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 18.333333333333332,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 16.7,
+    "std_reward": 27.04639609387296,
+    "mean_cost": 10.508333333333333,
+    "mean_steps": 11.258333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 45.8179126572909,
+    "entropy": null,
+    "action_counts": {
+      "Email": 9,
+      "Call": 246,
+      "Demo": 619,
+      "Wait": 477,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 1.5780487804878058,
+      "Demo": 2.7295638126009694,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "interested",
+    "first_action": "Demo",
+    "conversion_rate": 76.66666666666667,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 20.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 15.150416666666665,
+    "std_reward": 27.476229496173396,
+    "mean_cost": 11.682916666666667,
+    "mean_steps": 11.791666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 53.92226148409894,
+    "entropy": null,
+    "action_counts": {
+      "Email": 8,
+      "Call": 127,
+      "Demo": 763,
+      "Wait": 517,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 0.3417322834645671,
+      "Demo": 2.4301441677588462,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "interested",
+    "first_action": "Wait",
+    "conversion_rate": 79.16666666666666,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 17.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 18.0775,
+    "std_reward": 26.88164789870591,
+    "mean_cost": 10.130833333333333,
+    "mean_steps": 10.958333333333334,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.69201520912547,
+    "entropy": null,
+    "action_counts": {
+      "Email": 1,
+      "Call": 197,
+      "Demo": 614,
+      "Wait": 503,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 2.854822335025381,
+      "Demo": 2.740390879478827,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "interested",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "ready",
+    "first_action": "Email",
+    "conversion_rate": 84.16666666666667,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 10.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 25.521249999999995,
+    "std_reward": 23.80450032950702,
+    "mean_cost": 5.187083333333334,
+    "mean_steps": 5.075,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 58.78489326765189,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 358,
+      "Wait": 131,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Demo": 8.693296089385475,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "ready",
+    "first_action": "Call",
+    "conversion_rate": 86.66666666666667,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 9.166666666666666,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 27.9125,
+    "std_reward": 22.230146807507445,
+    "mean_cost": 4.3375,
+    "mean_steps": 4.05,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 52.26337448559671,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 122,
+      "Demo": 254,
+      "Wait": 110,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": 12.191803278688523,
+      "Demo": 7.396062992125984,
+      "Wait": -0.14999999999999994
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "ready",
+    "first_action": "Demo",
+    "conversion_rate": 87.5,
+    "churn_rate": 1.6666666666666667,
+    "timeout_rate": 10.833333333333334,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 27.970833333333324,
+    "std_reward": 21.68361284408625,
+    "mean_cost": 4.987500000000001,
+    "mean_steps": 4.008333333333334,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 75.46777546777547,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 363,
+      "Wait": 118,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 9.295316804407713,
+      "Wait": -0.1499999999999999
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "ready",
+    "first_action": "Wait",
+    "conversion_rate": 90.83333333333333,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 5.833333333333333,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 30.07833333333333,
+    "std_reward": 19.504290909666235,
+    "mean_cost": 4.546666666666667,
+    "mean_steps": 4.291666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 62.71844660194175,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 323,
+      "Wait": 192,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 11.26377708978328,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "ready",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "no_budget",
+    "first_action": "Email",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.25,
+    "std_reward": 0.0,
+    "mean_cost": 0.25,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "no_budget",
+    "first_action": "Call",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.8000000000000002,
+    "std_reward": 1.1102230246251565e-16,
+    "mean_cost": 0.8000000000000002,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 120,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Call": -0.8000000000000002,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "no_budget",
+    "first_action": "Demo",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -1.6000000000000003,
+    "std_reward": 2.220446049250313e-16,
+    "mean_cost": 1.6000000000000003,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 120,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Demo": -1.6000000000000003,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "no_budget",
+    "first_action": "Wait",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.14999999999999997,
+    "std_reward": 2.7755575615628914e-17,
+    "mean_cost": 0.14999999999999997,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 120,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Wait": -0.14999999999999997,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "no_budget",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "fatigued",
+    "first_action": "Email",
+    "conversion_rate": 61.66666666666667,
+    "churn_rate": 19.166666666666668,
+    "timeout_rate": 19.166666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 7.722499999999998,
+    "std_reward": 30.90010305403527,
+    "mean_cost": 9.277500000000002,
+    "mean_steps": 11.716666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.44381223328592,
+    "entropy": null,
+    "action_counts": {
+      "Email": 135,
+      "Call": 9,
+      "Demo": 609,
+      "Wait": 653,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -2.1018518518518516,
+      "Call": -7.466666666666667,
+      "Demo": 2.2587848932676517,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "fatigued",
+    "first_action": "Call",
+    "conversion_rate": 58.333333333333336,
+    "churn_rate": 17.5,
+    "timeout_rate": 24.166666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 5.65708333333333,
+    "std_reward": 31.040210007768778,
+    "mean_cost": 9.676250000000001,
+    "mean_steps": 11.691666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.68567355666429,
+    "entropy": null,
+    "action_counts": {
+      "Email": 18,
+      "Call": 137,
+      "Demo": 593,
+      "Wait": 655,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.7854014598540144,
+      "Demo": 1.7305227655986506,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "fatigued",
+    "first_action": "Demo",
+    "conversion_rate": 57.49999999999999,
+    "churn_rate": 17.5,
+    "timeout_rate": 25.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 4.1875,
+    "std_reward": 30.81272684162612,
+    "mean_cost": 10.6875,
+    "mean_steps": 12.033333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 21,
+      "Call": 26,
+      "Demo": 722,
+      "Wait": 675,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -3.107692307692308,
+      "Demo": 0.9554016620498611,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "fatigued",
+    "first_action": "Wait",
+    "conversion_rate": 68.33333333333333,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 25.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 10.670833333333333,
+    "std_reward": 30.690341574707542,
+    "mean_cost": 11.245833333333334,
+    "mean_steps": 12.775,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.032615786040445,
+    "entropy": null,
+    "action_counts": {
+      "Email": 9,
+      "Call": 10,
+      "Demo": 767,
+      "Wait": 747,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -9.8,
+      "Demo": 1.946284224250326,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "fatigued",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "urgent",
+    "first_action": "Email",
+    "conversion_rate": 34.166666666666664,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 62.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.36833333333333135,
+    "std_reward": 26.887196405641767,
+    "mean_cost": 3.0900000000000007,
+    "mean_steps": 2.775,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 63.96396396396396,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 213,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Demo": 0.34835680751173664
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "urgent",
+    "first_action": "Call",
+    "conversion_rate": 36.666666666666664,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 57.49999999999999,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.3833333333333335,
+    "std_reward": 28.071427743446815,
+    "mean_cost": 3.2,
+    "mean_steps": 2.5,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 60.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 120,
+      "Demo": 180,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": 6.533333333333335,
+      "Demo": -3.433333333333334
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "urgent",
+    "first_action": "Demo",
+    "conversion_rate": 38.333333333333336,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 55.00000000000001,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.469999999999999,
+    "std_reward": 28.43166837641904,
+    "mean_cost": 3.9466666666666668,
+    "mean_steps": 2.466666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 296,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 0.5959459459459449
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "urgent",
+    "first_action": "Wait",
+    "conversion_rate": 46.666666666666664,
+    "churn_rate": 0.0,
+    "timeout_rate": 53.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 7.796666666666668,
+    "std_reward": 27.956868366984324,
+    "mean_cost": 2.8700000000000006,
+    "mean_steps": 2.7,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 62.96296296296296,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 204,
+      "Wait": 120,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 4.674509803921568,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "urgent",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "contradictory",
+    "first_action": "Email",
+    "conversion_rate": 52.5,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 43.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.4670833333333324,
+    "std_reward": 30.322067387625836,
+    "mean_cost": 11.991250000000003,
+    "mean_steps": 16.1,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 35.66252587991718,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 614,
+      "Demo": 509,
+      "Wait": 689,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.5394136807817588,
+      "Demo": 1.2585461689587425,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "contradictory",
+    "first_action": "Call",
+    "conversion_rate": 53.333333333333336,
+    "churn_rate": 8.333333333333332,
+    "timeout_rate": 38.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.2933333333333314,
+    "std_reward": 30.396382003272837,
+    "mean_cost": 12.206666666666669,
+    "mean_steps": 15.766666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.2093023255814,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 677,
+      "Demo": 511,
+      "Wait": 704,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.5193500738552435,
+      "Demo": 1.1984344422700586,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "contradictory",
+    "first_action": "Demo",
+    "conversion_rate": 52.5,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 43.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.43291666666666406,
+    "std_reward": 30.134549313477194,
+    "mean_cost": 13.025416666666668,
+    "mean_steps": 16.666666666666668,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.55,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 685,
+      "Demo": 564,
+      "Wait": 751,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.3255474452554742,
+      "Demo": 0.687234042553191,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "contradictory",
+    "first_action": "Wait",
+    "conversion_rate": 55.833333333333336,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 38.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 2.8862499999999973,
+    "std_reward": 30.4323436511907,
+    "mean_cost": 12.238750000000001,
+    "mean_steps": 15.65,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.433439829605966,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 646,
+      "Demo": 529,
+      "Wait": 703,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.37430340557275515,
+      "Demo": 1.311153119092627,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "contradictory",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "qualification",
+    "first_action": "Email",
+    "conversion_rate": 56.666666666666664,
+    "churn_rate": 7.5,
+    "timeout_rate": 35.833333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 5.401249999999999,
+    "std_reward": 30.260578358718902,
+    "mean_cost": 10.01541666666667,
+    "mean_steps": 12.566666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 31.29973474801061,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 472,
+      "Demo": 453,
+      "Wait": 463,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.15381355932203367,
+      "Demo": 1.8105960264900658,
+      "Wait": -0.14999999999999994
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "qualification",
+    "first_action": "Call",
+    "conversion_rate": 56.666666666666664,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 40.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 4.5420833333333315,
+    "std_reward": 30.280311257092272,
+    "mean_cost": 11.29125,
+    "mean_steps": 13.158333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 34.57884737175427,
+    "entropy": null,
+    "action_counts": {
+      "Email": 1,
+      "Call": 502,
+      "Demo": 546,
+      "Wait": 530,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.3916334661354581,
+      "Demo": 1.5043956043956042,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "qualification",
+    "first_action": "Demo",
+    "conversion_rate": 51.66666666666667,
+    "churn_rate": 2.5,
+    "timeout_rate": 45.83333333333333,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.1787499999999975,
+    "std_reward": 29.958609407049696,
+    "mean_cost": 11.987916666666669,
+    "mean_steps": 13.641666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.38546120952963,
+    "entropy": null,
+    "action_counts": {
+      "Email": 1,
+      "Call": 470,
+      "Demo": 612,
+      "Wait": 554,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.6617021276595745,
+      "Demo": 0.8754901960784309,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "qualification",
+    "first_action": "Wait",
+    "conversion_rate": 63.33333333333333,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 30.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 8.870416666666666,
+    "std_reward": 29.56754449267624,
+    "mean_cost": 10.296249999999999,
+    "mean_steps": 12.341666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 35.449020931802835,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 466,
+      "Demo": 490,
+      "Wait": 525,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.36008583690987106,
+      "Demo": 2.675510204081632,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvCandidate",
+    "profile": "qualification",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "cold",
+    "first_action": "Email",
+    "conversion_rate": 62.5,
+    "churn_rate": 8.333333333333332,
+    "timeout_rate": 29.166666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 8.392916666666663,
+    "std_reward": 29.447256023717877,
+    "mean_cost": 10.14875,
+    "mean_steps": 14.216666666666667,
+    "repeated_rate": 1.6666666666666667,
+    "dominant_action_pct": 34.05627198124267,
+    "entropy": null,
+    "action_counts": {
+      "Email": 246,
+      "Call": 581,
+      "Demo": 386,
+      "Wait": 493,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.2302925989672977,
+      "Demo": 4.811917098445596,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "cold",
+    "first_action": "Call",
+    "conversion_rate": 56.666666666666664,
+    "churn_rate": 5.0,
+    "timeout_rate": 38.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 4.612083333333331,
+    "std_reward": 29.53713552168505,
+    "mean_cost": 11.054583333333335,
+    "mean_steps": 15.816666666666666,
+    "repeated_rate": 5.833333333333333,
+    "dominant_action_pct": 35.93256059009484,
+    "entropy": null,
+    "action_counts": {
+      "Email": 258,
+      "Call": 682,
+      "Demo": 395,
+      "Wait": 563,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.0419354838709676,
+      "Demo": 3.5772151898734177,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "cold",
+    "first_action": "Demo",
+    "conversion_rate": 57.49999999999999,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 39.166666666666664,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 4.506666666666664,
+    "std_reward": 29.263607898244913,
+    "mean_cost": 11.785,
+    "mean_steps": 16.108333333333334,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 30.419037765131918,
+    "entropy": null,
+    "action_counts": {
+      "Email": 280,
+      "Call": 560,
+      "Demo": 505,
+      "Wait": 588,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.2910714285714286,
+      "Demo": 2.8158415841584157,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "cold",
+    "first_action": "Wait",
+    "conversion_rate": 70.0,
+    "churn_rate": 2.5,
+    "timeout_rate": 27.500000000000004,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 12.913749999999999,
+    "std_reward": 27.887049684471226,
+    "mean_cost": 10.33625,
+    "mean_steps": 14.6,
+    "repeated_rate": 0.8333333333333334,
+    "dominant_action_pct": 32.363013698630134,
+    "entropy": null,
+    "action_counts": {
+      "Email": 218,
+      "Call": 558,
+      "Demo": 409,
+      "Wait": 567,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.9254480286738351,
+      "Demo": 5.392665036674818,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "cold",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "interested",
+    "first_action": "Email",
+    "conversion_rate": 84.16666666666667,
+    "churn_rate": 5.0,
+    "timeout_rate": 10.833333333333334,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 21.361250000000002,
+    "std_reward": 23.900944422152723,
+    "mean_cost": 9.430416666666668,
+    "mean_steps": 10.983333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 39.074355083459785,
+    "entropy": null,
+    "action_counts": {
+      "Email": 130,
+      "Call": 268,
+      "Demo": 515,
+      "Wait": 405,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.4268656716417911,
+      "Demo": 5.380582524271845,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "interested",
+    "first_action": "Call",
+    "conversion_rate": 79.16666666666666,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 14.166666666666666,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 18.20375,
+    "std_reward": 26.17458067357527,
+    "mean_cost": 9.671250000000002,
+    "mean_steps": 10.9,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 39.067278287461775,
+    "entropy": null,
+    "action_counts": {
+      "Email": 24,
+      "Call": 340,
+      "Demo": 511,
+      "Wait": 433,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.6970588235294116,
+      "Demo": 4.877495107632094,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "interested",
+    "first_action": "Demo",
+    "conversion_rate": 75.0,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 20.833333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 14.91708333333333,
+    "std_reward": 27.92355300326928,
+    "mean_cost": 10.91625,
+    "mean_steps": 11.725,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.26865671641791,
+    "entropy": null,
+    "action_counts": {
+      "Email": 35,
+      "Call": 233,
+      "Demo": 651,
+      "Wait": 488,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.649785407725322,
+      "Demo": 3.1081413210445468,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "interested",
+    "first_action": "Wait",
+    "conversion_rate": 81.66666666666667,
+    "churn_rate": 5.0,
+    "timeout_rate": 13.333333333333334,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 19.850416666666664,
+    "std_reward": 25.138297058334235,
+    "mean_cost": 9.566249999999998,
+    "mean_steps": 11.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 39.09090909090909,
+    "entropy": null,
+    "action_counts": {
+      "Email": 22,
+      "Call": 307,
+      "Demo": 516,
+      "Wait": 475,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.11596091205211695,
+      "Demo": 4.834108527131783,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "interested",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "ready",
+    "first_action": "Email",
+    "conversion_rate": 87.5,
+    "churn_rate": 5.0,
+    "timeout_rate": 7.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 27.775416666666665,
+    "std_reward": 21.70414034601975,
+    "mean_cost": 4.849583333333334,
+    "mean_steps": 4.758333333333334,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 58.4938704028021,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 334,
+      "Wait": 117,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Demo": 10.121556886227545,
+      "Wait": -0.1499999999999999
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "ready",
+    "first_action": "Call",
+    "conversion_rate": 85.83333333333333,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 10.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 26.9625,
+    "std_reward": 22.555963965582734,
+    "mean_cost": 4.829166666666667,
+    "mean_steps": 4.391666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 55.02846299810247,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 123,
+      "Demo": 290,
+      "Wait": 114,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": 4.931707317073173,
+      "Demo": 9.124137931034483,
+      "Wait": -0.14999999999999994
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "ready",
+    "first_action": "Demo",
+    "conversion_rate": 93.33333333333333,
+    "churn_rate": 1.6666666666666667,
+    "timeout_rate": 5.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 31.828749999999996,
+    "std_reward": 16.58417375906419,
+    "mean_cost": 4.3379166666666675,
+    "mean_steps": 3.3833333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 78.07881773399015,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 317,
+      "Wait": 89,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 12.090851735015775,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "ready",
+    "first_action": "Wait",
+    "conversion_rate": 92.5,
+    "churn_rate": 2.5,
+    "timeout_rate": 5.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 31.64458333333333,
+    "std_reward": 17.68765670817898,
+    "mean_cost": 3.980416666666667,
+    "mean_steps": 3.783333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 62.11453744493392,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 1,
+      "Demo": 282,
+      "Wait": 171,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.8,
+      "Demo": 13.559574468085106,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "ready",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "no_budget",
+    "first_action": "Email",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.25,
+    "std_reward": 0.0,
+    "mean_cost": 0.25,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "no_budget",
+    "first_action": "Call",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.8000000000000002,
+    "std_reward": 1.1102230246251565e-16,
+    "mean_cost": 0.8000000000000002,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 120,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Call": -0.8000000000000002,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "no_budget",
+    "first_action": "Demo",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -1.6000000000000003,
+    "std_reward": 2.220446049250313e-16,
+    "mean_cost": 1.6000000000000003,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 120,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Demo": -1.6000000000000003,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "no_budget",
+    "first_action": "Wait",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.14999999999999997,
+    "std_reward": 2.7755575615628914e-17,
+    "mean_cost": 0.14999999999999997,
+    "mean_steps": 2.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 50.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 120,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Wait": -0.14999999999999997,
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "no_budget",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "fatigued",
+    "first_action": "Email",
+    "conversion_rate": 63.33333333333333,
+    "churn_rate": 16.666666666666664,
+    "timeout_rate": 20.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 9.344166666666665,
+    "std_reward": 30.671225102782504,
+    "mean_cost": 8.822500000000002,
+    "mean_steps": 11.416666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.35036496350365,
+    "entropy": null,
+    "action_counts": {
+      "Email": 145,
+      "Call": 21,
+      "Demo": 569,
+      "Wait": 635,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -1.8017241379310345,
+      "Call": -3.657142857142857,
+      "Demo": 2.732161687170474,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "fatigued",
+    "first_action": "Call",
+    "conversion_rate": 59.166666666666664,
+    "churn_rate": 21.666666666666668,
+    "timeout_rate": 19.166666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 6.292916666666665,
+    "std_reward": 30.63637223943226,
+    "mean_cost": 9.082083333333335,
+    "mean_steps": 11.258333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 46.92820133234641,
+    "entropy": null,
+    "action_counts": {
+      "Email": 27,
+      "Call": 145,
+      "Demo": 545,
+      "Wait": 634,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -4.179310344827585,
+      "Demo": 2.684403669724771,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "fatigued",
+    "first_action": "Demo",
+    "conversion_rate": 60.0,
+    "churn_rate": 21.666666666666668,
+    "timeout_rate": 18.333333333333332,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 6.189583333333332,
+    "std_reward": 30.11388653638698,
+    "mean_cost": 9.64375,
+    "mean_steps": 11.166666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 47.53731343283582,
+    "entropy": null,
+    "action_counts": {
+      "Email": 40,
+      "Call": 44,
+      "Demo": 637,
+      "Wait": 619,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -2.8454545454545452,
+      "Demo": 1.524018838304552,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "fatigued",
+    "first_action": "Wait",
+    "conversion_rate": 69.16666666666667,
+    "churn_rate": 7.5,
+    "timeout_rate": 23.333333333333332,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 12.010416666666666,
+    "std_reward": 29.971414086198685,
+    "mean_cost": 10.281250000000002,
+    "mean_steps": 12.2,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 48.49726775956284,
+    "entropy": null,
+    "action_counts": {
+      "Email": 45,
+      "Call": 23,
+      "Demo": 686,
+      "Wait": 710,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -4.713043478260869,
+      "Demo": 2.430612244897959,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "fatigued",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "urgent",
+    "first_action": "Email",
+    "conversion_rate": 35.833333333333336,
+    "churn_rate": 3.3333333333333335,
+    "timeout_rate": 60.83333333333333,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 1.2716666666666652,
+    "std_reward": 27.148398305527262,
+    "mean_cost": 3.103333333333334,
+    "mean_steps": 2.783333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 64.07185628742515,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 0,
+      "Demo": 214,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Demo": 0.8532710280373825
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "urgent",
+    "first_action": "Call",
+    "conversion_rate": 34.166666666666664,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 60.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": -0.3249999999999999,
+    "std_reward": 27.2269604436485,
+    "mean_cost": 3.533333333333333,
+    "mean_steps": 2.7083333333333335,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 63.07692307692308,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 120,
+      "Demo": 205,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": 1.8666666666666676,
+      "Demo": -1.2829268292682936
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "urgent",
+    "first_action": "Demo",
+    "conversion_rate": 42.5,
+    "churn_rate": 9.166666666666666,
+    "timeout_rate": 48.333333333333336,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 3.671666666666665,
+    "std_reward": 29.17570674189211,
+    "mean_cost": 3.7866666666666675,
+    "mean_steps": 2.3666666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 284,
+      "Wait": 0,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 1.5514084507042247
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "urgent",
+    "first_action": "Wait",
+    "conversion_rate": 47.5,
+    "churn_rate": 0.0,
+    "timeout_rate": 52.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 8.281666666666668,
+    "std_reward": 28.003095017436117,
+    "mean_cost": 2.8433333333333337,
+    "mean_steps": 2.683333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 62.732919254658384,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 202,
+      "Wait": 120,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 5.0089108910891085,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "urgent",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "contradictory",
+    "first_action": "Email",
+    "conversion_rate": 75.83333333333333,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 17.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 16.012083333333333,
+    "std_reward": 27.04706622709856,
+    "mean_cost": 10.029583333333333,
+    "mean_steps": 12.883333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 34.47606727037516,
+    "entropy": null,
+    "action_counts": {
+      "Email": 120,
+      "Call": 419,
+      "Demo": 474,
+      "Wait": 533,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.7761336515513125,
+      "Demo": 4.971729957805908,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "contradictory",
+    "first_action": "Call",
+    "conversion_rate": 71.66666666666667,
+    "churn_rate": 6.666666666666667,
+    "timeout_rate": 21.666666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 12.939583333333333,
+    "std_reward": 28.24754848937731,
+    "mean_cost": 10.810416666666667,
+    "mean_steps": 13.316666666666666,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.234042553191486,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 496,
+      "Demo": 507,
+      "Wait": 595,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.9612903225806452,
+      "Demo": 4.179092702169625,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "contradictory",
+    "first_action": "Demo",
+    "conversion_rate": 68.33333333333333,
+    "churn_rate": 5.0,
+    "timeout_rate": 26.666666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 9.717916666666666,
+    "std_reward": 28.52639844354212,
+    "mean_cost": 12.365416666666668,
+    "mean_steps": 14.866666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 38.11659192825112,
+    "entropy": null,
+    "action_counts": {
+      "Email": 1,
+      "Call": 479,
+      "Demo": 624,
+      "Wait": 680,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.789561586638831,
+      "Demo": 2.638782051282051,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "contradictory",
+    "first_action": "Wait",
+    "conversion_rate": 75.0,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 19.166666666666668,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 14.897916666666665,
+    "std_reward": 27.461108404913098,
+    "mean_cost": 10.76875,
+    "mean_steps": 12.983333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.41976893453145,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 444,
+      "Demo": 531,
+      "Wait": 583,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.923873873873874,
+      "Demo": 4.303954802259886,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "contradictory",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "qualification",
+    "first_action": "Email",
+    "conversion_rate": 67.5,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 28.333333333333332,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 11.57958333333333,
+    "std_reward": 28.13641953044231,
+    "mean_cost": 10.12875,
+    "mean_steps": 12.216666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 34.85675306957708,
+    "entropy": null,
+    "action_counts": {
+      "Email": 128,
+      "Call": 372,
+      "Demo": 511,
+      "Wait": 455,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.2704301075268818,
+      "Demo": 3.840313111545988,
+      "Wait": -0.14999999999999994
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "qualification",
+    "first_action": "Call",
+    "conversion_rate": 60.83333333333333,
+    "churn_rate": 7.5,
+    "timeout_rate": 31.666666666666664,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 6.90958333333333,
+    "std_reward": 29.784082225125818,
+    "mean_cost": 10.798750000000002,
+    "mean_steps": 12.241666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.50850918992512,
+    "entropy": null,
+    "action_counts": {
+      "Email": 16,
+      "Call": 423,
+      "Demo": 551,
+      "Wait": 479,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.201891252955083,
+      "Demo": 2.5651542649727768,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "qualification",
+    "first_action": "Demo",
+    "conversion_rate": 60.0,
+    "churn_rate": 5.833333333333333,
+    "timeout_rate": 34.166666666666664,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 5.946666666666663,
+    "std_reward": 29.484484432023265,
+    "mean_cost": 11.47,
+    "mean_steps": 13.241666666666667,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 35.93455003146633,
+    "entropy": null,
+    "action_counts": {
+      "Email": 20,
+      "Call": 474,
+      "Demo": 571,
+      "Wait": 524,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.2430379746835445,
+      "Demo": 2.428021015761821,
+      "Wait": -0.15
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "qualification",
+    "first_action": "Wait",
+    "conversion_rate": 68.33333333333333,
+    "churn_rate": 4.166666666666666,
+    "timeout_rate": 27.500000000000004,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 11.821666666666665,
+    "std_reward": 28.200366230876426,
+    "mean_cost": 10.345,
+    "mean_steps": 12.108333333333333,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 36.88919476944253,
+    "entropy": null,
+    "action_counts": {
+      "Email": 12,
+      "Call": 377,
+      "Demo": 536,
+      "Wait": 528,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -1.3305039787798407,
+      "Demo": 3.735820895522388,
+      "Wait": -0.14999999999999997
+    }
+  },
+  {
+    "environment": "SalesEnvContextual",
+    "profile": "qualification",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 100.0,
+    "mean_reward": -35.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": null,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 120
+    },
+    "reward_by_action": {
+      "Disqualify": -35.0
+    }
+  }
+]

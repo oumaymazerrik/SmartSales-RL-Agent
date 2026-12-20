@@ -1,0 +1,14 @@
+{
+  "Id": "SYNTHETIC-LEAD-001",
+  "Emails_Opened__c": 5,
+  "Emails_Replied__c": 3,
+  "Calls_Answered__c": 3,
+  "Interest_Score__c": 95,
+  "Available_Budget__c": 35000,
+  "Product_Price__c": 30000,
+  "Readiness_Score__c": 90,
+  "Contacts_Last_7_Days__c": 1,
+  "Days_Since_Last_Contact__c": 3,
+  "Days_Remaining__c": 12,
+  "Sales_Cycle_Days__c": 30
+}

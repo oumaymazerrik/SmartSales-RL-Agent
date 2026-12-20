@@ -1,0 +1,126 @@
+[
+  {
+    "name": "context_warm",
+    "config": {
+      "name": "context_warm",
+      "environment": "contextual",
+      "shaping": 8,
+      "lr": 0.00012,
+      "entropy": 0.008,
+      "warm_start": true
+    },
+    "greedy": {
+      "conversion_rate": {
+        "mean": 41.7,
+        "std": 1.8384776310850195
+      },
+      "churn_rate": {
+        "mean": 1.1,
+        "std": 0.42426406871192857
+      },
+      "timeout_rate": {
+        "mean": 29.1,
+        "std": 1.5556349186104015
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 5.32935,
+        "std": 0.1858983727739428
+      },
+      "mean_steps": {
+        "mean": 6.997,
+        "std": 0.23334523779156074
+      },
+      "repeated_rate": {
+        "mean": 0.4,
+        "std": 0.0
+      },
+      "mean_reward": {
+        "mean": 6.7106499999999984,
+        "std": 1.2607006801774954
+      }
+    },
+    "action_counts": [
+      {
+        "Email": 221,
+        "Call": 970,
+        "Demo": 1077,
+        "Wait": 1173,
+        "Disqualify": 140
+      },
+      {
+        "Email": 234,
+        "Call": 784,
+        "Demo": 1086,
+        "Wait": 1171,
+        "Disqualify": 141
+      }
+    ],
+    "score": 23.918260000000004
+  },
+  {
+    "name": "context_warm_explore",
+    "config": {
+      "name": "context_warm_explore",
+      "environment": "contextual",
+      "shaping": 8,
+      "lr": 0.00012,
+      "entropy": 0.025,
+      "warm_start": true
+    },
+    "greedy": {
+      "conversion_rate": {
+        "mean": 41.5,
+        "std": 0.4242640687119295
+      },
+      "churn_rate": {
+        "mean": 1.7000000000000002,
+        "std": 0.42426406871192845
+      },
+      "timeout_rate": {
+        "mean": 28.599999999999998,
+        "std": 0.0
+      },
+      "unjustified_disqualification_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_cost": {
+        "mean": 5.3087,
+        "std": 0.03648670990922623
+      },
+      "mean_steps": {
+        "mean": 6.955,
+        "std": 0.012727922061358338
+      },
+      "repeated_rate": {
+        "mean": 0.6000000000000001,
+        "std": 0.28284271247461906
+      },
+      "mean_reward": {
+        "mean": 6.576299999999998,
+        "std": 0.31225835457197954
+      }
+    },
+    "action_counts": [
+      {
+        "Email": 262,
+        "Call": 841,
+        "Demo": 1081,
+        "Wait": 1157,
+        "Disqualify": 141
+      },
+      {
+        "Email": 361,
+        "Call": 698,
+        "Demo": 1157,
+        "Wait": 1116,
+        "Disqualify": 141
+      }
+    ],
+    "score": 23.37652
+  }
+]

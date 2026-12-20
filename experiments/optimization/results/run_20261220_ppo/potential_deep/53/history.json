@@ -1,0 +1,1264 @@
+[
+  {
+    "step": 1024,
+    "policy_loss": -0.006404082717684408,
+    "value_loss": 610.4370867411295,
+    "entropy": 1.608024574816227,
+    "kl": 0.0013644090407372762,
+    "mean_reward": -26.89092478572726,
+    "conversion_rate": 2.0,
+    "churn_rate": 4.0,
+    "evaluation": {
+      "conversion_rate": 0.0,
+      "churn_rate": 60.0,
+      "timeout_rate": 40.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -23.325,
+      "std_reward": 5.05426799843459,
+      "mean_cost": 2.325,
+      "mean_steps": 9.3,
+      "repeated_rate": 86.0,
+      "dominant_action_pct": 100.0,
+      "entropy": 1.604291549667051,
+      "action_counts": {
+        "Email": 465,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 0,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Email": -2.5080645161290325
+      }
+    }
+  },
+  {
+    "step": 2048,
+    "policy_loss": -0.007112121704267338,
+    "value_loss": 553.5105590820312,
+    "entropy": 1.5983523602286975,
+    "kl": 0.0018901361618191004,
+    "mean_reward": -24.550516947996616,
+    "conversion_rate": 5.0,
+    "churn_rate": 6.0
+  },
+  {
+    "step": 3072,
+    "policy_loss": -0.012519271578639746,
+    "value_loss": 455.1310952504476,
+    "entropy": 1.5713811044891675,
+    "kl": 0.004110531920256714,
+    "mean_reward": -23.15923449097872,
+    "conversion_rate": 7.000000000000001,
+    "churn_rate": 9.0
+  },
+  {
+    "step": 4096,
+    "policy_loss": -0.00870021884717668,
+    "value_loss": 377.2930266062419,
+    "entropy": 1.5314473261435826,
+    "kl": 0.004143136805699517,
+    "mean_reward": -20.585670121854545,
+    "conversion_rate": 6.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 5120,
+    "policy_loss": -0.011720972805051133,
+    "value_loss": 295.5662015279134,
+    "entropy": 1.481400762995084,
+    "kl": 0.005705351417418569,
+    "mean_reward": -20.939660158348087,
+    "conversion_rate": 7.000000000000001,
+    "churn_rate": 7.000000000000001
+  },
+  {
+    "step": 6144,
+    "policy_loss": -0.010491211277743181,
+    "value_loss": 287.14627170562744,
+    "entropy": 1.41389948874712,
+    "kl": 0.005932840964912127,
+    "mean_reward": -23.012371528452636,
+    "conversion_rate": 4.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 7168,
+    "policy_loss": -0.007666989617670576,
+    "value_loss": 245.1209576924642,
+    "entropy": 1.3879164680838585,
+    "kl": 0.00573837307941479,
+    "mean_reward": -20.118877014482024,
+    "conversion_rate": 6.0,
+    "churn_rate": 13.0
+  },
+  {
+    "step": 8192,
+    "policy_loss": -0.005927075088645021,
+    "value_loss": 306.81729443868,
+    "entropy": 1.3845181316137314,
+    "kl": 0.006646009462807949,
+    "mean_reward": -16.626614384877684,
+    "conversion_rate": 12.0,
+    "churn_rate": 12.0
+  },
+  {
+    "step": 9216,
+    "policy_loss": -0.0065191632602363825,
+    "value_loss": 182.93130127588907,
+    "entropy": 1.3896500542759895,
+    "kl": 0.0026474025022859373,
+    "mean_reward": -17.960188346433643,
+    "conversion_rate": 8.0,
+    "churn_rate": 22.0
+  },
+  {
+    "step": 10240,
+    "policy_loss": -0.007260135733910526,
+    "value_loss": 257.4442501068115,
+    "entropy": 1.3525940477848053,
+    "kl": 0.003981640116156389,
+    "mean_reward": -16.530534641182424,
+    "conversion_rate": 10.0,
+    "churn_rate": 4.0
+  },
+  {
+    "step": 11264,
+    "policy_loss": -0.004305226282061388,
+    "value_loss": 334.8532311121623,
+    "entropy": 1.295814536511898,
+    "kl": 0.005891198544607808,
+    "mean_reward": -14.69995672314167,
+    "conversion_rate": 13.0,
+    "churn_rate": 4.0,
+    "evaluation": {
+      "conversion_rate": 0.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 100.0,
+      "qualified_disqualification_rate": 0.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -16.803,
+      "std_reward": 0.7259070188391898,
+      "mean_cost": 1.8029999999999995,
+      "mean_steps": 12.02,
+      "repeated_rate": 92.0,
+      "dominant_action_pct": 100.0,
+      "entropy": 1.3286853775072183,
+      "action_counts": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 601,
+        "Disqualify": 0
+      },
+      "reward_by_action": {
+        "Wait": -1.3979201331114808
+      }
+    }
+  },
+  {
+    "step": 12288,
+    "policy_loss": -0.007890916507070264,
+    "value_loss": 236.86546643575033,
+    "entropy": 1.3158503249287605,
+    "kl": 0.0065291551388024045,
+    "mean_reward": -16.200570983719825,
+    "conversion_rate": 12.0,
+    "churn_rate": 7.000000000000001
+  },
+  {
+    "step": 13312,
+    "policy_loss": -0.001893374069671457,
+    "value_loss": 289.64215723673504,
+    "entropy": 1.3190036937594414,
+    "kl": 0.001088402544458707,
+    "mean_reward": -12.831710783174634,
+    "conversion_rate": 16.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 14336,
+    "policy_loss": -0.004466078496382882,
+    "value_loss": 206.9951073328654,
+    "entropy": 1.2940252746144931,
+    "kl": 0.00249211744327719,
+    "mean_reward": -16.00555015757084,
+    "conversion_rate": 11.0,
+    "churn_rate": 4.0
+  },
+  {
+    "step": 15360,
+    "policy_loss": -0.0032467420290534696,
+    "value_loss": 280.8871348698934,
+    "entropy": 1.2402608369787533,
+    "kl": 0.0008356853310639659,
+    "mean_reward": -12.247178142941,
+    "conversion_rate": 15.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 16384,
+    "policy_loss": -0.007787817274220288,
+    "value_loss": 266.5146430333455,
+    "entropy": 1.1791746765375137,
+    "kl": 0.002403902675723657,
+    "mean_reward": -14.301946511489152,
+    "conversion_rate": 10.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 17408,
+    "policy_loss": -0.0018149166135117412,
+    "value_loss": 288.0874830881755,
+    "entropy": 1.1244177271922429,
+    "kl": 0.0010453757810561608,
+    "mean_reward": -10.391907367002965,
+    "conversion_rate": 19.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 18432,
+    "policy_loss": -0.0018512351671233773,
+    "value_loss": 290.39190673828125,
+    "entropy": 1.0427855874101322,
+    "kl": 0.0010428855603095144,
+    "mean_reward": -9.240293399465083,
+    "conversion_rate": 21.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 19456,
+    "policy_loss": -0.004509833505532394,
+    "value_loss": 254.58928457895914,
+    "entropy": 1.0772289832433064,
+    "kl": 0.004662404777870203,
+    "mean_reward": -6.638239810219408,
+    "conversion_rate": 21.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 20480,
+    "policy_loss": -0.0011657632421702147,
+    "value_loss": 264.4606771469116,
+    "entropy": 1.0996506338318188,
+    "kl": 0.0002580061845947057,
+    "mean_reward": -10.166093085771799,
+    "conversion_rate": 17.0,
+    "churn_rate": 5.0
+  },
+  {
+    "step": 21504,
+    "policy_loss": -0.00440820655785501,
+    "value_loss": 244.4997460047404,
+    "entropy": 1.0766763935486476,
+    "kl": 0.004546105192275718,
+    "mean_reward": -9.80110107602477,
+    "conversion_rate": 20.0,
+    "churn_rate": 1.0,
+    "evaluation": {
+      "conversion_rate": 36.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 62.0,
+      "qualified_disqualification_rate": 2.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": 0.19700000000000117,
+      "std_reward": 26.621520260871655,
+      "mean_cost": 4.9030000000000005,
+      "mean_steps": 9.74,
+      "repeated_rate": 6.0,
+      "dominant_action_pct": 54.41478439425051,
+      "entropy": 1.0774654931782182,
+      "action_counts": {
+        "Email": 0,
+        "Call": 265,
+        "Demo": 0,
+        "Wait": 221,
+        "Disqualify": 1
+      },
+      "reward_by_action": {
+        "Call": 1.1245283018867929,
+        "Wait": -1.3038461538461537,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 22528,
+    "policy_loss": -0.0019355867019233604,
+    "value_loss": 276.27202065785724,
+    "entropy": 1.0821806266903877,
+    "kl": 0.000520656865167742,
+    "mean_reward": -7.897815402436256,
+    "conversion_rate": 19.0,
+    "churn_rate": 4.0
+  },
+  {
+    "step": 23552,
+    "policy_loss": -0.0031665455220111958,
+    "value_loss": 300.4351917902629,
+    "entropy": 1.0180424426992734,
+    "kl": 0.0013976580715583016,
+    "mean_reward": -8.560131243085861,
+    "conversion_rate": 21.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 24576,
+    "policy_loss": -0.0010963195624450843,
+    "value_loss": 329.6866553624471,
+    "entropy": 0.9765897865096728,
+    "kl": 0.0002470108544609199,
+    "mean_reward": -9.73202656483054,
+    "conversion_rate": 22.0,
+    "churn_rate": 8.0
+  },
+  {
+    "step": 25600,
+    "policy_loss": -0.007380795432254672,
+    "value_loss": 209.81804339090982,
+    "entropy": 1.0183584342400234,
+    "kl": 0.005870621302165091,
+    "mean_reward": -10.49863343400955,
+    "conversion_rate": 14.000000000000002,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 26624,
+    "policy_loss": -0.001634343546659996,
+    "value_loss": 217.9438155492147,
+    "entropy": 0.978676050901413,
+    "kl": 0.0014819339849054813,
+    "mean_reward": -10.236176252710822,
+    "conversion_rate": 16.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 27648,
+    "policy_loss": -0.0036163950571790338,
+    "value_loss": 245.3226121266683,
+    "entropy": 1.0408444789548714,
+    "kl": 0.0019085401533326756,
+    "mean_reward": -7.800623576050997,
+    "conversion_rate": 19.0,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 28672,
+    "policy_loss": -0.004567872635864963,
+    "value_loss": 291.97846126556396,
+    "entropy": 1.0246655195951462,
+    "kl": 0.005405490975438927,
+    "mean_reward": -8.325380565053223,
+    "conversion_rate": 18.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 29696,
+    "policy_loss": -0.0057861326495185494,
+    "value_loss": 267.7960631052653,
+    "entropy": 1.0141604195038478,
+    "kl": 0.003910071653081104,
+    "mean_reward": -10.856751521033047,
+    "conversion_rate": 17.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 30720,
+    "policy_loss": -0.0013079439134647448,
+    "value_loss": 245.94667275746664,
+    "entropy": 0.975736399491628,
+    "kl": 0.00036655863126118976,
+    "mean_reward": -9.07379139047265,
+    "conversion_rate": 17.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 31744,
+    "policy_loss": -0.004096822366894533,
+    "value_loss": 285.67723147074383,
+    "entropy": 0.981232438236475,
+    "kl": 0.0037141872938567153,
+    "mean_reward": -7.924244082766771,
+    "conversion_rate": 21.0,
+    "churn_rate": 3.0,
+    "evaluation": {
+      "conversion_rate": 32.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 66.0,
+      "qualified_disqualification_rate": 2.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -2.3769999999999993,
+      "std_reward": 25.9466707112878,
+      "mean_cost": 5.277,
+      "mean_steps": 9.98,
+      "repeated_rate": 4.0,
+      "dominant_action_pct": 58.31663326653307,
+      "entropy": 1.0139540698525367,
+      "action_counts": {
+        "Email": 0,
+        "Call": 291,
+        "Demo": 0,
+        "Wait": 207,
+        "Disqualify": 1
+      },
+      "reward_by_action": {
+        "Call": 0.36838487972508616,
+        "Wait": -1.0920289855072463,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 32768,
+    "policy_loss": -0.0010838250357968111,
+    "value_loss": 297.25396792093915,
+    "entropy": 0.9763695100943247,
+    "kl": 0.0008433095354121178,
+    "mean_reward": -9.692720817506313,
+    "conversion_rate": 19.0,
+    "churn_rate": 4.0
+  },
+  {
+    "step": 33792,
+    "policy_loss": -0.0032330158768066517,
+    "value_loss": 328.5354633331299,
+    "entropy": 0.9773289014895757,
+    "kl": 0.005134968630348642,
+    "mean_reward": -8.683698700904845,
+    "conversion_rate": 22.0,
+    "churn_rate": 7.000000000000001
+  },
+  {
+    "step": 34816,
+    "policy_loss": -0.0037511344611023865,
+    "value_loss": 260.39791170756024,
+    "entropy": 1.0046644620597363,
+    "kl": 0.0054379640011272086,
+    "mean_reward": -6.945697369915246,
+    "conversion_rate": 20.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 35840,
+    "policy_loss": -0.0010908084223046899,
+    "value_loss": 270.58203983306885,
+    "entropy": 0.9796682111918926,
+    "kl": 0.000433643067178006,
+    "mean_reward": -6.1534060201287275,
+    "conversion_rate": 20.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 36864,
+    "policy_loss": -0.0019069688860327005,
+    "value_loss": 253.85468928019205,
+    "entropy": 0.995237493266662,
+    "kl": 0.0030206749603773155,
+    "mean_reward": -10.854630102014541,
+    "conversion_rate": 16.0,
+    "churn_rate": 4.0
+  },
+  {
+    "step": 37888,
+    "policy_loss": -0.0024209897577141723,
+    "value_loss": 316.47385660807294,
+    "entropy": 0.9425123495360216,
+    "kl": 0.002440372530448561,
+    "mean_reward": -3.78229572687745,
+    "conversion_rate": 27.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 38912,
+    "policy_loss": -0.002978744509164244,
+    "value_loss": 309.82058080037433,
+    "entropy": 0.9586767020324866,
+    "kl": 0.0014170481396528583,
+    "mean_reward": -1.5338240746140477,
+    "conversion_rate": 30.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 39936,
+    "policy_loss": -0.0008195486928646764,
+    "value_loss": 219.3110761642456,
+    "entropy": 0.9741218686103821,
+    "kl": 0.00018572336800086,
+    "mean_reward": -10.2567255969882,
+    "conversion_rate": 13.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 40960,
+    "policy_loss": -0.005012175048856686,
+    "value_loss": 263.3076162338257,
+    "entropy": 0.9510643283526102,
+    "kl": 0.0043825383569734795,
+    "mean_reward": -8.30319191098213,
+    "conversion_rate": 17.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 41984,
+    "policy_loss": -0.007232488443454106,
+    "value_loss": 291.0318126678467,
+    "entropy": 0.915835532049338,
+    "kl": 0.005820132636775573,
+    "mean_reward": -12.277645111060142,
+    "conversion_rate": 15.0,
+    "churn_rate": 3.0,
+    "evaluation": {
+      "conversion_rate": 32.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 66.0,
+      "qualified_disqualification_rate": 2.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -1.5579999999999998,
+      "std_reward": 25.426054275093495,
+      "mean_cost": 4.458,
+      "mean_steps": 10.24,
+      "repeated_rate": 18.0,
+      "dominant_action_pct": 55.859375,
+      "entropy": 0.9626388648451162,
+      "action_counts": {
+        "Email": 0,
+        "Call": 225,
+        "Demo": 0,
+        "Wait": 286,
+        "Disqualify": 1
+      },
+      "reward_by_action": {
+        "Call": 0.7111111111111116,
+        "Wait": -0.8318181818181818,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 43008,
+    "policy_loss": -0.001542898127809167,
+    "value_loss": 222.41549714406332,
+    "entropy": 0.9163488733271757,
+    "kl": 0.0002811629286346336,
+    "mean_reward": -8.72403963923454,
+    "conversion_rate": 17.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 44032,
+    "policy_loss": -0.0023350687697529793,
+    "value_loss": 302.1434148152669,
+    "entropy": 0.8797807569305102,
+    "kl": 0.0024000663640132793,
+    "mean_reward": -6.837370301425455,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 45056,
+    "policy_loss": -0.001911059080157429,
+    "value_loss": 262.5624345143636,
+    "entropy": 0.8890818965931734,
+    "kl": 0.0006400678054584811,
+    "mean_reward": -6.402245900151133,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 46080,
+    "policy_loss": -0.001517343722904722,
+    "value_loss": 294.78284072875977,
+    "entropy": 0.8947013268868128,
+    "kl": 0.002930597537973275,
+    "mean_reward": -4.603128904050589,
+    "conversion_rate": 25.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 47104,
+    "policy_loss": -0.00016741928023596606,
+    "value_loss": 227.66920471191406,
+    "entropy": 0.899410272638003,
+    "kl": 0.00017296224056432644,
+    "mean_reward": -9.33690053408146,
+    "conversion_rate": 16.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 48128,
+    "policy_loss": -0.005447940493468195,
+    "value_loss": 264.8578249613444,
+    "entropy": 0.8880887565513452,
+    "kl": 0.004124537401366979,
+    "mean_reward": -8.087258543539049,
+    "conversion_rate": 19.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 49152,
+    "policy_loss": -0.004421253814750041,
+    "value_loss": 283.49668248494464,
+    "entropy": 0.8773105231424173,
+    "kl": 0.0050723882935320335,
+    "mean_reward": -4.684044689258934,
+    "conversion_rate": 24.0,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 50176,
+    "policy_loss": -0.001215746965802585,
+    "value_loss": 277.35179233551025,
+    "entropy": 0.8774528602759043,
+    "kl": 0.0003553558587251852,
+    "mean_reward": -6.539191499593856,
+    "conversion_rate": 23.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 51200,
+    "policy_loss": -0.005150880373548716,
+    "value_loss": 286.90790335337323,
+    "entropy": 0.8580246108273665,
+    "kl": 0.005325427113954599,
+    "mean_reward": -6.998135635292531,
+    "conversion_rate": 20.0,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 52224,
+    "policy_loss": -0.004248297676288833,
+    "value_loss": 314.5828609466553,
+    "entropy": 0.8347293945650259,
+    "kl": 0.003805061540333554,
+    "mean_reward": -4.40968966755867,
+    "conversion_rate": 27.0,
+    "churn_rate": 0.0,
+    "evaluation": {
+      "conversion_rate": 36.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 57.99999999999999,
+      "qualified_disqualification_rate": 6.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": 0.8640000000000003,
+      "std_reward": 26.55938259824577,
+      "mean_cost": 4.836000000000001,
+      "mean_steps": 9.68,
+      "repeated_rate": 6.0,
+      "dominant_action_pct": 53.925619834710744,
+      "entropy": 0.9171431485921295,
+      "action_counts": {
+        "Email": 0,
+        "Call": 261,
+        "Demo": 0,
+        "Wait": 220,
+        "Disqualify": 3
+      },
+      "reward_by_action": {
+        "Call": 0.7517241379310351,
+        "Wait": -0.6954545454545453,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 53248,
+    "policy_loss": -0.004296416833919163,
+    "value_loss": 300.9704062143962,
+    "entropy": 0.8369762313862642,
+    "kl": 0.0050909871836969005,
+    "mean_reward": -6.450860909289121,
+    "conversion_rate": 23.0,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 54272,
+    "policy_loss": -0.0015436027703496318,
+    "value_loss": 308.6719888051351,
+    "entropy": 0.8589144522945086,
+    "kl": 0.0006597941198075811,
+    "mean_reward": -3.1474900603473186,
+    "conversion_rate": 25.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 55296,
+    "policy_loss": -0.0030226052816336355,
+    "value_loss": 278.2486753463745,
+    "entropy": 0.855496513346831,
+    "kl": 0.0044762442412320524,
+    "mean_reward": -4.7012914190173145,
+    "conversion_rate": 25.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 56320,
+    "policy_loss": -0.00044500670628622174,
+    "value_loss": 310.54393641153973,
+    "entropy": 0.8425852147241434,
+    "kl": 0.00028555964430173236,
+    "mean_reward": -3.5886756086111067,
+    "conversion_rate": 28.000000000000004,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 57344,
+    "policy_loss": -0.0016890686626235645,
+    "value_loss": 288.9992462793986,
+    "entropy": 0.8273763072987398,
+    "kl": 0.001343482406809926,
+    "mean_reward": -4.325069321441649,
+    "conversion_rate": 27.0,
+    "churn_rate": 2.0
+  },
+  {
+    "step": 58368,
+    "policy_loss": -0.001981905739133557,
+    "value_loss": 268.63199011484784,
+    "entropy": 0.8368775534133116,
+    "kl": 0.003025820197459931,
+    "mean_reward": -8.397813164687157,
+    "conversion_rate": 19.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 59392,
+    "policy_loss": -0.002847184950951487,
+    "value_loss": 262.81778049468994,
+    "entropy": 0.8171964970727762,
+    "kl": 0.005077227038176109,
+    "mean_reward": -5.491487211096287,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 60416,
+    "policy_loss": -0.004413498973008245,
+    "value_loss": 284.945029258728,
+    "entropy": 0.7926816617449125,
+    "kl": 0.003010500979144126,
+    "mean_reward": -7.7271270950317374,
+    "conversion_rate": 21.0,
+    "churn_rate": 3.0
+  },
+  {
+    "step": 61440,
+    "policy_loss": -0.0003041635888318221,
+    "value_loss": 297.60828081766766,
+    "entropy": 0.8185995010038217,
+    "kl": 0.00037544551499498385,
+    "mean_reward": -3.16458942053616,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 62464,
+    "policy_loss": -0.004529634112259373,
+    "value_loss": 305.26000690460205,
+    "entropy": 0.8055194976429144,
+    "kl": 0.004152557977552836,
+    "mean_reward": -5.891739892816544,
+    "conversion_rate": 23.0,
+    "churn_rate": 3.0,
+    "evaluation": {
+      "conversion_rate": 32.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 57.99999999999999,
+      "qualified_disqualification_rate": 10.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -0.5060000000000001,
+      "std_reward": 25.414323992583398,
+      "mean_cost": 4.606000000000001,
+      "mean_steps": 9.4,
+      "repeated_rate": 4.0,
+      "dominant_action_pct": 52.5531914893617,
+      "entropy": 0.9012330254286682,
+      "action_counts": {
+        "Email": 0,
+        "Call": 247,
+        "Demo": 0,
+        "Wait": 218,
+        "Disqualify": 5
+      },
+      "reward_by_action": {
+        "Call": 0.5765182186234824,
+        "Wait": -0.7692660550458714,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 63488,
+    "policy_loss": -0.0005122076642389098,
+    "value_loss": 306.8694060643514,
+    "entropy": 0.7999637983739376,
+    "kl": 0.00025630267919041216,
+    "mean_reward": -0.025058780717848884,
+    "conversion_rate": 34.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 64512,
+    "policy_loss": -0.0012066824128851295,
+    "value_loss": 299.7915910085042,
+    "entropy": 0.8096988474329313,
+    "kl": 0.0005751819893096884,
+    "mean_reward": -5.257042486727238,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 65536,
+    "policy_loss": -0.0032985182867075005,
+    "value_loss": 333.9106610616048,
+    "entropy": 0.7903413288295269,
+    "kl": 0.004111187716868396,
+    "mean_reward": -2.8815480654478076,
+    "conversion_rate": 28.999999999999996,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 66560,
+    "policy_loss": -0.003154900410057356,
+    "value_loss": 306.6411647796631,
+    "entropy": 0.7696620784699917,
+    "kl": 0.003766454591338212,
+    "mean_reward": -1.7433282542884336,
+    "conversion_rate": 31.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 67584,
+    "policy_loss": -0.0004505888985780378,
+    "value_loss": 257.2105957667033,
+    "entropy": 0.7837471142411232,
+    "kl": 0.00010764787051205833,
+    "mean_reward": -3.549593108260631,
+    "conversion_rate": 28.000000000000004,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 68608,
+    "policy_loss": -0.0013622894572714965,
+    "value_loss": 309.71370633443195,
+    "entropy": 0.7625898371140162,
+    "kl": 0.001160924924382319,
+    "mean_reward": -4.672352002382278,
+    "conversion_rate": 25.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 69632,
+    "policy_loss": -0.0029416137258522213,
+    "value_loss": 314.05711968739826,
+    "entropy": 0.7908110742767652,
+    "kl": 0.0035292163859897605,
+    "mean_reward": -5.6069915656626215,
+    "conversion_rate": 21.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 70656,
+    "policy_loss": -0.0029263958955804505,
+    "value_loss": 254.91224352518717,
+    "entropy": 0.7559316965440909,
+    "kl": 0.0036821417743340135,
+    "mean_reward": -5.270788631844521,
+    "conversion_rate": 20.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 71680,
+    "policy_loss": -0.0006402771493109564,
+    "value_loss": 292.8767801920573,
+    "entropy": 0.7266204754511515,
+    "kl": 0.0003813367899662505,
+    "mean_reward": -8.196005849739908,
+    "conversion_rate": 20.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 72704,
+    "policy_loss": -0.0038651596405543387,
+    "value_loss": 291.4365701675415,
+    "entropy": 0.7529803737998009,
+    "kl": 0.004012612325216954,
+    "mean_reward": -2.5580661919653407,
+    "conversion_rate": 27.0,
+    "churn_rate": 1.0,
+    "evaluation": {
+      "conversion_rate": 32.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 57.99999999999999,
+      "qualified_disqualification_rate": 10.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": -0.25999999999999884,
+      "std_reward": 25.158700284394662,
+      "mean_cost": 4.36,
+      "mean_steps": 9.58,
+      "repeated_rate": 14.000000000000002,
+      "dominant_action_pct": 51.774530271398746,
+      "entropy": 0.8369836571232553,
+      "action_counts": {
+        "Email": 0,
+        "Call": 226,
+        "Demo": 0,
+        "Wait": 248,
+        "Disqualify": 5
+      },
+      "reward_by_action": {
+        "Call": 1.1026548672566379,
+        "Wait": -1.0572580645161287,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 73728,
+    "policy_loss": -0.001078866111735503,
+    "value_loss": 324.6084378560384,
+    "entropy": 0.7388740889728069,
+    "kl": 0.0026942120651559285,
+    "mean_reward": -2.3918248180925845,
+    "conversion_rate": 27.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 74752,
+    "policy_loss": -0.001424591988325119,
+    "value_loss": 313.4608637491862,
+    "entropy": 0.7602273225784302,
+    "kl": 0.0008078519507156064,
+    "mean_reward": -2.359404472196102,
+    "conversion_rate": 25.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 75776,
+    "policy_loss": -0.0033195627038367093,
+    "value_loss": 257.85673395792645,
+    "entropy": 0.8170868220428625,
+    "kl": 0.0038339503710934273,
+    "mean_reward": -2.355981318658589,
+    "conversion_rate": 28.000000000000004,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 76800,
+    "policy_loss": -0.0020443141305198274,
+    "value_loss": 289.9292132059733,
+    "entropy": 0.7754570990800858,
+    "kl": 0.003701843748179575,
+    "mean_reward": -5.661746035146713,
+    "conversion_rate": 20.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 77824,
+    "policy_loss": -0.0008020692718370507,
+    "value_loss": 316.4810794194539,
+    "entropy": 0.7719961516559124,
+    "kl": 0.003773321135668084,
+    "mean_reward": -3.7765171758234493,
+    "conversion_rate": 25.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 78848,
+    "policy_loss": -0.0017916194240873058,
+    "value_loss": 328.9426488876343,
+    "entropy": 0.7571151802937189,
+    "kl": 0.0023720168392173946,
+    "mean_reward": -7.562400464427473,
+    "conversion_rate": 20.0,
+    "churn_rate": 1.0
+  },
+  {
+    "step": 79872,
+    "policy_loss": -0.0018518868212898572,
+    "value_loss": 266.5529623031616,
+    "entropy": 0.740186964472135,
+    "kl": 0.0024398779690576098,
+    "mean_reward": -5.441989920264481,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 80896,
+    "policy_loss": -0.0022246529503415027,
+    "value_loss": 336.16069412231445,
+    "entropy": 0.7363342369596163,
+    "kl": 0.002470499719493091,
+    "mean_reward": -2.526072704936564,
+    "conversion_rate": 25.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 81920,
+    "policy_loss": -0.0007668433730335286,
+    "value_loss": 316.56040318806964,
+    "entropy": 0.7344939485192299,
+    "kl": 0.0011908304489528139,
+    "mean_reward": -3.0229908860206605,
+    "conversion_rate": 27.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 82944,
+    "policy_loss": -0.006044027880610277,
+    "value_loss": 262.3281962076823,
+    "entropy": 0.7001704288025697,
+    "kl": 0.004496201368359228,
+    "mean_reward": -3.0311571559429167,
+    "conversion_rate": 27.0,
+    "churn_rate": 0.0,
+    "evaluation": {
+      "conversion_rate": 34.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 46.0,
+      "qualified_disqualification_rate": 20.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": 2.509,
+      "std_reward": 24.869364065049997,
+      "mean_cost": 4.191000000000001,
+      "mean_steps": 8.38,
+      "repeated_rate": 2.0,
+      "dominant_action_pct": 54.41527446300716,
+      "entropy": 0.8198846856717782,
+      "action_counts": {
+        "Email": 0,
+        "Call": 228,
+        "Demo": 0,
+        "Wait": 181,
+        "Disqualify": 10
+      },
+      "reward_by_action": {
+        "Call": 1.1956140350877196,
+        "Wait": -0.8129834254143645,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 83968,
+    "policy_loss": -0.0009494108768800894,
+    "value_loss": 322.6129369735718,
+    "entropy": 0.7098397637406985,
+    "kl": 0.002079186049134781,
+    "mean_reward": -0.4705260869264601,
+    "conversion_rate": 28.000000000000004,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 84992,
+    "policy_loss": -0.004594596325963114,
+    "value_loss": 291.63275114695233,
+    "entropy": 0.6887062725921472,
+    "kl": 0.005569204416436453,
+    "mean_reward": -0.485655859136581,
+    "conversion_rate": 30.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 86016,
+    "policy_loss": -0.0008899226862316331,
+    "value_loss": 263.78327973683673,
+    "entropy": 0.7116734410325686,
+    "kl": 0.0012108767890216161,
+    "mean_reward": -4.601089376050234,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 87040,
+    "policy_loss": -0.0035467295529088005,
+    "value_loss": 250.29787000020346,
+    "entropy": 0.7322706604997317,
+    "kl": 0.0018100168381351978,
+    "mean_reward": -4.70877009370327,
+    "conversion_rate": 23.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 88064,
+    "policy_loss": -0.0014475205486329894,
+    "value_loss": 275.6831744511922,
+    "entropy": 0.7033731006085873,
+    "kl": 0.0030713109493566058,
+    "mean_reward": -4.0122560079813,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 89088,
+    "policy_loss": -0.0006677461788058281,
+    "value_loss": 317.98754024505615,
+    "entropy": 0.6871078747014204,
+    "kl": 0.00033802975667640567,
+    "mean_reward": -1.5864248300611965,
+    "conversion_rate": 30.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 90112,
+    "policy_loss": -0.0009435681762018552,
+    "value_loss": 303.4519027074178,
+    "entropy": 0.685317205886046,
+    "kl": 0.0018089728740354378,
+    "mean_reward": -4.550860737192631,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 91136,
+    "policy_loss": -0.00302171369548887,
+    "value_loss": 295.4060475031535,
+    "entropy": 0.6966059505939484,
+    "kl": 0.002751402023325985,
+    "mean_reward": -4.844055682319402,
+    "conversion_rate": 19.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 92160,
+    "policy_loss": -0.0008317834775273999,
+    "value_loss": 327.3660084406535,
+    "entropy": 0.6913228196402391,
+    "kl": 0.001668378827162087,
+    "mean_reward": 0.7839864581763747,
+    "conversion_rate": 31.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 93184,
+    "policy_loss": -0.003466137374440829,
+    "value_loss": 346.700236638387,
+    "entropy": 0.729302741587162,
+    "kl": 0.00489453199164321,
+    "mean_reward": -1.3173747840642918,
+    "conversion_rate": 30.0,
+    "churn_rate": 0.0,
+    "evaluation": {
+      "conversion_rate": 30.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 46.0,
+      "qualified_disqualification_rate": 24.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": 1.2180000000000006,
+      "std_reward": 23.48959080103355,
+      "mean_cost": 3.8819999999999997,
+      "mean_steps": 8.44,
+      "repeated_rate": 4.0,
+      "dominant_action_pct": 48.81516587677725,
+      "entropy": 0.7519904509930257,
+      "action_counts": {
+        "Email": 0,
+        "Call": 204,
+        "Demo": 0,
+        "Wait": 206,
+        "Disqualify": 12
+      },
+      "reward_by_action": {
+        "Call": 1.1852941176470597,
+        "Wait": -0.8781553398058252,
+        "Disqualify": 0.0
+      }
+    }
+  },
+  {
+    "step": 94208,
+    "policy_loss": -0.002724962600041181,
+    "value_loss": 392.535649617513,
+    "entropy": 0.7009004515906175,
+    "kl": 0.0019701810573072485,
+    "mean_reward": -2.061113077640532,
+    "conversion_rate": 26.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 95232,
+    "policy_loss": -0.003317703182498614,
+    "value_loss": 270.0705706278483,
+    "entropy": 0.6956982960303625,
+    "kl": 0.004259545627670984,
+    "mean_reward": -5.562851586693524,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 96256,
+    "policy_loss": -0.002667912185036888,
+    "value_loss": 263.84687264760333,
+    "entropy": 0.6499559792379538,
+    "kl": 0.002509013604139909,
+    "mean_reward": -7.01810019198656,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 97280,
+    "policy_loss": -0.001848504994995892,
+    "value_loss": 221.40626653035483,
+    "entropy": 0.6717468524972597,
+    "kl": 0.0013182394419951986,
+    "mean_reward": -2.4590511369228363,
+    "conversion_rate": 22.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 98304,
+    "policy_loss": -0.001075467172389229,
+    "value_loss": 378.71960639953613,
+    "entropy": 0.6696488472322623,
+    "kl": 0.0014229480099553864,
+    "mean_reward": 0.5362830019831659,
+    "conversion_rate": 30.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 99328,
+    "policy_loss": -0.003446428784324477,
+    "value_loss": 260.52524248758954,
+    "entropy": 0.6783500003317992,
+    "kl": 0.0034543204431732497,
+    "mean_reward": -6.545547968101501,
+    "conversion_rate": 21.0,
+    "churn_rate": 0.0
+  },
+  {
+    "step": 100000,
+    "policy_loss": -0.0027065911433762973,
+    "value_loss": 274.4049195183648,
+    "entropy": 0.6626116749313142,
+    "kl": 0.0012832739545653264,
+    "mean_reward": -2.7922146941304207,
+    "conversion_rate": 28.000000000000004,
+    "churn_rate": 0.0,
+    "evaluation": {
+      "conversion_rate": 30.0,
+      "churn_rate": 0.0,
+      "timeout_rate": 46.0,
+      "qualified_disqualification_rate": 24.0,
+      "unjustified_disqualification_rate": 0.0,
+      "mean_reward": 1.1400000000000015,
+      "std_reward": 23.564679076957532,
+      "mean_cost": 3.96,
+      "mean_steps": 8.44,
+      "repeated_rate": 2.0,
+      "dominant_action_pct": 49.76303317535545,
+      "entropy": 0.7182608100812585,
+      "action_counts": {
+        "Email": 0,
+        "Call": 210,
+        "Demo": 0,
+        "Wait": 200,
+        "Disqualify": 12
+      },
+      "reward_by_action": {
+        "Call": 1.200000000000001,
+        "Wait": -0.9749999999999998,
+        "Disqualify": 0.0
+      }
+    }
+  }
+]

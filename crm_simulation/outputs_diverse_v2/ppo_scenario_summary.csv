@@ -1,0 +1,17 @@
+dataset,scenario_type,Email,Call,Demo,Wait,Disqualify
+special,budget_threshold,0,0,50,0,0
+special,contradictory_signals,1,23,22,4,0
+special,highly_interested,5,14,17,14,0
+special,insufficient_budget,0,0,0,0,50
+special,over_contacted,0,0,0,50,0
+special,promising_but_fatigued,0,0,0,50,0
+special,ready_to_buy,0,0,50,0,0
+special,silent_prospect,50,0,0,0,0
+special,urgent_deadline,0,0,45,5,0
+standard,cold,642,0,0,0,258
+standard,dormant,355,0,0,0,145
+standard,engaged_unqualified,0,540,0,144,216
+standard,fatigued,0,0,0,449,101
+standard,hesitant,171,182,2,97,198
+standard,interested,143,165,106,195,241
+standard,ready_to_buy,0,11,465,37,137

@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-12-20T21:00:50.838602+00:00",
+  "data_provenance": "synthetic CRM snapshots; illustrative interaction logs not used to determine rewards",
+  "api_endpoint": "http://127.0.0.1:8001/predict/crm",
+  "evaluated": 20,
+  "successful": 20,
+  "failed": 0,
+  "action_distribution": {
+    "Wait": 9,
+    "Demo": 11
+  },
+  "alert_counts": {
+    "demo_with_insufficient_budget": 1
+  },
+  "records_with_alerts": 1,
+  "errors_sample": [],
+  "interpretation": "Exploratory decision-level QA. Alerts are heuristic review triggers, not proof of incorrect decisions. No conversion/churn outcomes or policy effectiveness are estimated from these one-step predictions.",
+  "files": [
+    "C:\\Users\\HP\\Desktop\\mes_cours\\SmartSales-RL-Agent\\crm_simulation\\outputs\\ppo_crm_predictions_sample.csv",
+    "C:\\Users\\HP\\Desktop\\mes_cours\\SmartSales-RL-Agent\\crm_simulation\\outputs\\ppo_scenario_summary_sample.csv"
+  ]
+}

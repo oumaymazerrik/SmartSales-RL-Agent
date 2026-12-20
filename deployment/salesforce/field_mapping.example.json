@@ -1,0 +1,14 @@
+{
+  "lead_id": "Id",
+  "emails_opened": "Emails_Opened__c",
+  "emails_replied": "Emails_Replied__c",
+  "calls_answered": "Calls_Answered__c",
+  "interest_score": "Interest_Score__c",
+  "available_budget": "Available_Budget__c",
+  "product_price": "Product_Price__c",
+  "readiness_score": "Readiness_Score__c",
+  "contacts_last_7_days": "Contacts_Last_7_Days__c",
+  "days_since_last_contact": "Days_Since_Last_Contact__c",
+  "days_remaining": "Days_Remaining__c",
+  "sales_cycle_days": "Sales_Cycle_Days__c"
+}

@@ -1,0 +1,17 @@
+environment,profile,first_action,mean_reward,conversion_rate
+SalesEnvCandidate,cold,Email,-4.877916666666668,38.333333333333336
+SalesEnvCandidate,contradictory,Wait,2.8862499999999973,55.833333333333336
+SalesEnvCandidate,fatigued,Wait,10.670833333333333,68.33333333333333
+SalesEnvCandidate,interested,Wait,18.0775,79.16666666666666
+SalesEnvCandidate,no_budget,Disqualify,0.0,0.0
+SalesEnvCandidate,qualification,Wait,8.870416666666666,63.33333333333333
+SalesEnvCandidate,ready,Wait,30.07833333333333,90.83333333333333
+SalesEnvCandidate,urgent,Wait,7.796666666666668,46.666666666666664
+SalesEnvContextual,cold,Wait,12.913749999999999,70.0
+SalesEnvContextual,contradictory,Email,16.012083333333333,75.83333333333333
+SalesEnvContextual,fatigued,Wait,12.010416666666666,69.16666666666667
+SalesEnvContextual,interested,Email,21.361250000000002,84.16666666666667
+SalesEnvContextual,no_budget,Disqualify,0.0,0.0
+SalesEnvContextual,qualification,Wait,11.821666666666665,68.33333333333333
+SalesEnvContextual,ready,Demo,31.828749999999996,93.33333333333333
+SalesEnvContextual,urgent,Wait,8.281666666666668,47.5

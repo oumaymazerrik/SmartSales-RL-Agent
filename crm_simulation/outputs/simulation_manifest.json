@@ -1,0 +1,67 @@
+{
+  "project": "SmartSales-RL-Agent",
+  "generator_version": "1.2",
+  "created_at_utc": "2026-12-20T20:38:18.846542+00:00",
+  "seed": 42,
+  "source_type": "synthetic",
+  "training_data": false,
+  "standard_prospects": 5000,
+  "special_scenarios": 500,
+  "total_records": 5500,
+  "scenario_counts": {
+    "highly_interested": 50,
+    "insufficient_budget": 50,
+    "over_contacted": 50,
+    "silent_prospect": 50,
+    "urgent_deadline": 50,
+    "contradictory_signals": 50,
+    "ready_to_buy": 50,
+    "low_potential": 50,
+    "hesitant_prospect": 50,
+    "promising_but_fatigued": 50
+  },
+  "state_statistics_standard": {
+    "engagement": {
+      "min": 0.0,
+      "mean": 0.5738,
+      "median": 0.58,
+      "max": 1.0
+    },
+    "interest": {
+      "min": 0.0186,
+      "mean": 0.4967,
+      "median": 0.4897,
+      "max": 0.987
+    },
+    "budget": {
+      "min": 0.0305,
+      "mean": 0.7084,
+      "median": 0.7462,
+      "max": 1.0
+    },
+    "readiness": {
+      "min": 0.0019,
+      "mean": 0.3619,
+      "median": 0.3495,
+      "max": 0.8648
+    },
+    "fatigue": {
+      "min": 0.0,
+      "mean": 0.2862,
+      "median": 0.2449,
+      "max": 1.0
+    },
+    "remaining_time": {
+      "min": 0.0,
+      "mean": 0.5029,
+      "median": 0.5,
+      "max": 1.0
+    }
+  },
+  "limitations": [
+    "Synthetic assumptions; not calibrated to observed customers.",
+    "Snapshots only; no time-series of customer activity generated yet.",
+    "PPO recommendations and real-customer outcomes not validated here.",
+    "Six CRM-derived states need not match PPO training distributions."
+  ]
+}

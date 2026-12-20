@@ -1,0 +1,226 @@
+[
+  {
+    "profile": "cold",
+    "first_action": "Email",
+    "conversion_rate": 72.5,
+    "churn_rate": 2.5,
+    "timeout_rate": 25.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 14.9475,
+    "std_reward": 27.472019742821967,
+    "mean_cost": 9.6775,
+    "mean_steps": 13.5625,
+    "repeated_rate": 3.75,
+    "dominant_action_pct": 30.506912442396313,
+    "entropy": 0.43811814438848024,
+    "action_counts": {
+      "Email": 164,
+      "Call": 331,
+      "Demo": 262,
+      "Wait": 328,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.34146341463414637,
+      "Call": -0.4072507552870088,
+      "Demo": 5.938167938931298,
+      "Wait": -0.5158536585365854
+    }
+  },
+  {
+    "profile": "interested",
+    "first_action": "Call",
+    "conversion_rate": 91.25,
+    "churn_rate": 2.5,
+    "timeout_rate": 6.25,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 27.091250000000002,
+    "std_reward": 18.786389313476395,
+    "mean_cost": 7.8462499999999995,
+    "mean_steps": 8.7375,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 39.77110157367668,
+    "entropy": 0.545034531964751,
+    "action_counts": {
+      "Email": 21,
+      "Call": 181,
+      "Demo": 278,
+      "Wait": 219,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 0.08397790055248668,
+      "Demo": 7.87841726618705,
+      "Wait": -0.14999999999999994
+    }
+  },
+  {
+    "profile": "ready",
+    "first_action": "Demo",
+    "conversion_rate": 98.75,
+    "churn_rate": 0.0,
+    "timeout_rate": 1.25,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 35.214999999999996,
+    "std_reward": 7.90303501826988,
+    "mean_cost": 4.097500000000001,
+    "mean_steps": 3.15,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 79.36507936507937,
+    "entropy": 0.1397822654422886,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 200,
+      "Wait": 52,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 14.125000000000002,
+      "Wait": -0.15000000000000002
+    }
+  },
+  {
+    "profile": "no_budget",
+    "first_action": "Disqualify",
+    "conversion_rate": 0.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 0.0,
+    "qualified_disqualification_rate": 100.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 0.0,
+    "std_reward": 0.0,
+    "mean_cost": 0.0,
+    "mean_steps": 1.0,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 100.0,
+    "entropy": 0.0002274441012357859,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 0,
+      "Wait": 0,
+      "Disqualify": 80
+    },
+    "reward_by_action": {
+      "Disqualify": 0.0
+    }
+  },
+  {
+    "profile": "fatigued",
+    "first_action": "Wait",
+    "conversion_rate": 92.5,
+    "churn_rate": 0.0,
+    "timeout_rate": 7.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 28.33499999999999,
+    "std_reward": 17.49019439571785,
+    "mean_cost": 7.540000000000001,
+    "mean_steps": 9.675,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 53.229974160206716,
+    "entropy": 0.4990122763379127,
+    "action_counts": {
+      "Email": 12,
+      "Call": 27,
+      "Demo": 323,
+      "Wait": 412,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": -0.8000000000000002,
+      "Demo": 7.471207430340557,
+      "Wait": -0.2956310679611649
+    }
+  },
+  {
+    "profile": "urgent",
+    "first_action": "Demo",
+    "conversion_rate": 40.0,
+    "churn_rate": 0.0,
+    "timeout_rate": 60.0,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 4.068124999999999,
+    "std_reward": 27.461138727925594,
+    "mean_cost": 2.9318750000000007,
+    "mean_steps": 2.3875,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 74.3455497382199,
+    "entropy": 0.24504033106718542,
+    "action_counts": {
+      "Email": 0,
+      "Call": 0,
+      "Demo": 142,
+      "Wait": 49,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Demo": 6.569014084507041,
+      "Wait": -12.394897959183673
+    }
+  },
+  {
+    "profile": "contradictory",
+    "first_action": "Call",
+    "conversion_rate": 78.75,
+    "churn_rate": 3.75,
+    "timeout_rate": 17.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 18.233749999999997,
+    "std_reward": 26.247704393670315,
+    "mean_cost": 9.70375,
+    "mean_steps": 12.4375,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 37.185929648241206,
+    "entropy": 0.4656630428590872,
+    "action_counts": {
+      "Email": 0,
+      "Call": 349,
+      "Demo": 276,
+      "Wait": 370,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Call": -0.3415472779369624,
+      "Demo": 6.244202898550725,
+      "Wait": -0.39324324324324317
+    }
+  },
+  {
+    "profile": "qualification",
+    "first_action": "Call",
+    "conversion_rate": 81.25,
+    "churn_rate": 1.25,
+    "timeout_rate": 17.5,
+    "qualified_disqualification_rate": 0.0,
+    "unjustified_disqualification_rate": 0.0,
+    "mean_reward": 20.848125,
+    "std_reward": 24.315006225258816,
+    "mean_cost": 8.714375,
+    "mean_steps": 10.475,
+    "repeated_rate": 0.0,
+    "dominant_action_pct": 36.9928400954654,
+    "entropy": 0.464165808902925,
+    "action_counts": {
+      "Email": 2,
+      "Call": 310,
+      "Demo": 255,
+      "Wait": 271,
+      "Disqualify": 0
+    },
+    "reward_by_action": {
+      "Email": -0.25,
+      "Call": 0.054838709677419835,
+      "Demo": 6.988235294117646,
+      "Wait": -0.48210332103321024
+    }
+  }
+]

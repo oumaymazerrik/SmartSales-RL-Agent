@@ -1,0 +1,12 @@
+scenario_type,Email,Call,Demo,Wait,Disqualify
+contradictory_signals,0,22,0,18,10
+hesitant_prospect,0,7,0,35,8
+highly_interested,0,27,0,23,0
+insufficient_budget,0,0,0,0,50
+low_potential,0,0,0,0,50
+over_contacted,0,0,0,36,14
+promising_but_fatigued,0,0,0,50,0
+ready_to_buy,0,21,0,29,0
+silent_prospect,0,34,0,10,6
+standard,0,1342,0,2616,1042
+urgent_deadline,0,21,0,17,12

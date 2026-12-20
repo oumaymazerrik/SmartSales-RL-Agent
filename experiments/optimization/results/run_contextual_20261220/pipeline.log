@@ -1,0 +1,26 @@
+       environment       profile first_action  mean_reward  conversion_rate
+ SalesEnvCandidate          cold        Email    -4.877917        38.333333
+ SalesEnvCandidate contradictory         Wait     2.886250        55.833333
+ SalesEnvCandidate      fatigued         Wait    10.670833        68.333333
+ SalesEnvCandidate    interested         Wait    18.077500        79.166667
+ SalesEnvCandidate     no_budget   Disqualify     0.000000         0.000000
+ SalesEnvCandidate qualification         Wait     8.870417        63.333333
+ SalesEnvCandidate         ready         Wait    30.078333        90.833333
+ SalesEnvCandidate        urgent         Wait     7.796667        46.666667
+SalesEnvContextual          cold         Wait    12.913750        70.000000
+SalesEnvContextual contradictory        Email    16.012083        75.833333
+SalesEnvContextual      fatigued         Wait    12.010417        69.166667
+SalesEnvContextual    interested        Email    21.361250        84.166667
+SalesEnvContextual     no_budget   Disqualify     0.000000         0.000000
+SalesEnvContextual qualification         Wait    11.821667        68.333333
+SalesEnvContextual         ready         Demo    31.828750        93.333333
+SalesEnvContextual        urgent         Wait     8.281667        47.500000
+context_potential 61 1024 35000 conversion 0.0
+context_potential 61 11264 35000 conversion 0.0
+context_potential 61 21504 35000 conversion 4.0
+context_potential 61 31744 35000 conversion 4.0
+context_potential 61 35000 35000 conversion 6.0
+SCREEN context_potential 61 {'Email': 0, 'Call': 0, 'Demo': 1101, 'Wait': 5377, 'Disqualify': 0} conversion 17.4
+context_potential 62 1024 35000 conversion 8.0
+context_potential 62 11264 35000 conversion 0.0
+context_potential 62 21504 35000 conversion 4.0
