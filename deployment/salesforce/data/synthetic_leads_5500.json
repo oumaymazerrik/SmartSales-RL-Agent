@@ -1,0 +1,92 @@
+{
+  "total": 5500,
+  "cohort": "v2",
+  "seed": null,
+  "scenarios": [
+    {
+      "dataset": "standard",
+      "scenario": "cold",
+      "count": 900
+    },
+    {
+      "dataset": "standard",
+      "scenario": "dormant",
+      "count": 500
+    },
+    {
+      "dataset": "standard",
+      "scenario": "engaged_unqualified",
+      "count": 900
+    },
+    {
+      "dataset": "standard",
+      "scenario": "fatigued",
+      "count": 550
+    },
+    {
+      "dataset": "standard",
+      "scenario": "hesitant",
+      "count": 650
+    },
+    {
+      "dataset": "standard",
+      "scenario": "interested",
+      "count": 850
+    },
+    {
+      "dataset": "standard",
+      "scenario": "ready_to_buy",
+      "count": 650
+    },
+    {
+      "dataset": "special",
+      "scenario": "budget_threshold",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "contradictory_signals",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "expired_cycle",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "highly_interested",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "insufficient_budget",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "over_contacted",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "promising_but_fatigued",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "ready_to_buy",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "silent_prospect",
+      "count": 50
+    },
+    {
+      "dataset": "special",
+      "scenario": "urgent_deadline",
+      "count": 50
+    }
+  ]
+}

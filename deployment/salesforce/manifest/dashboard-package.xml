@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types><members>SmartSalesDashboardController</members><members>SmartSalesDashboardTest</members><name>ApexClass</name></types>
+    <types><members>SmartSales_Dashboard</members><name>PermissionSet</name></types>
+    <types><members>smartSalesDashboard</members><name>LightningComponentBundle</name></types>
+    <version>65.0</version>
+</Package>

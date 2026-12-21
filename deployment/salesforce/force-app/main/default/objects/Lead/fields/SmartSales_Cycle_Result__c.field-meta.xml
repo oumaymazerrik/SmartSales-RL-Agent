@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SmartSales_Cycle_Result__c</fullName>
+    <description>Counterfactual simulated PPO and rule-based episodes; never an actual Lead conversion or action.</description>
+    <label>SmartSales Simulated Cycle</label>
+    <length>4096</length>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

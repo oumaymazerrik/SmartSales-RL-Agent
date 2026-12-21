@@ -1,0 +1,79 @@
+{
+  "source": "local synthetic demo cohort",
+  "model": "4.0-contextual",
+  "episodes": 3000,
+  "real_actions_executed": 0,
+  "note": "Counterfactual synthetic cycles; no human approval or operational gates are applied to rollouts.",
+  "metrics": {
+    "ppo": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 629,
+        "churn": 1,
+        "timeout": 473,
+        "qualified_disqualification": 352,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 41.9333,
+      "conversion_rate_active": 43.2302,
+      "simulated_actions": {
+        "Email": 735,
+        "Call": 1354,
+        "Demo": 2469,
+        "Wait": 2730,
+        "Disqualify": 352
+      },
+      "prospects_by_action": {
+        "Email": 390,
+        "Call": 647,
+        "Demo": 927,
+        "Wait": 898,
+        "Disqualify": 352
+      },
+      "simulated_reactions": {
+        "positive": 2937,
+        "neutral": 1196,
+        "negative": 425,
+        "not_applicable": 3082
+      },
+      "total_steps": 7640
+    },
+    "rule": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 546,
+        "churn": 29,
+        "timeout": 435,
+        "qualified_disqualification": 445,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 36.4,
+      "conversion_rate_active": 37.5258,
+      "simulated_actions": {
+        "Email": 486,
+        "Call": 1270,
+        "Demo": 2781,
+        "Wait": 2074,
+        "Disqualify": 445
+      },
+      "prospects_by_action": {
+        "Email": 279,
+        "Call": 569,
+        "Demo": 896,
+        "Wait": 663,
+        "Disqualify": 445
+      },
+      "simulated_reactions": {
+        "positive": 2406,
+        "neutral": 1353,
+        "negative": 778,
+        "not_applicable": 2519
+      },
+      "total_steps": 7056
+    }
+  }
+}

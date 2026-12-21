@@ -1,0 +1,95 @@
+<template>
+    <div class="dashboard">
+        <header class="heading">
+            <div><h1>SmartSales — Tableau de bord</h1><p>Prospects simulés Salesforce · PPO V4</p></div>
+            <lightning-button label="Actualiser" icon-name="utility:refresh" onclick={reload} disabled={loading}></lightning-button>
+        </header>
+        <template lwc:if={loading}><lightning-spinner alternative-text="Chargement des statistiques" size="small"></lightning-spinner></template>
+        <template lwc:if={error}><div role="alert" class="warning">{error}</div></template>
+        <template lwc:if={hasData}>
+            <template lwc:if={truncated}><div role="alert" class="warning">Vue limitée aux 2 000 premiers prospects accessibles. Ces statistiques ne couvrent pas toute la base.</div></template>
+            <div class="coverage"><span>Couverture des recommandations</span><strong>{coverage}</strong></div>
+            <div class="kpi-grid">
+                <template for:each={kpis} for:item="kpi">
+                    <div key={kpi.key} class={kpi.cls}><span>{kpi.label}</span><strong>{kpi.value}</strong></div>
+                </template>
+            </div>
+            <section class="card">
+                <h2>Résultats des cycles de vente simulés</h2>
+                <p class="muted">Couverture : {cycleCoverage} prospects. Comparaison fictive de deux politiques sur le même état de départ, sans exécution commerciale réelle.</p>
+                <template lwc:if={hasCycles}>
+                    <div class="kpi-grid cycle-grid">
+                        <template for:each={cycleKpis} for:item="kpi"><div key={kpi.key} class={kpi.cls}><span>{kpi.label}</span><strong>{kpi.value}</strong></div></template>
+                    </div>
+                    <div class="table-scroll">
+                        <table class="slds-table slds-table_cell-buffer">
+                            <thead><tr><th scope="col">Résultat</th><th scope="col">PPO</th><th scope="col">Rule-Based</th></tr></thead>
+                            <tbody><template for:each={cycleOutcomes} for:item="row"><tr key={row.key}><th scope="row">{row.label}</th><td>{row.ppo}</td><td>{row.rule}</td></tr></template></tbody>
+                        </table>
+                    </div>
+                    <h3 class="section-title">Actions jouées dans le simulateur</h3>
+                    <div class="table-scroll">
+                        <table class="slds-table slds-table_cell-buffer">
+                            <thead><tr><th scope="col">Action</th><th scope="col">PPO : actions</th><th scope="col">PPO : prospects distincts</th><th scope="col">Rule : actions</th><th scope="col">Rule : prospects distincts</th></tr></thead>
+                            <tbody><template for:each={cycleActions} for:item="row"><tr key={row.key}><th scope="row">{row.label}</th><td>{row.ppo}</td><td>{row.prospects}</td><td>{row.rule}</td><td>{row.ruleProspects}</td></tr></template></tbody>
+                        </table>
+                    </div>
+                    <h3 class="section-title">Réactions simulées</h3>
+                    <div class="table-scroll">
+                        <table class="slds-table slds-table_cell-buffer">
+                            <thead><tr><th scope="col">Réaction</th><th scope="col">PPO</th><th scope="col">Rule-Based</th></tr></thead>
+                            <tbody><template for:each={cycleReactions} for:item="row"><tr key={row.key}><th scope="row">{row.label}</th><td>{row.ppo}</td><td>{row.rule}</td></tr></template></tbody>
+                        </table>
+                    </div>
+                    <p class="muted">Les prospects peuvent recevoir plusieurs actions fictives. Les comptes de prospects distincts par action ne sont donc pas additifs. Les conversions sont des résultats du simulateur, pas des ventes réelles.</p>
+                </template>
+                <template lwc:else><p class="muted">Aucun cycle valide publié. Lancez la simulation depuis le connecteur SmartSales.</p></template>
+            </section>
+            <section class="card">
+                <h2>Étude comparative — environnement V4</h2>
+                <template lwc:if={hasBenchmark}>
+                    <p class="muted">Taux de conversion simulé sur {benchmarkProspects} prospects · {benchmarkSource}.</p>
+                    <template for:each={benchmarkRows} for:item="row">
+                        <div class="bar-row benchmark-row" key={row.algorithm}><span class="action-label">{row.label}</span><div class="bar"><lightning-progress-bar value={row.rate} size="large"></lightning-progress-bar></div><strong>{row.conversionText}</strong></div>
+                    </template>
+                    <p class="muted">DQN, DDQN et VPG : moyenne de trois graines à {benchmarkSteps} transitions. PPO déployé : {benchmarkPpoSteps} transitions avec warm start (conditions différentes). PPO à budget égal : {benchmarkControlledPpo}.</p>
+                </template>
+                <template lwc:else><p class="muted">Le benchmark V4 n'a pas encore été publié.</p></template>
+            </section>
+            <section class="card">
+                <h2>Répartition des actions PPO</h2>
+                <p class="muted">Action brute sélectionnée sur les recommandations disponibles.</p>
+                <template for:each={rows} for:item="row">
+                    <div key={row.action} class="bar-row">
+                        <span class="action-label">{row.label}</span>
+                        <div class="bar"><lightning-progress-bar value={row.pct} size="large"></lightning-progress-bar></div>
+                        <strong>{row.recommended}</strong><span class="percent">{row.pctText}</span>
+                    </div>
+                </template>
+            </section>
+            <section class="card">
+                <h2>Validation humaine par action</h2>
+                <div class="table-scroll">
+                    <table class="slds-table slds-table_cell-buffer">
+                        <thead><tr><th scope="col">Action</th><th scope="col">Recommandées</th><th scope="col">En attente</th><th scope="col">Approuvées</th><th scope="col">Refusées</th><th scope="col">À examiner</th><th scope="col">Obsolètes</th></tr></thead>
+                        <tbody><template for:each={rows} for:item="row"><tr key={row.action}>
+                            <th scope="row">{row.label}</th><td>{row.recommended}</td><td>{row.pending}</td><td>{row.approved}</td><td>{row.refused}</td><td>{row.blocked}</td><td>{row.stale}</td>
+                        </tr></template></tbody>
+                    </table>
+                </div>
+                <p class="muted">Les approbations sont des décisions, pas des actions exécutées.</p>
+            </section>
+            <div class="bottom-grid">
+                <section class="card"><h2>Alertes enregistrées</h2>
+                    <template lwc:if={hasFlags}><template for:each={flags} for:item="flag"><div class="flag-row" key={flag.key}><span>{flag.label}</span><strong>{flag.count}</strong></div></template></template>
+                    <template lwc:else><p class="muted">Aucune alerte enregistrée.</p></template>
+                </section>
+                <section class="card"><h2>Actions exécutées</h2>
+                    <p class="execution">Aucune exécution automatique</p>
+                    <p class="muted">Les envois d'emails, appels et autres actions manuelles ne sont pas suivis par ce prototype. Leur nombre réel et le taux de conversion réel ne sont pas mesurés ici.</p>
+                </section>
+            </div>
+            <p class="timestamp">Dernière lecture : <lightning-formatted-date-time value={lastRefresh} year="numeric" month="short" day="2-digit" hour="2-digit" minute="2-digit" second="2-digit"></lightning-formatted-date-time></p>
+        </template>
+    </div>
+</template>

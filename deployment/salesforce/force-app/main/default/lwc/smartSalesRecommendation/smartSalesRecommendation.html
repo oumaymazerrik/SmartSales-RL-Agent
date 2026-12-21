@@ -1,0 +1,79 @@
+<template>
+    <lightning-card title="SmartSales — Recommandation PPO" icon-name="standard:insights">
+        <div class="panel">
+            <template lwc:if={loading}>
+                <lightning-spinner alternative-text="Chargement de la recommandation" size="small"></lightning-spinner>
+            </template>
+            <template lwc:elseif={loadError}>
+                <div role="alert" class="notice">Impossible de lire les champs SmartSales. Vérifiez vos autorisations.</div>
+            </template>
+            <template lwc:elseif={hasSnapshot}>
+                <div class="hero">
+                    <div>
+                        <p class="eyebrow">Action proposée</p>
+                        <h2>{actionLabel}</h2>
+                        <p class="muted">Probabilité de sélection : {selectedProbability}</p>
+                    </div>
+                    <span class="status">{statusLabel}</span>
+                </div>
+                <template lwc:if={stale}>
+                    <div role="alert" class="notice">Les données du Lead ont changé depuis le calcul. Cette recommandation ne peut plus être approuvée.</div>
+                </template>
+                <template lwc:if={hasAlerts}>
+                    <div role="alert" class="notice">
+                        <strong>Alertes commerciales</strong>
+                        <ul><template for:each={alerts} for:item="item"><li key={item.key}>{item.label}</li></template></ul>
+                    </div>
+                </template>
+                <div class="sections">
+                    <section>
+                        <h3>Probabilités des actions</h3>
+                        <template for:each={probabilities} for:item="item">
+                            <div key={item.key} class={item.css}>
+                                <div class="metric-line"><span>{item.label}</span><span>{item.display}</span></div>
+                                <lightning-progress-bar value={item.value} size="small"></lightning-progress-bar>
+                            </div>
+                        </template>
+                        <p class="muted note">Probabilités de la politique PPO, pas de conversion.</p>
+                    </section>
+                    <section>
+                        <h3>État normalisé (0–1)</h3>
+                        <template for:each={states} for:item="item">
+                            <div key={item.key} class="metric">
+                                <div class="metric-line"><span>{item.label}</span><span>{item.display}</span></div>
+                                <lightning-progress-bar value={item.value} size="small"></lightning-progress-bar>
+                            </div>
+                        </template>
+                    </section>
+                </div>
+                <div class="footer">
+                    <div class="muted">Modèle {version} · <lightning-formatted-date-time value={calculatedAt} year="numeric" month="short" day="2-digit" hour="2-digit" minute="2-digit"></lightning-formatted-date-time></div>
+                    <div class="buttons">
+                        <lightning-button label="Refuser" onclick={refuse} disabled={disableRefusal}></lightning-button>
+                        <lightning-button label="Approuver" variant="brand" onclick={approve} disabled={disableApproval}></lightning-button>
+                    </div>
+                </div>
+                <p class="muted note">La validation enregistre uniquement votre décision. Aucune action commerciale n'est exécutée.</p>
+            </template>
+            <template lwc:else>
+                <div class="empty">Aucune recommandation V4 disponible pour ce Lead. Lancez le calcul depuis le connecteur SmartSales.</div>
+            </template>
+            <template lwc:if={hasCycle}>
+                <div class="cycle-panel">
+                    <h3>Cycle de vente simulé</h3>
+                    <p><strong>PPO :</strong> {ppoOutcome} · {simulatedSteps} étapes</p>
+                    <p><strong>Rule-Based :</strong> {ruleOutcome}</p>
+                    <div class="sections">
+                        <section><h3>Actions PPO simulées</h3>
+                            <template for:each={simulatedActions} for:item="item"><div key={item.key} class="metric-line"><span>{item.label}</span><strong>{item.count}</strong></div></template>
+                        </section>
+                        <section><h3>État final fictif (0–1)</h3>
+                            <template for:each={simulatedStates} for:item="item"><div key={item.key} class="metric"><div class="metric-line"><span>{item.label}</span><span>{item.display}</span></div><lightning-progress-bar value={item.value} size="small"></lightning-progress-bar></div></template>
+                        </section>
+                    </div>
+                    <p class="muted note">Résultat indépendant des décisions d'approbation. Aucune vente, action réelle ou modification des entrées CRM.</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

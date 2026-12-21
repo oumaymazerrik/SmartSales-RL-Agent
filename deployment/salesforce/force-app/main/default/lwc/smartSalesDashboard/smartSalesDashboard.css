@@ -1,0 +1,28 @@
+.dashboard { position: relative; min-height: 10rem; padding: 1.25rem; background: #f4f6fa; color: #162d49; border-radius: .5rem; }
+.heading { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem; margin-bottom: 1.25rem; }
+h1 { font-size: 1.6rem; font-weight: 700; line-height: 1.2; }
+.heading p, .muted, .timestamp { color: #526477; font-size: .8rem; margin-top: .25rem; }
+.coverage { display: flex; justify-content: space-between; align-items: center; border-left: 4px solid #0176d3; background: #e8f1ff; border-radius: .3rem; padding: .75rem 1rem; margin-bottom: 1rem; font-weight: 600; }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap: .75rem; margin-bottom: 1rem; }
+.kpi, .card { background: white; border: 1px solid #dce3ed; border-radius: .5rem; padding: 1rem; }
+.kpi span { font-size: .8rem; color: #526477; display: block; min-height: 2.3em; }
+.kpi strong { display: block; font-size: 1.85rem; margin-top: .25rem; line-height: 1.1; }
+.positive strong { color: #137547; }
+.caution strong { color: #a45b00; }
+.card { margin-bottom: 1rem; }
+h2 { font-weight: 700; font-size: 1.05rem; margin-bottom: .25rem; }
+.bar-row { display: grid; grid-template-columns: minmax(5.5rem,8rem) 1fr 3.3rem 3.8rem; gap: .65rem; align-items: center; margin-top: .85rem; font-size: .88rem; }
+.bar-row strong, .percent { text-align: right; white-space: nowrap; }
+.percent { color: #526477; font-size: .8rem; }
+.table-scroll { overflow-x: auto; margin: .75rem 0; }
+table { min-width: 42rem; }
+.bottom-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: .75rem; }
+.flag-row { display: flex; justify-content: space-between; align-items: center; padding: .65rem 0; border-bottom: 1px solid #e5eaf2; }
+.execution { color: #526477; font-weight: 700; margin: .65rem 0; }
+.warning { color: #604000; background: #fff2d8; border: 1px solid #eec577; border-radius: .3rem; padding: .75rem; margin-bottom: .75rem; }
+.timestamp { text-align: right; }
+.cycle-grid { margin-top: .9rem; }
+.section-title { font-weight: 700; margin-top: 1rem; color: #162d49; }
+.benchmark-row { grid-template-columns: minmax(6rem,9rem) 1fr 4.5rem; }
+@media (max-width: 440px) { .dashboard { padding: .75rem; } .bar-row { grid-template-columns: 5.5rem 1fr 2.5rem 3.2rem; gap: .3rem; font-size: .75rem; } }
+@media (max-width: 440px) { .benchmark-row { grid-template-columns: 5.5rem 1fr 3.8rem; } }

@@ -1,0 +1,530 @@
+[
+  {
+    "algorithm": "DQN",
+    "seed": 71,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 0,
+        "churn": 0,
+        "timeout": 1227,
+        "qualified_disqualification": 228,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.0,
+      "conversion_rate_active": 0.0,
+      "simulated_actions": {
+        "Email": 1139,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 11565,
+        "Disqualify": 228
+      },
+      "prospects_by_action": {
+        "Email": 427,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 1191,
+        "Disqualify": 228
+      },
+      "simulated_reactions": {
+        "positive": 642,
+        "neutral": 416,
+        "negative": 81,
+        "not_applicable": 11793
+      },
+      "total_steps": 12932,
+      "mean_reward": -13.6163,
+      "mean_cost": 1.3463,
+      "mean_steps": 8.6213
+    },
+    "elapsed_seconds": 18.12
+  },
+  {
+    "algorithm": "DDQN",
+    "seed": 71,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 0,
+        "churn": 0,
+        "timeout": 1209,
+        "qualified_disqualification": 246,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.0,
+      "conversion_rate_active": 0.0,
+      "simulated_actions": {
+        "Email": 885,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 11691,
+        "Disqualify": 246
+      },
+      "prospects_by_action": {
+        "Email": 400,
+        "Call": 0,
+        "Demo": 0,
+        "Wait": 1187,
+        "Disqualify": 246
+      },
+      "simulated_reactions": {
+        "positive": 508,
+        "neutral": 319,
+        "negative": 58,
+        "not_applicable": 11937
+      },
+      "total_steps": 12822,
+      "mean_reward": -13.4066,
+      "mean_cost": 1.3166,
+      "mean_steps": 8.548
+    },
+    "elapsed_seconds": 14.84
+  },
+  {
+    "algorithm": "VPG",
+    "seed": 71,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 415,
+        "churn": 41,
+        "timeout": 999,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 27.6667,
+      "conversion_rate_active": 28.5223,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 5129,
+        "Wait": 7392,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 1453,
+        "Wait": 1256,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 2448,
+        "neutral": 1593,
+        "negative": 1088,
+        "not_applicable": 7392
+      },
+      "total_steps": 12521,
+      "mean_reward": -5.8168,
+      "mean_cost": 6.2101,
+      "mean_steps": 8.3473
+    },
+    "elapsed_seconds": 4.67
+  },
+  {
+    "algorithm": "PPO",
+    "seed": 71,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 376,
+        "churn": 0,
+        "timeout": 1079,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 25.0667,
+      "conversion_rate_active": 25.8419,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 2524,
+        "Wait": 11227,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 1079,
+        "Wait": 1402,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 1664,
+        "neutral": 608,
+        "negative": 252,
+        "not_applicable": 11227
+      },
+      "total_steps": 13751,
+      "mean_reward": -4.5783,
+      "mean_cost": 3.815,
+      "mean_steps": 9.1673
+    },
+    "elapsed_seconds": 6.59
+  },
+  {
+    "algorithm": "DQN",
+    "seed": 72,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 2,
+        "churn": 0,
+        "timeout": 1227,
+        "qualified_disqualification": 226,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.1333,
+      "conversion_rate_active": 0.1375,
+      "simulated_actions": {
+        "Email": 1459,
+        "Call": 162,
+        "Demo": 5,
+        "Wait": 11100,
+        "Disqualify": 226
+      },
+      "prospects_by_action": {
+        "Email": 523,
+        "Call": 100,
+        "Demo": 5,
+        "Wait": 1195,
+        "Disqualify": 226
+      },
+      "simulated_reactions": {
+        "positive": 957,
+        "neutral": 568,
+        "negative": 101,
+        "not_applicable": 11326
+      },
+      "total_steps": 12952,
+      "mean_reward": -13.6616,
+      "mean_cost": 1.4449,
+      "mean_steps": 8.6347
+    },
+    "elapsed_seconds": 15.31
+  },
+  {
+    "algorithm": "DDQN",
+    "seed": 72,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 0,
+        "churn": 0,
+        "timeout": 1220,
+        "qualified_disqualification": 235,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.0,
+      "conversion_rate_active": 0.0,
+      "simulated_actions": {
+        "Email": 2759,
+        "Call": 232,
+        "Demo": 0,
+        "Wait": 9667,
+        "Disqualify": 235
+      },
+      "prospects_by_action": {
+        "Email": 747,
+        "Call": 121,
+        "Demo": 0,
+        "Wait": 1162,
+        "Disqualify": 235
+      },
+      "simulated_reactions": {
+        "positive": 1703,
+        "neutral": 1097,
+        "negative": 191,
+        "not_applicable": 9902
+      },
+      "total_steps": 12893,
+      "mean_reward": -13.7503,
+      "mean_cost": 1.5503,
+      "mean_steps": 8.5953
+    },
+    "elapsed_seconds": 15.61
+  },
+  {
+    "algorithm": "VPG",
+    "seed": 72,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 368,
+        "churn": 124,
+        "timeout": 963,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 24.5333,
+      "conversion_rate_active": 25.2921,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 7103,
+        "Wait": 4704,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 1455,
+        "Wait": 1126,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 2808,
+        "neutral": 2338,
+        "negative": 1957,
+        "not_applicable": 4704
+      },
+      "total_steps": 11807,
+      "mean_reward": -9.9303,
+      "mean_cost": 8.0469,
+      "mean_steps": 7.8713
+    },
+    "elapsed_seconds": 4.71
+  },
+  {
+    "algorithm": "PPO",
+    "seed": 72,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 0,
+        "churn": 0,
+        "timeout": 1455,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.0,
+      "conversion_rate_active": 0.0,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 37,
+        "Wait": 15162,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 33,
+        "Wait": 1455,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 29,
+        "neutral": 7,
+        "negative": 1,
+        "not_applicable": 15162
+      },
+      "total_steps": 15199,
+      "mean_reward": -16.1057,
+      "mean_cost": 1.5557,
+      "mean_steps": 10.1327
+    },
+    "elapsed_seconds": 6.44
+  },
+  {
+    "algorithm": "DQN",
+    "seed": 73,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 6,
+        "churn": 0,
+        "timeout": 1224,
+        "qualified_disqualification": 225,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.4,
+      "conversion_rate_active": 0.4124,
+      "simulated_actions": {
+        "Email": 1610,
+        "Call": 382,
+        "Demo": 38,
+        "Wait": 10685,
+        "Disqualify": 225
+      },
+      "prospects_by_action": {
+        "Email": 581,
+        "Call": 264,
+        "Demo": 19,
+        "Wait": 1187,
+        "Disqualify": 225
+      },
+      "simulated_reactions": {
+        "positive": 1274,
+        "neutral": 660,
+        "negative": 96,
+        "not_applicable": 10910
+      },
+      "total_steps": 12940,
+      "mean_reward": -13.6611,
+      "mean_cost": 1.5811,
+      "mean_steps": 8.6267
+    },
+    "elapsed_seconds": 15.8
+  },
+  {
+    "algorithm": "DDQN",
+    "seed": 73,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 13,
+        "churn": 0,
+        "timeout": 1208,
+        "qualified_disqualification": 234,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.8667,
+      "conversion_rate_active": 0.8935,
+      "simulated_actions": {
+        "Email": 894,
+        "Call": 487,
+        "Demo": 52,
+        "Wait": 11153,
+        "Disqualify": 234
+      },
+      "prospects_by_action": {
+        "Email": 393,
+        "Call": 331,
+        "Demo": 22,
+        "Wait": 1192,
+        "Disqualify": 234
+      },
+      "simulated_reactions": {
+        "positive": 935,
+        "neutral": 422,
+        "negative": 76,
+        "not_applicable": 11387
+      },
+      "total_steps": 12820,
+      "mean_reward": -13.3128,
+      "mean_cost": 1.5795,
+      "mean_steps": 8.5467
+    },
+    "elapsed_seconds": 17.57
+  },
+  {
+    "algorithm": "VPG",
+    "seed": 73,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 310,
+        "churn": 365,
+        "timeout": 780,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 20.6667,
+      "conversion_rate_active": 21.3058,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 225,
+        "Demo": 7598,
+        "Wait": 2978,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 98,
+        "Demo": 1455,
+        "Wait": 881,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 2569,
+        "neutral": 2453,
+        "negative": 2801,
+        "not_applicable": 2978
+      },
+      "total_steps": 10801,
+      "mean_reward": -14.139,
+      "mean_cost": 8.5223,
+      "mean_steps": 7.2007
+    },
+    "elapsed_seconds": 5.26
+  },
+  {
+    "algorithm": "PPO",
+    "seed": 73,
+    "training_steps": 30000,
+    "metrics": {
+      "prospects": 1500,
+      "active": 1455,
+      "outcomes": {
+        "conversion": 0,
+        "churn": 0,
+        "timeout": 1455,
+        "qualified_disqualification": 0,
+        "unjustified_disqualification": 0,
+        "expired_initial": 45
+      },
+      "conversion_rate_all": 0.0,
+      "conversion_rate_active": 0.0,
+      "simulated_actions": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 14,
+        "Wait": 15185,
+        "Disqualify": 0
+      },
+      "prospects_by_action": {
+        "Email": 0,
+        "Call": 0,
+        "Demo": 12,
+        "Wait": 1455,
+        "Disqualify": 0
+      },
+      "simulated_reactions": {
+        "positive": 11,
+        "neutral": 3,
+        "negative": 0,
+        "not_applicable": 15185
+      },
+      "total_steps": 15199,
+      "mean_reward": -16.0834,
+      "mean_cost": 1.5334,
+      "mean_steps": 10.1327
+    },
+    "elapsed_seconds": 6.4
+  }
+]

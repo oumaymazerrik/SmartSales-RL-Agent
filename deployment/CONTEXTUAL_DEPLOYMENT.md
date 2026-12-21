@@ -63,6 +63,14 @@ for the mock, and no real records are written. A live integration requires
 an authorized org/sandbox, field mapping, authenticated access to a secured
 API and an explicit human approval workflow.
 
+## Read-only Salesforce connector
+
+The first live integration uses the Salesforce CLI OAuth login and read-only
+Lead metadata/SOQL queries, then sends validated CRM inputs to the local V4 API.
+See [the Salesforce guide](salesforce/README.md). This connector has not yet
+been verified against a live authenticated organization; server deployment and
+Salesforce write-back are separate future steps.
+
 ## Tests
 ```powershell
 .venv\Scripts\python.exe -m pytest tests -q -p no:cacheprovider
