@@ -1,6 +1,7 @@
 import { LightningElement, wire } from 'lwc';
 import { refreshApex } from '@salesforce/apex';
 import getOverview from '@salesforce/apex/SmartSalesDashboardController.getOverview';
+import dashboardCopilot from '@salesforce/apex/SmartSalesCopilotController.dashboard';
 import { BENCHMARK } from './benchmarkData';
 
 const LABELS = { Email: 'Email', Call: 'Appel', Demo: 'Démo', Wait: 'Attendre', Disqualify: 'Disqualifier' };
@@ -15,6 +16,23 @@ export default class SmartSalesDashboard extends LightningElement {
     loading = true;
     lastRefresh;
     wireResult;
+    copilotQuestion = '';
+    copilotBusy = false;
+    copilotFacts = [];
+    copilotMessage = '';
+    get priorities() { return (this.data?.priorities || []).map(p => ({...p,url:`/lightning/r/Lead/${p.leadId}/view`})); }
+    get highFatigue() { return this.data?.highFatigue || 0; }
+    setCopilotQuestion(event) { this.copilotQuestion = event.target.value; }
+    async askCopilot() {
+        if (this.copilotBusy) return;
+        this.copilotBusy = true; this.copilotFacts = []; this.copilotMessage = '';
+        try {
+            const result = JSON.parse(await dashboardCopilot({question:this.copilotQuestion}));
+            this.copilotFacts = result.facts.map((fact,i)=>({id:i,fact}));
+            this.copilotMessage = result.message;
+        } catch { this.copilotMessage = 'Copilot indisponible. Les KPI calculés restent accessibles.'; }
+        finally { this.copilotBusy = false; }
+    }
 
     @wire(getOverview) handleOverview(result) {
         this.wireResult = result;

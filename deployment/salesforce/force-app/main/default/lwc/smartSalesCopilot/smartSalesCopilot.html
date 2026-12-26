@@ -1,0 +1,23 @@
+<template>
+    <section class="copilot slds-m-top_medium" aria-label="SmartSales AI Copilot">
+        <div class="head"><lightning-icon icon-name="utility:einstein" size="small"></lightning-icon><h3>SmartSales AI Copilot</h3></div>
+        <p class="hint">Assistance générative distincte du PPO. Vérifiez chaque contenu avant usage. Aucun envoi ni changement de statut.</p>
+        <template lwc:if={provider}><p class="hint">Fournisseur : {provider}</p></template>
+        <div class="buttons">
+            <lightning-button label="Analyser" onclick={analyze} disabled={busy}></lightning-button>
+            <lightning-button label="Préparer l'action" variant="brand" onclick={generate} disabled={disableGenerate}></lightning-button>
+        </div>
+        <template lwc:if={busy}><lightning-spinner alternative-text="Génération en cours" size="small"></lightning-spinner></template>
+        <template lwc:if={message}><p role="status" class="hint">{message}</p></template>
+        <template lwc:if={analysis}><h4>Analyse contextuelle</h4><p class="output">{analysis}</p></template>
+        <template lwc:if={limitations}><p class="hint">{limitations}</p></template>
+        <template lwc:if={draft}>
+            <lightning-textarea label="Brouillon IA modifiable (non enregistré)" value={draft} onchange={changeDraft}></lightning-textarea>
+            <lightning-button label="Copier" onclick={copyDraft} disabled={noDraft}></lightning-button>
+        </template>
+        <h4>Assistant commercial</h4>
+        <template for:each={conversation} for:item="turn"><div key={turn.id} class="turn"><strong>{turn.question}</strong><p class="output">{turn.answer}</p></div></template>
+        <lightning-textarea label="Question sur cette action" value={question} maxlength="1000" onchange={changeQuestion} disabled={disableGenerate}></lightning-textarea>
+        <lightning-button label="Demander" onclick={chat} disabled={disableChat}></lightning-button>
+    </section>
+</template>

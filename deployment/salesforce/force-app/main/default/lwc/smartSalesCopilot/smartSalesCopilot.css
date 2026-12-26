@@ -1,0 +1,7 @@
+.copilot { position:relative; padding:1rem; border:1px solid #b8c8f2; border-radius:.75rem; background:#f6f7ff; }
+.head,.buttons { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem; }
+h3 { font-weight:700; color:#263b80; font-size:1rem; }
+h4 { font-weight:700; margin-top:1rem; }
+.hint { color:#52627a; font-size:.8rem; margin:.5rem 0; }
+.output { white-space:pre-wrap; overflow-wrap:anywhere; background:white; padding:.7rem; border-radius:.4rem; }
+.turn { margin:.5rem 0; }

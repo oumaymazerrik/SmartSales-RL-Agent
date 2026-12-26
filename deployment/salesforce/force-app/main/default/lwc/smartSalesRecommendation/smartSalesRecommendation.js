@@ -10,6 +10,7 @@ const INPUTS = ['Emails_Opened__c', 'Emails_Replied__c', 'Calls_Answered__c',
     'Interest_Score__c', 'Available_Budget__c', 'Product_Price__c', 'Readiness_Score__c',
     'Contacts_Last_7_Days__c', 'Days_Since_Last_Contact__c', 'Days_Remaining__c', 'Sales_Cycle_Days__c'];
 const FIELDS = [SNAPSHOT, REVIEW, SIMULATION, CYCLE, 'LastModifiedDate', ...INPUTS].map(name => `Lead.${name}`);
+const OPTIONAL_FIELDS = ['Lead.Name', 'Lead.Company', 'Lead.Title'];
 const ACTIONS = ['Email', 'Call', 'Demo', 'Wait', 'Disqualify'];
 const STATES = { engagement: 'Engagement', interest: 'Intérêt', budget: 'Budget',
     readiness: 'Maturité', fatigue: 'Fatigue', remaining_time: 'Temps restant' };
@@ -22,7 +23,7 @@ const unit = v => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 
 
 export default class SmartSalesRecommendation extends LightningElement {
     @api recordId;
-    @wire(getRecord, { recordId: '$recordId', fields: FIELDS }) record;
+    @wire(getRecord, { recordId: '$recordId', fields: FIELDS, optionalFields: OPTIONAL_FIELDS }) record;
     saving = false;
 
     value(field) {
@@ -75,6 +76,9 @@ export default class SmartSalesRecommendation extends LightningElement {
     }
     get actionLabel() { return LABELS[this.snapshot?.raw_action] || '—'; }
     get version() { return this.snapshot?.version; }
+    get rawAction() { return this.snapshot?.raw_action; }
+    get showCopilot() { return this.hasSnapshot && !this.stale; }
+    get prospectLabel() { return [this.value('Name'), this.value('Company'), this.value('Title')].filter(Boolean).join(' · '); }
     get calculatedAt() { return this.snapshot?.computed_at; }
     get selectedProbability() { return `${(100 * this.snapshot.probabilities[this.snapshot.raw_action]).toFixed(2)} %`; }
     get reviewStatus() { return this.value(REVIEW); }

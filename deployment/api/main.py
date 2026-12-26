@@ -302,3 +302,5 @@ def build_crm_state(prospect: CRMProspect):
 # Versioned contextual model; the original v3.1 routes remain unchanged.
 from deployment.api.contextual import router as contextual_router
 app.include_router(contextual_router)
+from deployment.api.copilot import router as copilot_router
+app.include_router(copilot_router)

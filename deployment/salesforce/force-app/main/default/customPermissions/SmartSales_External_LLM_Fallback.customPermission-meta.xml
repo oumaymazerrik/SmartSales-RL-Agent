@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Explicit opt-in for external Copilot fallback and CRM transmission after native generation fails.</description>
+    <isLicensed>false</isLicensed><label>SmartSales External LLM Fallback</label>
+</CustomPermission>

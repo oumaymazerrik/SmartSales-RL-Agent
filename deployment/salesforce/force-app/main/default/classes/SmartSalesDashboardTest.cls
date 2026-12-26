@@ -40,6 +40,39 @@ private class SmartSalesDashboardTest {
         System.assertEquals('1',String.valueOf(overview.get('total')));
         System.assertEquals('1',String.valueOf(overview.get('published')));
     }
+    @IsTest static void priorityRankingHandlesFirstAppendInsertionTiesAndCap() {
+        List<Lead> leads = new List<Lead>();
+        for (Integer score : new List<Integer>{80,70,90,75,95,100,85,72,98,79,81,99,99}) {
+            Lead l = sample('Demo','Demo',null,new List<String>());
+            l.SmartSales_Simulation_Id__c = 'SMARTSALES-PRIORITY-' + leads.size();
+            l.Interest_Score__c = score;
+            l.Readiness_Score__c = score;
+            Map<String,Object> snapshot = (Map<String,Object>)JSON.deserializeUntyped(l.SmartSales_Recommendation__c);
+            snapshot.put('simulation_id',l.SmartSales_Simulation_Id__c);
+            Map<String,Object> inputs = (Map<String,Object>)snapshot.get('inputs');
+            inputs.put('Interest_Score__c',score);
+            inputs.put('Readiness_Score__c',score);
+            l.SmartSales_Recommendation__c = JSON.serialize(snapshot);
+            leads.add(l);
+        }
+        insert leads;
+        SmartSalesDashboardController.Overview ranked = new SmartSalesDashboardController.Overview();
+        for (Lead l : leads) SmartSalesDashboardController.addLead(ranked,l);
+        System.assertEquals(13,ranked.pending);
+        System.assertEquals(10,ranked.priorities.size());
+        List<Integer> expected = new List<Integer>{200,198,198,196,190,180,170,162,160,158};
+        for (Integer i=0;i<expected.size();i++) System.assertEquals(Decimal.valueOf(String.valueOf(expected[i])),ranked.priorities[i].score);
+        System.assertEquals(leads[11].Id,ranked.priorities[1].leadId,'Equal scores retain insertion order');
+        System.assertEquals(leads[12].Id,ranked.priorities[2].leadId);
+        // Exercise the real user-mode dashboard and the Agentforce action as well.
+        Map<String,Object> overview = (Map<String,Object>)JSON.deserializeUntyped(SmartSalesDashboardController.getOverview());
+        System.assertEquals('13',String.valueOf(overview.get('total')));
+        System.assertEquals(10,((List<Object>)overview.get('priorities')).size());
+        SmartSalesAgentforceAction.Request req = new SmartSalesAgentforceAction.Request();
+        req.scope = 'dashboard';
+        List<SmartSalesAgentforceAction.Result> results = SmartSalesAgentforceAction.read(new List<SmartSalesAgentforceAction.Request>{req});
+        System.assertEquals('ok',results[0].status);
+    }
     @IsTest static void simulatedCyclesAreSeparateAndValidated() {
         Lead l=sample('Demo','Demo',null,new List<String>());
         Map<String,Object> rec=(Map<String,Object>)JSON.deserializeUntyped(l.SmartSales_Recommendation__c);
@@ -54,6 +87,9 @@ private class SmartSalesDashboardTest {
         System.assertEquals(1,stats.ppoCycles.converted);
         System.assertEquals(1,stats.ruleCycles.timedOut);
         System.assertEquals(1,stats.ppoCycles.prospects[0]);
+        System.assertEquals(1,stats.ppoCycles.counts[2]);
+        System.assertEquals(2,stats.ppoCycles.reactions[0]);
+        System.assertEquals(2,stats.ruleCycles.counts[3]);
         System.assertEquals(0,stats.approved);
         l.Days_Remaining__c=9;
         SmartSalesDashboardController.addCycle(stats,l);
@@ -62,5 +98,20 @@ private class SmartSalesDashboardTest {
         SmartSalesDashboardController.addCycle(stats,l);
         System.assertEquals(1,stats.cycleInvalid);
         System.assertEquals(1,stats.ppoCycles.total);
+
+        // Integer-like strings continue to work; malformed counts must not
+        // allow one of the two policies to be accumulated independently.
+        l.Days_Remaining__c=10;
+        ppo.put('actions',new List<String>{'1','0','1','0','0'});
+        l.SmartSales_Cycle_Result__c=JSON.serialize(result);
+        SmartSalesDashboardController.addCycle(stats,l);
+        System.assertEquals(2,stats.ppoCycles.total);
+        System.assertEquals(2,stats.ruleCycles.total);
+        rule.put('actions',new List<Integer>{0,0,0,3,0});
+        l.SmartSales_Cycle_Result__c=JSON.serialize(result);
+        SmartSalesDashboardController.addCycle(stats,l);
+        System.assertEquals(2,stats.cycleInvalid);
+        System.assertEquals(2,stats.ppoCycles.total);
+        System.assertEquals(2,stats.ruleCycles.total);
     }
 }

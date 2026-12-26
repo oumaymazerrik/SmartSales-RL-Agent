@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses><apexClass>SmartSalesCopilotController</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>SmartSalesAgentforceAction</apexClass><enabled>true</enabled></classAccesses>
+    <classAccesses><apexClass>SmartSalesDashboardController</apexClass><enabled>true</enabled></classAccesses>
+    <description>Read-only native Copilot data and Apex access. Requires Execute Prompt Templates permission. External fallback and reviewer edits are separate.</description>
+    <fieldPermissions><editable>false</editable><field>Lead.Emails_Opened__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Emails_Replied__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Calls_Answered__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Interest_Score__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Available_Budget__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Product_Price__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Readiness_Score__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Contacts_Last_7_Days__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Days_Since_Last_Contact__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Days_Remaining__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.Sales_Cycle_Days__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.SmartSales_Simulation_Id__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.SmartSales_Recommendation__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.SmartSales_Review_Status__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>false</editable><field>Lead.SmartSales_Cycle_Result__c</field><readable>true</readable></fieldPermissions>
+    <label>SmartSales Copilot</label>
+    <objectPermissions><allowCreate>false</allowCreate><allowDelete>false</allowDelete><allowEdit>false</allowEdit><allowRead>true</allowRead><modifyAllRecords>false</modifyAllRecords><object>Lead</object><viewAllRecords>false</viewAllRecords></objectPermissions>
+</PermissionSet>

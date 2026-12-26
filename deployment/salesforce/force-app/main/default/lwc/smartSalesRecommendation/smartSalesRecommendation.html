@@ -10,6 +10,7 @@
             <template lwc:elseif={hasSnapshot}>
                 <div class="hero">
                     <div>
+                        <template lwc:if={prospectLabel}><p class="muted">{prospectLabel}</p></template>
                         <p class="eyebrow">Action proposée</p>
                         <h2>{actionLabel}</h2>
                         <p class="muted">Probabilité de sélection : {selectedProbability}</p>
@@ -54,6 +55,9 @@
                     </div>
                 </div>
                 <p class="muted note">La validation enregistre uniquement votre décision. Aucune action commerciale n'est exécutée.</p>
+                <template lwc:if={showCopilot}>
+                    <c-smart-sales-copilot record-id={recordId} expected-action={rawAction} snapshot-version={calculatedAt} blocked={hasAlerts} review-status={reviewStatus}></c-smart-sales-copilot>
+                </template>
             </template>
             <template lwc:else>
                 <div class="empty">Aucune recommandation V4 disponible pour ce Lead. Lancez le calcul depuis le connecteur SmartSales.</div>

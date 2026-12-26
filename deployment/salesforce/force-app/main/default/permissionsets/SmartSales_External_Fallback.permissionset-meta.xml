@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions><enabled>true</enabled><name>SmartSales_External_LLM_Fallback</name></customPermissions>
+    <description>Optional: permit external HTTPS fallback after explicit approval of CRM data handling.</description>
+    <label>SmartSales External Fallback</label>
+</PermissionSet>

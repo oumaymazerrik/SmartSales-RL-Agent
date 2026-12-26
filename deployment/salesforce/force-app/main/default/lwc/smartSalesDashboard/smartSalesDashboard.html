@@ -15,6 +15,21 @@
                 </template>
             </div>
             <section class="card">
+                <h2>Priorités commerciales</h2>
+                <p class="muted">Fatigue élevée (≥ 0,7) : {highFatigue} prospects. Top 10 à examiner : Demo/Call en attente, sans flag, intérêt et maturité ≥ 70, budget suffisant, fatigue inférieure à 0,7 et cycle actif. Classement par intérêt + maturité.</p>
+                <template for:each={priorities} for:item="p">
+                    <div key={p.leadId} class="flag-row"><a href={p.url}>{p.label}</a><span>{p.action} · {p.score}/200</span></div>
+                </template>
+            </section>
+            <section class="card">
+                <h2>SmartSales AI Copilot · KPI</h2>
+                <p class="muted">Sélection IA de faits calculés sur les données accessibles. Aucune statistique générée librement.</p>
+                <lightning-textarea label="Question ou résumé des KPI (laisser vide)" value={copilotQuestion} maxlength="1000" onchange={setCopilotQuestion}></lightning-textarea>
+                <lightning-button label="Interroger le Copilot" onclick={askCopilot} disabled={copilotBusy}></lightning-button>
+                <template lwc:if={copilotMessage}><p role="status" class="muted">{copilotMessage}</p></template>
+                <ul class="slds-list_dotted"><template for:each={copilotFacts} for:item="item"><li key={item.id}>{item.fact}</li></template></ul>
+            </section>
+            <section class="card">
                 <h2>Résultats des cycles de vente simulés</h2>
                 <p class="muted">Couverture : {cycleCoverage} prospects. Comparaison fictive de deux politiques sur le même état de départ, sans exécution commerciale réelle.</p>
                 <template lwc:if={hasCycles}>

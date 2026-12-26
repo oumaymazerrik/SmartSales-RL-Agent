@@ -7,6 +7,12 @@ SmartSales propose la prochaine action commerciale (Next Best Action) pour un pr
 **Version active : V4 contextual PPO — prototype académique fonctionnel.**
 L'intégration utilise une véritable organisation Salesforce Developer Edition, mais les prospects, les réactions et les conversions sont synthétiques. Aucune action commerciale réelle n'est exécutée automatiquement.
 
+### Extension hybride : SmartSales AI Copilot
+
+Le PPO V4 reste seul responsable de la recommandation stratégique et de ses cinq probabilités de politique. Un LLM indépendant (Ollama ou fournisseur HTTPS configurable) assiste le commercial pour préparer l'action, après les contrôles de sécurité. Le LWC sépare contenu généré et recommandation PPO; seule une personne peut valider ou refuser. Aucune action CRM n'est effectuée par le LLM. Le dashboard ajoute des priorités explicites, la fatigue et un résumé de faits mesurés.
+
+**Option principale Salesforce native :** [Einstein / Prompt Builder + action Agentforce](deployment/SALESFORCE_NATIVE_COPILOT.md). Le LWC exploite le snapshot PPO publié et validé, sans Ollama ni exposition de localhost. Le fournisseur externe reste un secours explicite, nécessitant une Named Credential HTTPS et une permission dédiée. Voir aussi [architecture et API Copilot externe, configuration PowerShell, sécurité et tests](deployment/COPILOT.md).
+
 ## 1. Objectifs
 
 - Personnaliser la stratégie commerciale selon le profil et l'évolution de chaque prospect.
