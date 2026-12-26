@@ -1,17 +1,52 @@
 # SmartSales RL Agent
 
-**Optimisation des actions commerciales B2B SaaS par Deep Reinforcement Learning et intégration Salesforce CRM**
+### Intelligent B2B Sales Decision Support · Deep Reinforcement Learning × Salesforce Agentforce
 
-SmartSales propose la prochaine action commerciale (Next Best Action) pour un prospect en fonction de son état, de son historique d'interactions et du temps restant dans son cycle de vente. L'application combine un environnement de simulation, quatre algorithmes de DRL, un modèle PPO contextualisé, une API FastAPI et une interface Salesforce.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?logo=salesforce&logoColor=white)
+![Version](https://img.shields.io/badge/PPO-4.0%20contextual-334155)
+![Agentforce](https://img.shields.io/badge/Agentforce-GenAI-7654B3)
 
-**Version active : V4 contextual PPO — prototype académique fonctionnel.**
-L'intégration utilise une véritable organisation Salesforce Developer Edition, mais les prospects, les réactions et les conversions sont synthétiques. Aucune action commerciale réelle n'est exécutée automatiquement.
+SmartSales est un système hybride d'aide à la décision commerciale B2B SaaS. Il recommande la **Next Best Action** à partir du contexte du prospect, de ses interactions et du temps restant dans son cycle de vente. Contrairement à un assistant qui s'appuie uniquement sur un LLM, SmartSales sépare l'optimisation séquentielle de la décision, l'assistance générative et la validation humaine.
 
-### Extension hybride : SmartSales AI Copilot
+Le projet couvre l'ensemble de la chaîne : génération de données synthétiques, environnement de simulation, comparaison de quatre algorithmes de Deep Reinforcement Learning, optimisation et export d'un modèle PPO contextualisé, API FastAPI, intégration Salesforce, dashboard et assistant conversationnel Agentforce.
 
-Le PPO V4 reste seul responsable de la recommandation stratégique et de ses cinq probabilités de politique. Un LLM indépendant (Ollama ou fournisseur HTTPS configurable) assiste le commercial pour préparer l'action, après les contrôles de sécurité. Le LWC sépare contenu généré et recommandation PPO; seule une personne peut valider ou refuser. Aucune action CRM n'est effectuée par le LLM. Le dashboard ajoute des priorités explicites, la fatigue et un résumé de faits mesurés.
+> **Statut : prototype académique V4 fonctionnel.** L'intégration a été testée dans une organisation Salesforce Developer Edition. Les prospects, les réactions, les conversions et les gains de performance sont issus de simulations, non de ventes réelles. Aucun email, appel ou changement de statut commercial n'est exécuté automatiquement.
 
-**Option principale Salesforce native :** [Einstein / Prompt Builder + action Agentforce](deployment/SALESFORCE_NATIVE_COPILOT.md). Le LWC exploite le snapshot PPO publié et validé, sans Ollama ni exposition de localhost. Le fournisseur externe reste un secours explicite, nécessitant une Named Credential HTTPS et une permission dédiée. Voir aussi [architecture et API Copilot externe, configuration PowerShell, sécurité et tests](deployment/COPILOT.md).
+### Résultats clés
+
+| Indicateur | Résultat |
+|---|---:|
+| Prospects synthétiques générés | 22 000 |
+| Prospects intégrés dans Salesforce | 1 500 |
+| Conversion PPO optimisé — validation indépendante (1 000 épisodes) | **52,70 %** vs 43,90 % Rule-based |
+| Conversion PPO optimisé — cohorte Salesforce (1 500 prospects) | **41,93 %** vs 36,40 % Rule-based |
+| Conversions simulées supplémentaires sur la cohorte Salesforce | **+83** (+5,53 points) |
+| Tests Python | 185 réussis |
+| Tests Apex lors du dernier déploiement vérifié | 15/15 réussis |
+| Agentforce | Lecture des KPI et comparaison PPO / Rule-based vérifiées en Preview |
+
+### Navigation
+
+- [Objectifs](#1-objectifs) · [Architecture](#2-architecture-globale) · [Organisation du projet](#3-organisation-du-projet)
+- [Modélisation MDP](#4-modélisation-du-problème-mdp) · [State Builder](#5-state-builder--du-crm-aux-six-variables) · [Algorithmes DRL](#6-algorithmes-de-deep-reinforcement-learning)
+- [Résultats de validation](#7-résultats-dentraînement-et-validation) · [Cohortes CRM](#8-bases-crm-simulées-et-validation-à-grande-échelle) · [Salesforce](#9-intégration-salesforce--1-500-prospects)
+- [SmartSales AI Copilot et Agentforce](#95-smartsales-ai-copilot-et-agentforce) · [Démarrage](#10-démarrage-du-projet-sous-windows) · [Déploiement Salesforce](#11-démarrage-de-lintégration-salesforce)
+- [Reproductibilité](#12-reproductibilité-des-expériences) · [Technologies](#13-technologies-utilisées) · [Limites et perspectives](#14-état-du-projet-et-limites)
+
+### Quatre responsabilités, une seule politique décisionnelle
+
+| Composant | Responsabilité | Ne doit pas faire |
+|---|---|---|
+| PPO | Choisir une action et produire les probabilités de politique | Générer du contenu commercial |
+| Agentforce / LLM | Analyser le contexte, assister et préparer l'action recommandée | Remplacer PPO, modifier ses probabilités ou exécuter une action |
+| Salesforce | Centraliser les données et afficher les recommandations, KPI et brouillons | Confondre résultats simulés et activités réelles |
+| Commercial | Vérifier le contenu et approuver ou refuser | Déléguer automatiquement la décision finale au LLM |
+
+La voie principale utilise **Salesforce Einstein / Prompt Builder et Agentforce**. Ollama ou un fournisseur HTTPS configuré restent des options de secours, désactivées par défaut. Le parcours natif n'exige ni Ollama, ni clé API externe, ni exposition de localhost. Voir le [guide Salesforce natif](deployment/SALESFORCE_NATIVE_COPILOT.md) et le [guide du Copilot Python facultatif](deployment/COPILOT.md).
+
 
 ## 1. Objectifs
 
@@ -25,22 +60,28 @@ Le PPO V4 reste seul responsable de la recommandation stratégique et de ses cin
 
 ```mermaid
 flowchart TD
-    S["Génération de prospects synthétiques"] --> DS["Bases CRM de simulation"]
-    DS --> ENV["Environnement V4 - réactions et récompenses"]
+    S["Génération de prospects synthétiques"] --> DS["Cohortes CRM"]
+    DS --> ENV["Environnement V4 : transitions et récompenses"]
     ENV <--> TRAIN["Entraînement DRL : DQN, DDQN, VPG, PPO"]
-    TRAIN --> MODEL["Modèle PPO V4 exporté"]
-    DS --> SF["Salesforce : Lead"]
+    TRAIN --> MODEL["PPO V4 exporté"]
+    DS --> SF["Salesforce CRM - Lead"]
     SF --> CLI["Connecteur Python / Salesforce CLI"]
-    CLI --> API["FastAPI V4"]
+    CLI --> API["FastAPI / v4"]
     API --> SB["State Builder : 12 champs vers 6 variables"]
     SB --> MODEL
-    MODEL --> GATE["Action et contrôles de sécurité"]
-    GATE --> PUB["Publication explicite des recommandations"]
-    PUB --> LWC["Interface Salesforce / approbation humaine"]
+    MODEL --> GATE["Action, probabilités, safety guardrails"]
+    GATE --> PUB["Publication explicite du snapshot"]
+    PUB --> LWC["Lightning - recommandation"]
+    PUB --> APEX["Apex - contexte vérifié, lecture seule"]
     CLI --> SIM["Simulation des cycles de vente"]
     MODEL --> SIM
-    SIM --> DASH["Dashboard : actions, réactions, conversions, comparaison"]
+    SIM --> DASH["Dashboard - KPI et comparaison"]
     PUB --> DASH
+    DASH --> APEX
+    APEX --> GEN["Einstein / Prompt Builder et Agentforce"]
+    GEN --> HUMAN["Commercial - validation finale"]
+    LWC --> HUMAN
+    HUMAN --> REV["Approbation ou refus dans LWC"]
 ```
 
 La boucle d'interaction avec l'environnement est utilisée pour l'entraînement et l'évaluation. Dans Salesforce, le modèle exporté réalise l'inférence sans réentraînement automatique.
@@ -330,6 +371,88 @@ Source : [benchmark V4 à 30 000 étapes](experiments/optimization/results/compa
 
 Le code Apex, les LWC et les manifests sont dans [deployment/salesforce](deployment/salesforce/). Les mises à jour du dashboard doivent être déployées dans l'organisation pour être visibles.
 
+### 9.5 SmartSales AI Copilot et Agentforce
+
+#### Deux modes complémentaires dans Salesforce
+
+1. **Copilot Lightning (LWC)** : sur la fiche Lead, le composant présente la recommandation PPO, l'état normalisé, les probabilités et les flags, puis permet de demander une analyse, un brouillon ou une réponse contextuelle. Le service Apex appelle des templates Flex natifs via `ConnectApi.EinsteinLLM` et valide la structure des réponses.
+2. **SmartSales Assistant (Agentforce)** : assistant conversationnel interne configuré dans Agentforce Builder. Le subagent `SmartSales Decision Support` utilise l'action Apex en lecture seule `Read SmartSales PPO Context` (`SmartSalesAgentforceAction.read`) pour interroger le contexte Lead ou les KPI du dashboard.
+
+Ces parcours consultent la dernière recommandation PPO **publiée** dans Salesforce, et non une nouvelle inférence automatique à chaque question. Apex vérifie la fraîcheur du snapshot par rapport aux champs CRM et contrôle les probabilités et les indicateurs de sécurité. En cas de données obsolètes, il faut republier la recommandation à partir de l'API V4.
+
+```mermaid
+flowchart LR
+    A["Salesforce Lead"] --> B["Connector + FastAPI"]
+    B --> C["State Builder (6 features)"]
+    C --> D["PPO V4"]
+    D --> E["Safety guardrails"]
+    E --> F["Verified CRM snapshot"]
+    F --> G["Apex read-only context"]
+    G --> H["SmartSales Assistant / Agentforce"]
+    G --> I["Einstein Prompt Builder / LWC"]
+    H --> J["Commercial: review"]
+    I --> J
+    J --> K["Approve or refuse in LWC"]
+```
+
+#### Assistance adaptée à l'action PPO
+
+| Action recommandée | Assistance générative |
+|---|---|
+| Email | Objet et brouillon professionnel, adaptés aux informations disponibles |
+| Call | Script d'appel, questions de qualification, objections potentielles à vérifier |
+| Demo | Agenda de démonstration, points à présenter, invitation à préparer |
+| Wait | Analyse de la fatigue et du contexte, éléments à surveiller avant le prochain contact |
+| Disqualify | Rapport interne, critères CRM et demande de validation humaine ; aucun changement du statut Lead |
+
+Les flags et un refus humain limitent le Copilot à l'analyse interne. Un brouillon ne constitue pas une nouvelle décision PPO. Une explication contextuelle n'est pas une preuve causale du fonctionnement des poids du réseau.
+
+#### Dashboard et intelligence conversationnelle
+
+Le dashboard agrège les recommandations, la fatigue, les dossiers à revoir, les résultats de cycles simulés, les taux de conversion et les benchmarks historiques. Les priorités sont calculées selon des critères explicites : recommandations Demo/Call valides, non bloquées et en attente, cycle actif, budget suffisant, intérêt et readiness d'au moins 70/100, fatigue inférieure à 0,7. Les dix meilleurs dossiers sont triés par la somme intérêt + readiness.
+
+Le LWC natif demande au modèle de sélectionner des identifiants de faits vérifiés ; les valeurs affichées sont ensuite rendues par Apex, sans recalcul de statistiques par le LLM. Agentforce reçoit ces faits via l'action de lecture seule ; ses formulations restent génératives et doivent être contrôlées. La liste nominative des priorités reste dans le dashboard, pas dans les données transmises à l'action Agentforce.
+
+Exemples de questions :
+
+- Compare the performance of PPO and the Rule-Based policy using verified SmartSales simulation results.
+- Compare DQN, DDQN, VPG and PPO based on verified SmartSales experimental conversion rates.
+- What is the distribution of PPO recommended actions?
+- Why are some prospects flagged for human review?
+- Explain the published recommendation for Lead [Salesforce Lead ID].
+- Help me prepare the recommended action for Lead [Salesforce Lead ID].
+
+La comparaison PPO / Rule-based a été validée en Preview avec les résultats 52,70 % / 43,90 % sur 1 000 épisodes et 629 / 546 conversions sur 1 500 prospects. Les autres questions sont des scénarios de vérification, notamment les tests Lead individuels à compléter. Le benchmark à budget court ne doit jamais être confondu avec le PPO V4 optimisé.
+
+#### Configuration de l'agent
+
+| Élément | Valeur |
+|---|---|
+| Agent | SmartSales Assistant (interne) |
+| Subagent | SmartSales Decision Support |
+| Action Apex | Read SmartSales PPO Context |
+| Entrées | `scope` = `dashboard` ou `lead` ; `leadId` obligatoire pour le contexte individuel |
+| Sorties | `contextJson` et `status` |
+| Templates natifs LWC | `SmartSales_Lead_Copilot` et `SmartSales_Dashboard_Copilot` |
+
+Dans Agentforce Builder, placer l'action Apex dans le subagent, pas dans le routeur hyperclassifier. Configurer les instructions à partir de [SmartSales Agentforce Topic](deployment/salesforce/prompts/Agentforce_SmartSales_Topic.md), enregistrer, réinitialiser le simulateur et tester en Preview. Les templates Prompt Builder sont configurés dans l'organisation selon les fonctionnalités et modèles disponibles ; ils ne sont pas provisionnés automatiquement par Git.
+
+### 9.6 Sécurité et gouvernance
+
+| Contrôle | Règle |
+|---|---|
+| `expired_cycle` | Cycle expiré : revue uniquement |
+| `high_fatigue_contact` | Risque de surcontact (fatigue ≥ 0,7 et action de contact) |
+| `budget_sufficient_disqualification` | Disqualification d'un prospect disposant d'un budget suffisant |
+| `ready_lead_review` | Prospect prêt et intéressé, pour lequel une recommandation mérite une revue |
+| Validation humaine | Obligatoire ; l'approbation/refus ne déclenche aucune action commerciale |
+
+Les entrées/sorties sont validées, le modèle PPO exporté est vérifié par SHA-256 à son chargement, les champs Lead sont lus en mode utilisateur et les permissions Salesforce restent séparées (publication technique, lecture Copilot, validation commerciale). Le LLM ne dispose d'aucun outil d'envoi ni de modification des statuts. Les instructions contenues dans les données CRM sont traitées comme des données non fiables. Les secrets et résultats locaux contenant les identifiants Salesforce ne sont pas versionnés.
+
+Le chemin Python externe exige un jeton serveur, un fournisseur explicitement configuré et, dans Salesforce, une Named Credential HTTPS et une permission de secours séparée. Les règles du fournisseur imposent des limites et des timeouts ; les logs de l'API Copilot ne contiennent pas les prompts ou les données CRM. En cas d'indisponibilité du LLM, la recommandation PPO reste accessible. Les sorties génératives peuvent toutefois contenir des erreurs et doivent être validées par le commercial.
+
+
+
 ## 10. Démarrage du projet sous Windows
 
 Prérequis : Python 3, Git ; Node.js et Salesforce CLI si l'intégration CRM est utilisée. Un GPU n'est pas nécessaire pour l'inférence.
@@ -349,7 +472,7 @@ python -m venv .venv
 .venv\Scripts\python.exe -m uvicorn deployment.api.main:app --host 127.0.0.1 --port 8001
 ```
 
-**Validation logicielle : 171 tests réussis** dans le dossier tests/ (un avertissement de dépréciation Starlette/httpx, sans échec). La collecte pytest à la racine inclut aussi un script expérimental à lancer dans son contexte de module ; utiliser la commande ciblée ci-dessus.
+**Validation logicielle : 185 tests réussis** dans le dossier tests/ (un avertissement de dépréciation Starlette/httpx, sans échec). La collecte pytest à la racine inclut aussi un script expérimental à lancer dans son contexte de module ; utiliser la commande ciblée ci-dessus.
 
 Ouvrir [Swagger UI](http://127.0.0.1:8001/docs).
 
@@ -359,8 +482,26 @@ Ouvrir [Swagger UI](http://127.0.0.1:8001/docs).
 | GET | /v4/model/info | Métadonnées du modèle |
 | POST | /v4/predict | Prédiction à partir des six variables normalisées |
 | POST | /v4/predict/crm | Construction de l'état CRM puis prédiction V4 |
+| GET | /v4/copilot/health | Configuration du service LLM Python facultatif |
+| POST | /v4/copilot/analyze | Analyse contextuelle du prospect et de la recommandation |
+| POST | /v4/copilot/generate | Préparation de l'action autorisée par PPO |
+| POST | /v4/copilot/chat | Assistance conversationnelle contextualisée |
+| POST | /v4/copilot/dashboard-summary | Synthèse de faits calculés, sans invention de valeurs |
 
 Utiliser les routes préfixées par **/v4**. Les anciennes routes sont conservées pour compatibilité et peuvent retourner le modèle V3.1.
+
+Les routes PPO fonctionnent indépendamment du fournisseur LLM. Les routes POST Copilot Python sont désactivées sans configuration appropriée et exigent un jeton Bearer `SMARTSALES_COPILOT_TOKEN`. Pour utiliser un fournisseur local ou HTTPS distant, consulter [COPILOT.md](deployment/COPILOT.md). Le Copilot Salesforce natif ne dépend pas de ces routes pour ses requêtes génératives.
+
+#### Démarrage rapide d'une organisation déjà configurée
+
+Dans un premier terminal, laisser tourner FastAPI ; dans un second, ouvrir Salesforce :
+
+```powershell
+sf org list
+sf org open --target-org SmartSalesDev
+```
+
+Dans Salesforce, ouvrir l'application SmartSales pour consulter un Lead ou le dashboard, ou accéder à **Agentforce Builder → SmartSales Assistant → Preview**. Si l'organisation contient déjà des snapshots valides, la démonstration native utilise ces données publiées sans dépendre du serveur local. Le serveur FastAPI est nécessaire pour recalculer une recommandation PPO depuis de nouvelles données CRM.
 
 ### Exemple : POST /v4/predict/crm
 
@@ -386,6 +527,8 @@ L'API retourne l'identifiant du prospect, l'état normalisé, la version V4, l'a
 ## 11. Démarrage de l'intégration Salesforce
 
 Pour une nouvelle organisation, suivre le [guide d'installation Salesforce](deployment/salesforce/README.md) dans l'ordre : authentification, champs Lead, permissions, import des prospects, recommandations et dashboard.
+
+Pour configurer l'extension native générative, suivre ensuite le [guide Einstein / Prompt Builder et Agentforce](deployment/SALESFORCE_NATIVE_COPILOT.md). La disponibilité des modèles, les licences et les droits dépendent de l'organisation.
 
 ```powershell
 # Authentification si nécessaire
@@ -448,7 +591,14 @@ Consulter aussi :
 
 ## 13. Technologies utilisées
 
-Python, NumPy, PyTorch, Gymnasium, FastAPI, Pydantic, Uvicorn, pytest, Salesforce CLI, Salesforce Bulk API, Apex, Lightning Web Components, SOQL, Git/GitHub.
+| Couche | Technologies |
+|---|---|
+| Simulation et données | Python, NumPy, pandas, Gymnasium |
+| Deep Reinforcement Learning | PyTorch, DQN, DDQN, VPG, PPO-Clip, GAE, behavior cloning |
+| API et validation | FastAPI, Pydantic, Uvicorn, HTTPX |
+| Intégration CRM | Salesforce CLI, Bulk API, SOQL, Apex, Lightning Web Components |
+| Generative AI | Salesforce Agentforce, Einstein / Prompt Builder ; fournisseur Python optionnel (Ollama ou API HTTPS compatible) |
+| Tests et versionnement | pytest, Apex Tests, Git, GitHub |
 
 ## 14. État du projet et limites
 
@@ -461,12 +611,24 @@ Python, NumPy, PyTorch, Gymnasium, FastAPI, Pydantic, Uvicorn, pytest, Salesforc
 | Connexion Salesforce et inférence (1 500 Lead) | Testées |
 | Interface de recommandations et validation humaine | Implémentée |
 | Simulation complète des cycles Salesforce | Évaluée localement sur les Lead récupérés |
-| Dashboard et comparaison des quatre algorithmes | Implémentés ; affichage de la dernière version à vérifier dans l'organisation |
+| Dashboard et comparaison des quatre algorithmes | Implémentés ; derniers KPI vérifiés par lecture Apex |
+| SmartSales AI Copilot (LWC + service natif) | Implémenté ; disponibilité des templates et validation des brouillons Lead à confirmer dans chaque organisation |
+| Agentforce SmartSales Assistant | Action Apex déployée, comparaison PPO / Rule-based validée en Preview |
+| Tests automatisés | 185 Python réussis ; 15 Apex réussis lors du dernier déploiement |
+| Performance du calcul synchrone des KPI | À optimiser : environ 12,97 s de CPU mesurés pour 1 500 Leads, au-delà du budget synchrone nominal de 10 s malgré le succès du diagnostic |
 | Benchmark équilibré à budget long pour les quatre algorithmes | Perspective |
 | Hébergement permanent de l'API, monitoring de production | Perspective |
 | Validation sur des interactions et conversions commerciales réelles | Non réalisée |
 
 SmartSales est un **prototype de bout en bout**, adapté à une démonstration académique. Il n'est pas un service commercial autonome. Les dynamiques des prospects sont paramétrées dans le simulateur et non calibrées sur un historique réel de ventes. Les chiffres ne garantissent pas une performance commerciale en production. L'approbation humaine ne déclenche pas automatiquement une action ni une mise à jour de l'état : une boucle de feedback réelle constituerait une prochaine étape.
+
+### Feuille de route
+
+- Évaluer systématiquement les cinq types de brouillons génératifs sur des Leads valides et bloqués, et tester les tentatives d'injection et les hallucinations dans l'organisation.
+- Améliorer la mise à disposition des KPI via un agrégat calculé en arrière-plan et actualisé, tout en conservant les droits d'accès et la fraîcheur des résultats. Le calcul actuel est limité à 2 000 Leads synthétiques accessibles.
+- Comparer les quatre algorithmes sur des budgets et méthodes d'initialisation équivalents, avec davantage de graines et une analyse de variabilité.
+- Conteneuriser et héberger l'API d'inférence avec une passerelle sécurisée, des métriques de santé, un suivi de latence et une surveillance de dérive du modèle.
+- Évaluer sur des données CRM autorisées, anonymisées et représentatives, avant toute utilisation opérationnelle ; mesurer les résultats hors simulation et intégrer le retour des commerciaux.
 
 ## 15. Auteur
 
